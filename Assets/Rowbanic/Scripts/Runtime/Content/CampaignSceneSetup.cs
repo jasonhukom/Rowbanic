@@ -1,4 +1,5 @@
 using Rowbanic.Core;
+using Rowbanic.Environment;
 using Rowbanic.Gameplay;
 using UnityEngine;
 using UnityEngine.Tilemaps;
@@ -29,19 +30,22 @@ namespace Rowbanic.Content
                     oldTrigger.enabled = false;
             }
 
+            bool isChapterOne = chapterId == "ch01_girlfriend_quest";
+
             StoryNpcInteractable mainNpc = Object.FindFirstObjectByType<StoryNpcInteractable>();
+            Vector3 mainNpcPos = isChapterOne ? Chapter01MapLayout.LunaPosition : new Vector3(2f, 1f, 0f);
             if (mainNpc == null)
-                mainNpc = CreateNpc("NPC_" + npcName.Replace(" ", string.Empty), new Vector3(2f, 1f, 0f), npcName, npcDialogue, npcSprite);
+                mainNpc = CreateNpc("NPC_" + npcName.Replace(" ", string.Empty), mainNpcPos, npcName, npcDialogue, npcSprite);
             else
             {
                 mainNpc.Configure(npcName, npcDialogue);
                 mainNpc.gameObject.name = "NPC_" + npcName.Replace(" ", string.Empty);
-                mainNpc.transform.position = new Vector3(2f, 1f, 0f);
+                mainNpc.transform.position = mainNpcPos;
                 SetSprite(mainNpc.gameObject, npcSprite);
             }
 
-            if (chapterId == "ch01_girlfriend_quest")
-                CreateNpc("NPC_IRLRowbanic", new Vector3(11f, 1f, 0f), "IRL Rowbanic", "dlg_ch01_roommate", "Art/Characters/char_friend_menu");
+            if (isChapterOne)
+                CreateNpc("NPC_IRLRowbanic", Chapter01MapLayout.IrlRowbanicPosition, "IRL Rowbanic", "dlg_ch01_roommate", "Art/Characters/char_friend_menu");
             else if (chapterId == "ch04_depression_finale")
                 mainNpc.transform.position = new Vector3(0.5f, 1f, 0f);
 
@@ -51,17 +55,20 @@ namespace Rowbanic.Content
                 GameObject portalObject = new GameObject("ChapterExitPortal");
                 CircleCollider2D trigger = portalObject.AddComponent<CircleCollider2D>();
                 trigger.isTrigger = true;
-                trigger.radius = 1.1f;
+                trigger.radius = 1.25f;
                 portal = portalObject.AddComponent<ChapterExitPortal>();
             }
 
             portal.gameObject.name = portalName.Replace(" ", string.Empty);
-            portal.transform.position = new Vector3(portalX, 0f, 0f);
+            portal.transform.position = isChapterOne
+                ? Chapter01MapLayout.ExitPortalPosition
+                : new Vector3(portalX, 0f, 0f);
             portal.Configure(portalName, portalFlag, string.Empty, portalHint);
+            SetSprite(portal.gameObject, isChapterOne ? "Art/Environment/Props/env_signpost_day" : null);
 
             ConfigureTheme(chapterId);
             if (player != null)
-                player.position = new Vector3(-3f, 0f, 0f);
+                player.position = isChapterOne ? Chapter01MapLayout.PlayerSpawnPosition : new Vector3(-3f, 0f, 0f);
 
             if (GameObject.Find(ContentRootName) == null)
                 BuildStoryProps(chapterId);
@@ -151,7 +158,9 @@ namespace Rowbanic.Content
 
             foreach (Tilemap map in Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None))
             {
-                if (ground == null)
+                if (ground == null ||
+                    map.gameObject.name.StartsWith("Layer1_") ||
+                    map.gameObject.name.StartsWith("Layer2_"))
                     continue;
 
                 Tile tile = ScriptableObject.CreateInstance<Tile>();
@@ -192,12 +201,14 @@ namespace Rowbanic.Content
                     BuildFinale(root);
                     break;
                 default:
-                    CreateProp(root, "BridgeAssembly", new Vector3(4f, 0f, 0f), "Art/Environment/Props/env_bridge_piece_day",
-                        "River Bridge", "dlg_ch01_bridge", "ch01_luna_met", "ch01_bridge_complete", "Build", "Meet Luna before starting the bridge.");
-                    CreateProp(root, "PoppyFlower", new Vector3(6f, 0f, 0f), "Art/Environment/Props/env_flower_red_day",
-                        "Poppy for Luna", "dlg_ch01_flower", "ch01_bridge_complete", "ch01_flower_found", "Pick", "Build the bridge with Luna first.");
-                    CreateProp(root, "UndergroundBaseEntrance", new Vector3(8f, 0f, 0f), "Art/Environment/Props/env_signpost_day",
-                        "Underground Base", "dlg_ch01_proposal", "ch01_flower_found", "ch01_base_entered", "Enter", "Bring the flower to Luna first.");
+                    CreateProp(root, "BridgeAssembly", Chapter01MapLayout.BridgeInteractPosition, "Art/Environment/Props/env_bridge_piece_day",
+                        "River Bridge", "dlg_ch01_bridge", "ch01_luna_met", "ch01_bridge_complete", "Build", "Meet Luna at the plaza before building the bridge.");
+                    CreateProp(root, "PoppyFlower", Chapter01MapLayout.PoppyGladePosition, "Art/Environment/Props/env_flower_red_day",
+                        "Poppy for Luna", "dlg_ch01_flower", "ch01_bridge_complete", "ch01_flower_found", "Pick", "Build the river bridge with Luna first.",
+                        scale: 0.58f, footYOffset: -0.76f);
+                    CreateProp(root, "UndergroundBaseEntrance", Chapter01MapLayout.UndergroundBasePosition, "Art/Environment/Adventure/prop_underground_hatch",
+                        "Underground Base", "dlg_ch01_proposal", "ch01_flower_found", "ch01_base_entered", "Enter", "Bring the poppy from the east glade to Luna first.",
+                        scale: 1f, footYOffset: -0.72f);
                     break;
             }
         }
@@ -275,18 +286,22 @@ namespace Rowbanic.Content
             string requiredFlag,
             string setFlag,
             string verb,
-            string lockedHint)
+            string lockedHint,
+            float scale = 1f,
+            float footYOffset = -0.9f)
         {
             GameObject prop = new GameObject(objectName);
             prop.transform.SetParent(root, false);
             prop.transform.position = position;
+            prop.transform.localScale = new Vector3(scale, scale, 1f);
             SpriteRenderer renderer = prop.AddComponent<SpriteRenderer>();
             renderer.sprite = Resources.Load<Sprite>(spritePath);
-            renderer.sortingOrder = 4;
+            YSortRenderer sort = prop.AddComponent<YSortRenderer>();
+            sort.Configure(renderer, footYOffset, 0, isStatic: true);
 
             BoxCollider2D trigger = prop.AddComponent<BoxCollider2D>();
             trigger.isTrigger = true;
-            trigger.size = new Vector2(1.35f, 1.55f);
+            trigger.size = new Vector2(1.35f / Mathf.Max(0.25f, scale), 1.55f / Mathf.Max(0.25f, scale));
 
             StoryPropInteractable interaction = prop.AddComponent<StoryPropInteractable>();
             interaction.Configure(displayName, dialogueId, requiredFlag, setFlag, string.Empty, verb, lockedHint);
@@ -303,10 +318,11 @@ namespace Rowbanic.Content
             npc.transform.position = position;
             SpriteRenderer renderer = npc.AddComponent<SpriteRenderer>();
             renderer.sprite = Resources.Load<Sprite>(spritePath);
-            renderer.sortingOrder = 4;
+            YSortRenderer sort = npc.AddComponent<YSortRenderer>();
+            sort.Configure(renderer, -1.0f, 0, isStatic: true);
             CircleCollider2D trigger = npc.AddComponent<CircleCollider2D>();
             trigger.isTrigger = true;
-            trigger.radius = 1.1f;
+            trigger.radius = 1.15f;
             StoryNpcInteractable interaction = npc.AddComponent<StoryNpcInteractable>();
             interaction.Configure(displayName, dialogueId);
             return interaction;
@@ -317,8 +333,17 @@ namespace Rowbanic.Content
             SpriteRenderer renderer = target.GetComponent<SpriteRenderer>();
             if (renderer == null)
                 renderer = target.AddComponent<SpriteRenderer>();
-            renderer.sprite = Resources.Load<Sprite>(resourcePath);
-            renderer.sortingOrder = 4;
+            if (!string.IsNullOrEmpty(resourcePath))
+            {
+                Sprite loaded = Resources.Load<Sprite>(resourcePath);
+                if (loaded != null)
+                    renderer.sprite = loaded;
+            }
+            if (target.GetComponent<YSortRenderer>() == null)
+            {
+                YSortRenderer sort = target.AddComponent<YSortRenderer>();
+                sort.Configure(renderer, -1.0f, 0, isStatic: true);
+            }
         }
     }
 }

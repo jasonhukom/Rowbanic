@@ -87,6 +87,8 @@ namespace Rowbanic.Persistence
                 parsed.completedChapterIds ??= new List<string>();
                 parsed.completedObjectiveIds ??= new List<string>();
                 parsed.storyFlags ??= new List<StoryFlagEntry>();
+                parsed.inventoryItems ??= new List<InventoryItemEntry>();
+                parsed.collectedWorldObjectIds ??= new List<string>();
 
                 data = parsed;
                 return true;

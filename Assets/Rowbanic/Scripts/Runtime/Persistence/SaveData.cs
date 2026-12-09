@@ -14,6 +14,17 @@ namespace Rowbanic.Persistence
     }
 
     /// <summary>
+    /// Serializable inventory item counter compatible with Unity JsonUtility.
+    /// </summary>
+    [Serializable]
+    public struct InventoryItemEntry
+    {
+        public string itemId;
+        public string displayName;
+        public int count;
+    }
+
+    /// <summary>
     /// Versioned Story Mode save-slot payload serialized to JSON on both PC and Mobile.
     /// </summary>
     [Serializable]
@@ -29,5 +40,7 @@ namespace Rowbanic.Persistence
         public List<string> completedChapterIds = new List<string>();
         public List<string> completedObjectiveIds = new List<string>();
         public List<StoryFlagEntry> storyFlags = new List<StoryFlagEntry>();
+        public List<InventoryItemEntry> inventoryItems = new List<InventoryItemEntry>();
+        public List<string> collectedWorldObjectIds = new List<string>();
     }
 }

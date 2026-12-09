@@ -30,6 +30,7 @@ namespace Rowbanic.Story
         public event Action<StoryChapterData> OnChapterCompleted;
         public event Action<string, bool> OnFlagChanged;
         public event Action<string> OnObjectiveCompleted;
+        public event Action<string, int> OnInventoryChanged;
 
         public void LoadChaptersFromResources()
         {
@@ -162,6 +163,56 @@ namespace Rowbanic.Story
         public bool IsObjectiveComplete(string objectiveId) =>
             !string.IsNullOrEmpty(objectiveId) && Progress.CompletedObjectiveIds.Contains(objectiveId);
 
+        public bool HasCollectedWorldItem(string worldObjectId) =>
+            !string.IsNullOrWhiteSpace(worldObjectId) && Progress.CollectedWorldObjectIds.Contains(worldObjectId);
+
+        public bool CollectWorldItem(string worldObjectId, string itemId, string displayName = "", int amount = 1)
+        {
+            if (string.IsNullOrWhiteSpace(itemId) || amount <= 0)
+                return false;
+
+            if (!string.IsNullOrWhiteSpace(worldObjectId) && !Progress.CollectedWorldObjectIds.Add(worldObjectId))
+                return false;
+
+            Progress.InventoryCounts.TryGetValue(itemId, out int existing);
+            int updated = existing + amount;
+            Progress.InventoryCounts[itemId] = updated;
+
+            if (!string.IsNullOrWhiteSpace(displayName))
+                Progress.InventoryDisplayNames[itemId] = displayName;
+            else if (!Progress.InventoryDisplayNames.ContainsKey(itemId))
+                Progress.InventoryDisplayNames[itemId] = itemId;
+
+            OnInventoryChanged?.Invoke(itemId, updated);
+            return true;
+        }
+
+        public int GetInventoryCount(string itemId)
+        {
+            if (string.IsNullOrWhiteSpace(itemId))
+                return 0;
+
+            return Progress.InventoryCounts.TryGetValue(itemId, out int count) ? count : 0;
+        }
+
+        public int GetTotalInventoryCount()
+        {
+            int total = 0;
+            foreach (int count in Progress.InventoryCounts.Values)
+                total += count;
+            return total;
+        }
+
+        public string GetItemDisplayName(string itemId)
+        {
+            if (string.IsNullOrWhiteSpace(itemId))
+                return string.Empty;
+
+            return Progress.InventoryDisplayNames.TryGetValue(itemId, out string label) && !string.IsNullOrWhiteSpace(label)
+                ? label
+                : itemId;
+        }
+
         public StoryObjectiveData GetCurrentActiveObjective()
         {
             StoryChapterData active = ActiveChapter;
@@ -194,6 +245,18 @@ namespace Rowbanic.Story
                     value = pair.Value
                 });
             }
+
+            foreach (KeyValuePair<string, int> pair in Progress.InventoryCounts)
+            {
+                data.inventoryItems.Add(new InventoryItemEntry
+                {
+                    itemId = pair.Key,
+                    displayName = GetItemDisplayName(pair.Key),
+                    count = pair.Value
+                });
+            }
+
+            data.collectedWorldObjectIds.AddRange(Progress.CollectedWorldObjectIds);
 
             return data;
         }
@@ -230,6 +293,28 @@ namespace Rowbanic.Story
                 {
                     if (!string.IsNullOrWhiteSpace(entry.key))
                         Progress.Flags[entry.key] = entry.value;
+                }
+            }
+
+            if (saveData.inventoryItems != null)
+            {
+                foreach (InventoryItemEntry entry in saveData.inventoryItems)
+                {
+                    if (!string.IsNullOrWhiteSpace(entry.itemId) && entry.count > 0)
+                    {
+                        Progress.InventoryCounts[entry.itemId] = entry.count;
+                        if (!string.IsNullOrWhiteSpace(entry.displayName))
+                            Progress.InventoryDisplayNames[entry.itemId] = entry.displayName;
+                    }
+                }
+            }
+
+            if (saveData.collectedWorldObjectIds != null)
+            {
+                foreach (string worldId in saveData.collectedWorldObjectIds)
+                {
+                    if (!string.IsNullOrWhiteSpace(worldId))
+                        Progress.CollectedWorldObjectIds.Add(worldId);
                 }
             }
         }

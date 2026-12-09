@@ -1,5 +1,6 @@
 using System;
 using Rowbanic.Core;
+using Rowbanic.Environment;
 using UnityEngine;
 
 namespace Rowbanic.Gameplay
@@ -46,6 +47,13 @@ namespace Rowbanic.Gameplay
                 animator = GetComponentInChildren<Animator>();
 
             _hasAnimatorController = animator != null && animator.runtimeAnimatorController != null;
+
+            if (spriteRenderer != null && GetComponent<YSortRenderer>() == null)
+            {
+                YSortRenderer ySort = gameObject.AddComponent<YSortRenderer>();
+                float footOffset = RowbanicCharacterSelection.UsesAnimatedSheet ? -0.90f : -0.85f;
+                ySort.Configure(spriteRenderer, footOffset, 0, isStatic: false);
+            }
 
             if (spriteAnimator == null)
                 spriteAnimator = GetComponentInChildren<RowbanicSpriteAnimator>();

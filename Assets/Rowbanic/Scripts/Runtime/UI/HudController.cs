@@ -14,6 +14,8 @@ namespace Rowbanic.UI
     {
         private Text _chapterTitleText;
         private Text _objectiveText;
+        private GameObject _inventoryPanel;
+        private Text _inventoryText;
         private GameObject _interactPromptBox;
         private Text _interactPromptText;
         private GameObject _toastBox;
@@ -62,6 +64,27 @@ namespace Rowbanic.UI
             _objectiveText.rectTransform.anchorMax = new Vector2(1f, 0.54f);
             _objectiveText.rectTransform.offsetMin = new Vector2(18f, 12f);
             _objectiveText.rectTransform.offsetMax = new Vector2(-18f, 0f);
+
+            // Top-left Collected Materials bar below Quest Tracker
+            Image bagPanel = UiHelpers.CreatePanel("InventoryTrackerPanel", safeAreaRoot, new Color(0.06f, 0.09f, 0.15f, 0.80f));
+            RectTransform bRect = bagPanel.rectTransform;
+            bRect.anchorMin = new Vector2(0f, 1f);
+            bRect.anchorMax = new Vector2(0f, 1f);
+            bRect.pivot = new Vector2(0f, 1f);
+            bRect.anchoredPosition = new Vector2(24f, -156f);
+            bRect.sizeDelta = new Vector2(540f, 42f);
+            _inventoryPanel = bagPanel.gameObject;
+
+            _inventoryText = UiHelpers.CreateText(
+                "InventorySummaryText",
+                bRect,
+                "Satchel: Empty (explore & collect materials)",
+                18,
+                TextAnchor.MiddleLeft,
+                new Color(0.86f, 0.93f, 0.85f, 1f));
+            UiHelpers.StretchFull(_inventoryText.rectTransform);
+            _inventoryText.rectTransform.offsetMin = new Vector2(16f, 4f);
+            _inventoryText.rectTransform.offsetMax = new Vector2(-16f, -4f);
 
             // Top-right Pause button (always clickable via Mouse or Touch)
             Button pauseBtn = UiHelpers.CreateButton(
@@ -114,6 +137,7 @@ namespace Rowbanic.UI
 
             BuildChapterCompleteOverlay(safeAreaRoot);
             RefreshQuestTracker();
+            RefreshInventoryTracker();
         }
 
         public void BindWorldTargets(InteractionDetector2D detector, ChapterExitPortal portal)
@@ -123,6 +147,14 @@ namespace Rowbanic.UI
 
             if (_portal != null)
                 _portal.OnPortalLockedFeedback -= ShowToast;
+
+            if (GameServices.Story != null)
+            {
+                GameServices.Story.OnChapterStarted -= HandleChapterChanged;
+                GameServices.Story.OnObjectiveCompleted -= HandleObjectiveChanged;
+                GameServices.Story.OnFlagChanged -= HandleFlagChanged;
+                GameServices.Story.OnInventoryChanged -= HandleInventoryChanged;
+            }
 
             _detector = detector;
             _portal = portal;
@@ -141,9 +173,10 @@ namespace Rowbanic.UI
         {
             if (GameServices.Story != null)
             {
-                GameServices.Story.OnChapterStarted += _ => RefreshQuestTracker();
-                GameServices.Story.OnObjectiveCompleted += _ => RefreshQuestTracker();
-                GameServices.Story.OnFlagChanged += (_, __) => RefreshQuestTracker();
+                GameServices.Story.OnChapterStarted += HandleChapterChanged;
+                GameServices.Story.OnObjectiveCompleted += HandleObjectiveChanged;
+                GameServices.Story.OnFlagChanged += HandleFlagChanged;
+                GameServices.Story.OnInventoryChanged += HandleInventoryChanged;
             }
 
             if (GameServices.Platform != null)
@@ -160,6 +193,14 @@ namespace Rowbanic.UI
 
             if (_portal != null)
                 _portal.OnPortalLockedFeedback -= ShowToast;
+
+            if (GameServices.Story != null)
+            {
+                GameServices.Story.OnChapterStarted -= HandleChapterChanged;
+                GameServices.Story.OnObjectiveCompleted -= HandleObjectiveChanged;
+                GameServices.Story.OnFlagChanged -= HandleFlagChanged;
+                GameServices.Story.OnInventoryChanged -= HandleInventoryChanged;
+            }
 
             if (GameServices.Platform != null)
                 GameServices.Platform.OnTouchVisibilityChanged -= RefreshInteractPrompt;
@@ -311,6 +352,41 @@ namespace Rowbanic.UI
 
             string hint = GameServices.Platform != null ? GameServices.Platform.InteractPromptHint : "Press [E]";
             _interactPromptText.text = $"{hint}  —  {_detector.CurrentTarget.DisplayPrompt}";
+        }
+
+        private void HandleChapterChanged(StoryChapterData _)
+        {
+            RefreshQuestTracker();
+            RefreshInventoryTracker();
+        }
+
+        private void HandleObjectiveChanged(string _) => RefreshQuestTracker();
+        private void HandleFlagChanged(string _, bool __) => RefreshQuestTracker();
+        private void HandleInventoryChanged(string _, int __) => RefreshInventoryTracker();
+
+        private void RefreshInventoryTracker()
+        {
+            if (_inventoryText == null || _inventoryPanel == null || GameServices.Story == null)
+                return;
+
+            int total = GameServices.Story.GetTotalInventoryCount();
+            if (total <= 0)
+            {
+                _inventoryText.text = "Satchel: Empty — press [E] near sparkling materials";
+                return;
+            }
+
+            var parts = new System.Collections.Generic.List<string>();
+            foreach (System.Collections.Generic.KeyValuePair<string, int> pair in GameServices.Story.Progress.InventoryCounts)
+            {
+                if (pair.Value <= 0)
+                    continue;
+
+                string label = GameServices.Story.GetItemDisplayName(pair.Key);
+                parts.Add($"{label}: {pair.Value}");
+            }
+
+            _inventoryText.text = $"Satchel ({total}): {string.Join("  •  ", parts)}";
         }
 
         private void RefreshQuestTracker()

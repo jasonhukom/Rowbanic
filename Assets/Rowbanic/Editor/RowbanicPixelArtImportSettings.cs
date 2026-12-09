@@ -23,7 +23,7 @@ public class RowbanicPixelArtImportSettings : AssetPostprocessor
 
         importer.spritePixelsPerUnit = isHiResRowbanic
             ? 32
-            : (assetPath.Contains("/Tiles/") || assetPath.Contains("/Props/") || assetPath.Contains("/Characters/") ? 16 : 100);
+            : (assetPath.Contains("/Tiles/") || assetPath.Contains("/Props/") || assetPath.Contains("/Characters/") || assetPath.Contains("/Adventure/") ? 16 : 100);
 
         if (assetPath.Contains("ui_button_") || assetPath.Contains("ui_dialogue_panel") || assetPath.Contains("ui_dialogue_choice_"))
         {

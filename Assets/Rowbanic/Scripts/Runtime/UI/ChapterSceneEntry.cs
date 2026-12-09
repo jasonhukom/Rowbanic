@@ -1,5 +1,6 @@
 using Rowbanic.Core;
 using Rowbanic.Content;
+using Rowbanic.Environment;
 using Rowbanic.Gameplay;
 using Rowbanic.Input;
 using Rowbanic.Persistence;
@@ -115,6 +116,12 @@ namespace Rowbanic.UI
                 follow = cam.gameObject.AddComponent<CameraFollow2D>();
 
             follow.SetTarget(target);
+            if (chapterId == "ch01_girlfriend_quest")
+            {
+                follow.SetBounds(new Vector2(-8.2f, -4.4f), new Vector2(12.2f, 4.4f));
+                return;
+            }
+
             float maxX = chapterId == "ch02_sun_hostage" ? 25f :
                          chapterId == "ch04_depression_finale" ? 21f :
                          chapterId == "ch03_confrontation" ? 15f : 14f;
@@ -141,33 +148,44 @@ namespace Rowbanic.UI
                 out string[] propKeys);
 
             var worldRoot = new GameObject("World_" + chapterId);
+            bool isChapterOne = chapterId == "ch01_girlfriend_quest";
 
-            Sprite groundSprite = AssetCatalog.LoadOptionalSprite(groundKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.GroundTile);
-            var groundGo = new GameObject("GroundFloor");
-            groundGo.transform.SetParent(worldRoot.transform);
-            SpriteRenderer groundRenderer = groundGo.AddComponent<SpriteRenderer>();
-            groundRenderer.sprite = groundSprite;
-            groundRenderer.drawMode = SpriteDrawMode.Tiled;
-            groundRenderer.size = new Vector2(54f, 20f);
-            groundRenderer.sortingOrder = -10;
+            if (isChapterOne)
+            {
+                new EnvironmentMapBuilder().BuildMap(Chapter01MapLayout.CreateDefinition(), worldRoot.transform);
+            }
+            else
+            {
+                Sprite groundSprite = AssetCatalog.LoadOptionalSprite(groundKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.GroundTile);
+                var groundGo = new GameObject("GroundFloor");
+                groundGo.transform.SetParent(worldRoot.transform);
+                SpriteRenderer groundRenderer = groundGo.AddComponent<SpriteRenderer>();
+                groundRenderer.sprite = groundSprite;
+                groundRenderer.drawMode = SpriteDrawMode.Tiled;
+                groundRenderer.size = new Vector2(54f, 20f);
+                groundRenderer.sortingOrder = EnvironmentSortBands.BaseGroundOrder;
 
-            Sprite wallSprite = AssetCatalog.LoadOptionalSprite(wallKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.WallTile);
-            CreateWall(worldRoot.transform, "Wall_Top", wallSprite, new Vector2(0f, 10.5f), new Vector2(54f, 1f));
-            CreateWall(worldRoot.transform, "Wall_Bottom", wallSprite, new Vector2(0f, -10.5f), new Vector2(54f, 1f));
-            CreateWall(worldRoot.transform, "Wall_Left", wallSprite, new Vector2(-26.5f, 0f), new Vector2(1f, 20f));
-            CreateWall(worldRoot.transform, "Wall_Right", wallSprite, new Vector2(26.5f, 0f), new Vector2(1f, 20f));
+                Sprite wallSprite = AssetCatalog.LoadOptionalSprite(wallKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.WallTile);
+                CreateWall(worldRoot.transform, "Wall_Top", wallSprite, new Vector2(0f, 10.5f), new Vector2(54f, 1f));
+                CreateWall(worldRoot.transform, "Wall_Bottom", wallSprite, new Vector2(0f, -10.5f), new Vector2(54f, 1f));
+                CreateWall(worldRoot.transform, "Wall_Left", wallSprite, new Vector2(-26.5f, 0f), new Vector2(1f, 20f));
+                CreateWall(worldRoot.transform, "Wall_Right", wallSprite, new Vector2(26.5f, 0f), new Vector2(1f, 20f));
 
-            PlaceDecorativeProps(worldRoot.transform, propKeys);
+                PlaceDecorativeProps(worldRoot.transform, propKeys);
+            }
 
             var playerGo = new GameObject("Player_Rowbanic");
-            playerGo.transform.position = new Vector3(-3f, 0f, 0f);
+            playerGo.transform.position = isChapterOne ? Chapter01MapLayout.PlayerSpawnPosition : new Vector3(-3f, 0f, 0f);
             SpriteRenderer playerSr = playerGo.AddComponent<SpriteRenderer>();
             playerSr.sprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.PlayerMenu)
                 ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.Protagonist);
+            playerSr.sortingLayerName = "Default";
             playerSr.sortingOrder = 5;
 
-            BoxCollider2D playerCol = playerGo.AddComponent<BoxCollider2D>();
-            playerCol.size = new Vector2(0.85f, 0.85f);
+            CapsuleCollider2D playerCol = playerGo.AddComponent<CapsuleCollider2D>();
+            playerCol.direction = CapsuleDirection2D.Horizontal;
+            playerCol.offset = new Vector2(0f, -0.58f);
+            playerCol.size = new Vector2(0.64f, 0.42f);
 
             RowbanicSpriteAnimator playerAnimator = playerGo.AddComponent<RowbanicSpriteAnimator>();
             playerAnimator.Configure(playerSr, null, 32f, enableAutoBlink: true, unscaledTime: false);
@@ -177,11 +195,12 @@ namespace Rowbanic.UI
 
             var npcGo = new GameObject("NPC_" + partnerName.Replace(" ", string.Empty));
             npcGo.transform.SetParent(worldRoot.transform);
-            npcGo.transform.position = new Vector3(0.5f, 0.8f, 0f);
+            npcGo.transform.position = isChapterOne ? Chapter01MapLayout.LunaPosition : new Vector3(0.5f, 0.8f, 0f);
             SpriteRenderer npcSr = npcGo.AddComponent<SpriteRenderer>();
             npcSr.sprite = AssetCatalog.LoadOptionalSprite(partnerSpriteKey)
                 ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.ElderNpc);
-            npcSr.sortingOrder = 4;
+            YSortRenderer npcSort = npcGo.AddComponent<YSortRenderer>();
+            npcSort.Configure(npcSr, -1.0f, 0, isStatic: true);
 
             CircleCollider2D npcTrigger = npcGo.AddComponent<CircleCollider2D>();
             npcTrigger.isTrigger = true;
@@ -192,15 +211,16 @@ namespace Rowbanic.UI
 
             var portalGo = new GameObject("ChapterExitPortal");
             portalGo.transform.SetParent(worldRoot.transform);
-            portalGo.transform.position = new Vector3(5.5f, 0f, 0f);
+            portalGo.transform.position = isChapterOne ? Chapter01MapLayout.ExitPortalPosition : new Vector3(5.5f, 0f, 0f);
             SpriteRenderer portalSr = portalGo.AddComponent<SpriteRenderer>();
             portalSr.sprite = AssetCatalog.LoadOptionalSprite(portalSpriteKey)
                 ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.ChapterPortal);
-            portalSr.sortingOrder = 3;
+            YSortRenderer portalSort = portalGo.AddComponent<YSortRenderer>();
+            portalSort.Configure(portalSr, -1.35f, 0, isStatic: true);
 
             CircleCollider2D portalTrigger = portalGo.AddComponent<CircleCollider2D>();
             portalTrigger.isTrigger = true;
-            portalTrigger.radius = 1.15f;
+            portalTrigger.radius = 1.25f;
 
             portal = portalGo.AddComponent<ChapterExitPortal>();
             portal.Configure(portalName, requiredFlag, string.Empty, lockedHint);
