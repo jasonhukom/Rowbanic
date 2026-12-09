@@ -116,7 +116,9 @@ namespace Rowbanic.UI
                     new Vector2(0f, 104f), 26);
                 button.transform.localPosition = new Vector3(0f, 150f - (slot * 124f), 0f);
             }
-            CreateOverlayBackButton(panel, "BackFromSaves", -270f, () => ShowMain());
+            UiHelpers.CreateButton("ChapterSelectFromSaves", panel, "CHAPTER SELECT", OpenChapterSelect,
+                new Vector2(420f, 72f), 26).transform.localPosition = new Vector3(0f, -205f, 0f);
+            CreateOverlayBackButton(panel, "BackFromSaves", -292f, () => ShowMain());
             _savesPanel.SetActive(false);
         }
 
@@ -402,7 +404,7 @@ Explore the world, meet its characters, and shape the journey.",
         private Button _button;
         private string _normal;
         private string _hover;
-        private string _disabled;
+        private string _disabled;\n        private string _pressed;
 
         public void Configure(Button button, Image label, string normal, string hover, string disabled, string fallback)
         {
@@ -410,7 +412,7 @@ Explore the world, meet its characters, and shape the journey.",
             _label = label;
             _normal = normal;
             _hover = hover;
-            _disabled = disabled;
+            _disabled = disabled;\n            _pressed = normal.Replace("_normal", "_pressed");
             if (_label != null && _label.sprite == null)
             {
                 Text text = new GameObject("FallbackText", typeof(RectTransform), typeof(Text)).GetComponent<Text>();
@@ -433,7 +435,7 @@ Explore the world, meet its characters, and shape the journey.",
         public void OnPointerDown(UnityEngine.EventSystems.PointerEventData eventData) { }
         public void OnPointerUp(UnityEngine.EventSystems.PointerEventData eventData) => Refresh();
 
-        private void Refresh() => Set(_button != null && !_button.interactable ? _disabled : _normal);
+        private void Refresh() => Set(_button != null && !_button.interactable && !string.IsNullOrEmpty(_disabled) ? _disabled : _normal);
         private void Set(string key)
         {
             if (_label == null || string.IsNullOrEmpty(key)) return;
