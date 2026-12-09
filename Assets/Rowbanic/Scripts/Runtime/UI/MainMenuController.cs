@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Rowbanic.Core;
+using Rowbanic.Gameplay;
 using Rowbanic.Persistence;
 using Rowbanic.Story;
 using UnityEngine;
@@ -309,15 +310,16 @@ namespace Rowbanic.UI
 
             RectTransform optionsRect = UiHelpers.CreateRectTransform("CharacterStyleOptions", parent);
             optionsRect.anchorMin = optionsRect.anchorMax = new Vector2(0.5f, 0.5f);
-            optionsRect.anchoredPosition = new Vector2(520f, 88f);
-            optionsRect.sizeDelta = new Vector2(360f, 128f);
+            optionsRect.anchoredPosition = new Vector2(520f, 58f);
+            optionsRect.sizeDelta = new Vector2(360f, 188f);
             Image optionsBackground = optionsRect.gameObject.AddComponent<Image>();
             optionsBackground.color = UiHelpers.PanelDark;
             _characterOptionsPanel = optionsRect.gameObject;
 
-            _characterOptionButtons = new Button[2];
-            CreateCharacterOption(optionsRect, 0, RowbanicCharacterVariant.Minecraft, 31f);
-            CreateCharacterOption(optionsRect, 1, RowbanicCharacterVariant.Roblox, -31f);
+            _characterOptionButtons = new Button[3];
+            CreateCharacterOption(optionsRect, 0, RowbanicCharacterVariant.Default, 58f);
+            CreateCharacterOption(optionsRect, 1, RowbanicCharacterVariant.Minecraft, 0f);
+            CreateCharacterOption(optionsRect, 2, RowbanicCharacterVariant.Roblox, -58f);
 
             RefreshCharacterPicker();
             _characterOptionsPanel.SetActive(false);
@@ -366,9 +368,23 @@ namespace Rowbanic.UI
 
             if (_characterImage != null)
             {
-                Sprite sprite = RowbanicCharacterSelection.LoadCurrentSprite();
-                if (sprite != null)
-                    _characterImage.sprite = sprite;
+                RowbanicSpriteAnimator animator = _characterImage.GetComponent<RowbanicSpriteAnimator>();
+                if (animator == null)
+                    animator = _characterImage.gameObject.AddComponent<RowbanicSpriteAnimator>();
+
+                if (RowbanicCharacterSelection.UsesAnimatedSheet)
+                {
+                    animator.enabled = true;
+                    animator.Configure(null, _characterImage, 100f, enableAutoBlink: true, unscaledTime: true);
+                    animator.Play("idle", 6f, loop: true);
+                }
+                else
+                {
+                    animator.enabled = false;
+                    Sprite sprite = RowbanicCharacterSelection.LoadCurrentSprite();
+                    if (sprite != null)
+                        _characterImage.sprite = sprite;
+                }
             }
         }
 

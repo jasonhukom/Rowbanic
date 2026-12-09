@@ -14,12 +14,6 @@ TextureImporter:
   - first:
       213: 7928033182524574886
     second: char_rowbanic_idle_sheet_3
-  - first:
-      213: -5244885693594953934
-    second: char_rowbanic_idle_sheet_4
-  - first:
-      213: 6094597215380348807
-    second: char_rowbanic_idle_sheet_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -66,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -131,12 +125,12 @@ TextureImporter:
       name: char_rowbanic_idle_sheet_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 24
-        height: 28
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +147,12 @@ TextureImporter:
       name: char_rowbanic_idle_sheet_1
       rect:
         serializedVersion: 2
-        x: 35
+        x: 64
         y: 0
-        width: 24
-        height: 28
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -175,12 +169,12 @@ TextureImporter:
       name: char_rowbanic_idle_sheet_2
       rect:
         serializedVersion: 2
-        x: 67
+        x: 128
         y: 0
-        width: 24
-        height: 28
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -197,12 +191,12 @@ TextureImporter:
       name: char_rowbanic_idle_sheet_3
       rect:
         serializedVersion: 2
-        x: 100
+        x: 192
         y: 0
-        width: 24
-        height: 28
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -211,50 +205,6 @@ TextureImporter:
       bones: []
       spriteID: 6ac03ebcc28060e60800000000000000
       internalID: 7928033182524574886
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: char_rowbanic_idle_sheet_4
-      rect:
-        serializedVersion: 2
-        x: 132
-        y: 0
-        width: 24
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2379eb1104c6637b0800000000000000
-      internalID: -5244885693594953934
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: char_rowbanic_idle_sheet_5
-      rect:
-        serializedVersion: 2
-        x: 164
-        y: 0
-        width: 24
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 78f94d770eb549450800000000000000
-      internalID: 6094597215380348807
       vertices: []
       indices: 
       edges: []
@@ -277,8 +227,6 @@ TextureImporter:
       char_rowbanic_idle_sheet_1: 7009856182610506302
       char_rowbanic_idle_sheet_2: 6455151660968198920
       char_rowbanic_idle_sheet_3: 7928033182524574886
-      char_rowbanic_idle_sheet_4: -5244885693594953934
-      char_rowbanic_idle_sheet_5: 6094597215380348807
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

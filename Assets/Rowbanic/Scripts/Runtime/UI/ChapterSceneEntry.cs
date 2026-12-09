@@ -169,6 +169,9 @@ namespace Rowbanic.UI
             BoxCollider2D playerCol = playerGo.AddComponent<BoxCollider2D>();
             playerCol.size = new Vector2(0.85f, 0.85f);
 
+            RowbanicSpriteAnimator playerAnimator = playerGo.AddComponent<RowbanicSpriteAnimator>();
+            playerAnimator.Configure(playerSr, null, 32f, enableAutoBlink: true, unscaledTime: false);
+
             player = playerGo.AddComponent<TopDownPlayerController2D>();
             playerGo.AddComponent<InteractionDetector2D>();
 

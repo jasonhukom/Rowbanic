@@ -17,6 +17,7 @@ namespace Rowbanic.Gameplay
         [Header("Optional Visuals")]
         [SerializeField] private SpriteRenderer spriteRenderer;
         [SerializeField] private Animator animator;
+        [SerializeField] private RowbanicSpriteAnimator spriteAnimator;
 
         private static readonly int AnimMoveX = Animator.StringToHash("MoveX");
         private static readonly int AnimMoveY = Animator.StringToHash("MoveY");
@@ -41,14 +42,35 @@ namespace Rowbanic.Gameplay
             if (spriteRenderer == null)
                 spriteRenderer = GetComponentInChildren<SpriteRenderer>();
 
-            Sprite selectedCharacter = RowbanicCharacterSelection.LoadCurrentSprite();
-            if (spriteRenderer != null && selectedCharacter != null)
-                spriteRenderer.sprite = selectedCharacter;
-
             if (animator == null)
                 animator = GetComponentInChildren<Animator>();
 
             _hasAnimatorController = animator != null && animator.runtimeAnimatorController != null;
+
+            if (spriteAnimator == null)
+                spriteAnimator = GetComponentInChildren<RowbanicSpriteAnimator>();
+
+            if (RowbanicCharacterSelection.UsesAnimatedSheet)
+            {
+                if (spriteAnimator == null && spriteRenderer != null && !_hasAnimatorController)
+                    spriteAnimator = gameObject.AddComponent<RowbanicSpriteAnimator>();
+
+                if (spriteAnimator != null)
+                {
+                    spriteAnimator.enabled = true;
+                    spriteAnimator.Configure(spriteRenderer, null, 32f, enableAutoBlink: true, unscaledTime: false);
+                    spriteAnimator.Play("idle", 6f, loop: true);
+                }
+            }
+            else
+            {
+                if (spriteAnimator != null)
+                    spriteAnimator.enabled = false;
+
+                Sprite selectedCharacter = RowbanicCharacterSelection.LoadCurrentSprite();
+                if (spriteRenderer != null && selectedCharacter != null)
+                    spriteRenderer.sprite = selectedCharacter;
+            }
         }
 
         private void OnEnable()
@@ -115,6 +137,33 @@ namespace Rowbanic.Gameplay
         {
             if (spriteRenderer != null && Mathf.Abs(move.x) > 0.05f)
                 spriteRenderer.flipX = move.x < 0f;
+
+            if (spriteAnimator != null && spriteAnimator.enabled && RowbanicCharacterSelection.UsesAnimatedSheet)
+            {
+                GameState state = GameServices.Bootstrapper != null
+                    ? GameServices.Bootstrapper.CurrentState
+                    : GameState.Playing;
+
+                if (state == GameState.Dialogue)
+                {
+                    spriteAnimator.Play("talk", 8f, loop: true);
+                }
+                else if (state == GameState.ChapterComplete)
+                {
+                    spriteAnimator.Play("celebrating", 8f, loop: true);
+                }
+                else if (move.sqrMagnitude > 0.01f)
+                {
+                    if (_isSprinting)
+                        spriteAnimator.Play("run", 12f, loop: true);
+                    else
+                        spriteAnimator.Play("walk", 9f, loop: true);
+                }
+                else
+                {
+                    spriteAnimator.Play("idle", 6f, loop: true);
+                }
+            }
 
             if (!_hasAnimatorController || animator == null)
                 return;

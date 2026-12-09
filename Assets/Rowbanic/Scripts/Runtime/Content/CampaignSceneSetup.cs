@@ -195,9 +195,9 @@ namespace Rowbanic.Content
                     CreateProp(root, "BridgeAssembly", new Vector3(4f, 0f, 0f), "Art/Environment/Props/env_bridge_piece_day",
                         "River Bridge", "dlg_ch01_bridge", "ch01_luna_met", "ch01_bridge_complete", "Build", "Meet Luna before starting the bridge.");
                     CreateProp(root, "PoppyFlower", new Vector3(6f, 0f, 0f), "Art/Environment/Props/env_flower_red_day",
-                        "Poppy for Luna", "dlg_ch01_flower", "ch01_bridge_complete", "ch01_flower_found", "", "Pick", "Build the bridge with Luna first.");
+                        "Poppy for Luna", "dlg_ch01_flower", "ch01_bridge_complete", "ch01_flower_found", "Pick", "Build the bridge with Luna first.");
                     CreateProp(root, "UndergroundBaseEntrance", new Vector3(8f, 0f, 0f), "Art/Environment/Props/env_signpost_day",
-                        "Underground Base", "dlg_ch01_proposal", "ch01_flower_found", "ch01_base_entered", "", "Enter", "Bring the flower to Luna first.");
+                        "Underground Base", "dlg_ch01_proposal", "ch01_flower_found", "ch01_base_entered", "Enter", "Bring the flower to Luna first.");
                     break;
             }
         }
@@ -228,7 +228,7 @@ namespace Rowbanic.Content
             }
 
             CreateProp(root, "PuppyDistraction", new Vector3(17.5f, 0f, 0f), "Art/Environment/Props/env_puppy_day",
-                "Puppy Distraction", "dlg_ch02_puppy", "ch02_checkpoint_64", "ch02_puppy_found", "", "Use", "Reach 64% before finding the distraction.");
+                "Puppy Distraction", "dlg_ch02_puppy", "ch02_checkpoint_64", "ch02_puppy_found", "Use", "Reach 64% before finding the distraction.");
 
             GameObject finish = new GameObject("Sunshine100Percent");
             finish.transform.SetParent(root, false);
