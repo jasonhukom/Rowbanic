@@ -1,0 +1,37 @@
+{
+  "chapterId": "ch03_confrontation",
+  "chapterNumber": 3,
+  "title": "The Confrontation",
+  "subtitle": "A short hallway interlude.",
+  "description": "After the blue hand closes the door, Rowbanic and his friends check the hallway, investigate the room, and decide to face the mystery together.",
+  "sceneName": "Chapter03_Confrontation",
+  "openingDialogueId": "dlg_ch03_intro",
+  "completionDialogueId": "dlg_ch03_outro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch02_sun_hostage",
+  "requiredFlagToUnlock": "ch02_complete",
+  "completionFlag": "ch03_complete",
+  "objectives": [
+    {
+      "objectiveId": "ch03_see_hand",
+      "title": "Notice the blue hand",
+      "description": "Start in the hallway after the door slams.",
+      "completionFlag": "ch03_blue_hand_seen",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch03_check_room",
+      "title": "Check the open room",
+      "description": "Look for a clue inside Roblox Rowbanic’s room.",
+      "completionFlag": "ch03_room_checked",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch03_find_clue",
+      "title": "Find the blue hand clue",
+      "description": "Inspect the strange mark and tell your friends.",
+      "completionFlag": "ch03_clue_found",
+      "isOptional": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch03_intro",
+  "title": "The hallway interlude",
+  "lines": [
+    {
+      "lineId": "i1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "That door definitely slammed by itself. The blue hand came from Roblox Rowbanic’s room.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch03_blue_hand_seen",
+      "nextLineId": "i2",
+      "choices": []
+    },
+    {
+      "lineId": "i2",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "Stay together. We can check the room, then decide what to do. No need to rush into the dark.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

@@ -7,8 +7,18 @@
     "mipmapEnabled": false,
     "worldSpritePPU": 16
   },
-  "asset_count": 195,
+  "asset_count": 218,
   "assets": [
+    {
+      "file": "Resources/Art/Characters/char_elder_npc_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 915
+    },
     {
       "file": "Resources/Art/Characters/char_friend_idle_sheet.png",
       "format": "png",
@@ -70,6 +80,26 @@
       "bytes": 652
     },
     {
+      "file": "Resources/Art/Characters/char_protagonist_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 1202
+    },
+    {
+      "file": "Resources/Art/Characters/char_red_villain.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        80
+      ],
+      "mode": "RGBA",
+      "bytes": 411
+    },
+    {
       "file": "Resources/Art/Characters/char_rowbanic_idle_sheet.png",
       "format": "png",
       "dimensions": [
@@ -83,11 +113,31 @@
       "file": "Resources/Art/Characters/char_rowbanic_menu.png",
       "format": "png",
       "dimensions": [
-        32,
-        32
+        64,
+        96
       ],
       "mode": "RGBA",
-      "bytes": 396
+      "bytes": 610
+    },
+    {
+      "file": "Resources/Art/Characters/char_rowbanic_minecraft.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        96
+      ],
+      "mode": "RGBA",
+      "bytes": 610
+    },
+    {
+      "file": "Resources/Art/Characters/char_rowbanic_roblox.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        96
+      ],
+      "mode": "RGBA",
+      "bytes": 680
     },
     {
       "file": "Resources/Art/Characters/char_rowbanic_walk_sheet.png",
@@ -98,6 +148,16 @@
       ],
       "mode": "RGBA",
       "bytes": 645
+    },
+    {
+      "file": "Resources/Art/Characters/char_seek_boss.png",
+      "format": "png",
+      "dimensions": [
+        96,
+        80
+      ],
+      "mode": "RGBA",
+      "bytes": 582
     },
     {
       "file": "Resources/Art/Characters/char_sun_idle_sheet.png",
@@ -540,6 +600,16 @@
       "bytes": 185
     },
     {
+      "file": "Resources/Art/Environment/Props/env_blue_handprint.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 199
+    },
+    {
       "file": "Resources/Art/Environment/Props/env_bridge_piece_day.png",
       "format": "png",
       "dimensions": [
@@ -638,6 +708,26 @@
       ],
       "mode": "RGBA",
       "bytes": 351
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_door_room_night.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 191
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_energy_cube.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 243
     },
     {
       "file": "Resources/Art/Environment/Props/env_flower_red_day.png",
@@ -800,6 +890,16 @@
       "bytes": 251
     },
     {
+      "file": "Resources/Art/Environment/Props/env_puppy_day.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 239
+    },
+    {
       "file": "Resources/Art/Environment/Props/env_rock_day.png",
       "format": "png",
       "dimensions": [
@@ -898,6 +998,16 @@
       ],
       "mode": "RGBA",
       "bytes": 363
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_ufo.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 347
     },
     {
       "file": "Resources/Art/Environment/Sky/env_moon.png",
@@ -1140,6 +1250,46 @@
       "bytes": 375
     },
     {
+      "file": "Resources/Art/Environment/env_chapter_portal_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 2216
+    },
+    {
+      "file": "Resources/Art/Environment/env_ground_tile_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 332
+    },
+    {
+      "file": "Resources/Art/Environment/env_wall_tile_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 412
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_elder_neutral_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 2085
+    },
+    {
       "file": "Resources/Art/Portraits/portrait_friend.png",
       "format": "png",
       "dimensions": [
@@ -1160,6 +1310,26 @@
       "bytes": 794
     },
     {
+      "file": "Resources/Art/Portraits/portrait_protagonist_neutral_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 1900
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_red_villain.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 622
+    },
+    {
       "file": "Resources/Art/Portraits/portrait_rowbanic.png",
       "format": "png",
       "dimensions": [
@@ -1178,6 +1348,16 @@
       ],
       "mode": "RGBA",
       "bytes": 882
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_seek.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 973
     },
     {
       "file": "Resources/Art/Portraits/portrait_sun.png",
@@ -1958,6 +2138,56 @@
       ],
       "mode": "RGBA",
       "bytes": 248
+    },
+    {
+      "file": "Resources/Art/UI/ui_action_button_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 3517
+    },
+    {
+      "file": "Resources/Art/UI/ui_joystick_base_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 3146
+    },
+    {
+      "file": "Resources/Art/UI/ui_joystick_knob_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 1445
+    },
+    {
+      "file": "Resources/Art/UI/ui_logo_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        512,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 4382
+    },
+    {
+      "file": "Resources/Art/UI/ui_panel_frame_placeholder.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 230
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch03_roommate",
+  "title": "Check in with IRL Rowbanic",
+  "lines": [
+    {
+      "lineId": "m1",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "This is the room we saw from the hallway. The door should not be open. Are you ready to take a look?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "m2",
+      "choices": []
+    },
+    {
+      "lineId": "m2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I am nervous, but I would rather check with everyone here than make up a scarier story in my head.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

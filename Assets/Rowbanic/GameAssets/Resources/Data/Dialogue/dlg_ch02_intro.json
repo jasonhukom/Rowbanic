@@ -1,24 +1,24 @@
 {
   "sequenceId": "dlg_ch02_intro",
-  "title": "dlg_ch02_intro",
+  "title": "The Sunshine challenge",
   "lines": [
     {
       "lineId": "s1",
-      "speakerId": "friend",
-      "speakerName": "Friend",
-      "portraitResourceKey": "Art/Portraits/portrait_friend",
-      "text": "Welcome to the canyon. Today's forecast: extremely dramatic sunshine.",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "My phone is still confiscated, but at least I have the PC. I was just about to relax when the Sun showed up in my room.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
+      "setFlagOnDisplay": "ch02_hostage_started",
       "nextLineId": "s2",
       "choices": []
     },
     {
       "lineId": "s2",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "The sun has been following us for three screens. At this point it owes us rent.",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "You are playing Sunshine. Make it exciting! More pizzazz! I am watching every attempt.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
       "nextLineId": "s3",
@@ -26,10 +26,10 @@
     },
     {
       "lineId": "s3",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "The old lookout has shade. We can use the reflector tiles to open the gate.",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Okay, okay. I will try Sunshine. This is a game challenge, right? Nobody is actually in danger?",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
       "nextLineId": "s4",
@@ -37,62 +37,23 @@
     },
     {
       "lineId": "s4",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "A puzzle. Finally, a problem that can be solved by moving shiny squares.",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "Correct! It is just a game. Now go!",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "",
-      "choices": [
-        {
-          "choiceText": "Inspect the shadow markers.",
-          "nextLineId": "s5",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch02_shade_route_found",
-          "completeObjectiveId": ""
-        },
-        {
-          "choiceText": "Check the reflector diagram first.",
-          "nextLineId": "s6",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch02_shade_route_found",
-          "completeObjectiveId": ""
-        }
-      ]
+      "setFlagOnDisplay": "ch02_run_started",
+      "nextLineId": "s5",
+      "choices": []
     },
     {
       "lineId": "s5",
-      "speakerId": "friend",
-      "speakerName": "Friend",
-      "portraitResourceKey": "Art/Portraits/portrait_friend",
-      "text": "The shadows make a safe path to the tiles. Follow the cool-colored stones.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "s7",
-      "choices": []
-    },
-    {
-      "lineId": "s6",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "The diagram shows the order. Let's line up the reflectors from left to right.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "s7",
-      "choices": []
-    },
-    {
-      "lineId": "s7",
       "speakerId": "rowbanic",
       "speakerName": "Rowbanic",
       "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "Reflectors aligned. Gate open. Sun: respectfully, please mind your business.",
+      "text": "Future me: I am not good at this. My friends are already sending messages telling me to stop before I lose my mind.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "ch02_mirrors_aligned",
+      "setFlagOnDisplay": "",
       "nextLineId": "__END__",
       "choices": []
     }

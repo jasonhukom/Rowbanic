@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch04_seek_defeated",
+  "title": "Because I am Rowbanic",
+  "lines": [
+    {
+      "lineId": "s3",
+      "speakerId": "roblox",
+      "speakerName": "Roblox Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The cube is working! I can hold the vortex open.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "s4",
+      "choices": []
+    },
+    {
+      "lineId": "s4",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Because I am Rowbanic!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "s5",
+      "choices": []
+    },
+    {
+      "lineId": "s5",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "Seek’s energy breaks apart. The village is safe.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

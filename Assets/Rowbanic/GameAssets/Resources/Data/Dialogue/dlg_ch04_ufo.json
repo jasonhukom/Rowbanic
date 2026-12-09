@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch04_ufo",
+  "title": "The Red Villain leaves",
+  "lines": [
+    {
+      "lineId": "u1",
+      "speakerId": "villain",
+      "speakerName": "Red Villain",
+      "portraitResourceKey": "Art/Portraits/portrait_red_villain",
+      "text": "This is not over! My UFO is still working!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "u2",
+      "choices": []
+    },
+    {
+      "lineId": "u2",
+      "speakerId": "roblox",
+      "speakerName": "Roblox Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "It is over for today. Go home before you make this worse.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "u3",
+      "choices": []
+    },
+    {
+      "lineId": "u3",
+      "speakerId": "villain",
+      "speakerName": "Red Villain",
+      "portraitResourceKey": "Art/Portraits/portrait_red_villain",
+      "text": "My controls are jammed!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

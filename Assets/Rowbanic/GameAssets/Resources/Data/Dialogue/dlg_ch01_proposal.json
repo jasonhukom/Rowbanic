@@ -1,0 +1,89 @@
+{
+  "sequenceId": "dlg_ch01_proposal",
+  "title": "The underground invitation",
+  "lines": [
+    {
+      "lineId": "p1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I brought you down here to show you the rose bushes. Also... would you like to hang out again sometime? No pressure if you would rather keep it friendly.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p2",
+      "choices": []
+    },
+    {
+      "lineId": "p2",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "I like playing together, but I do not want a date. Let us stay friends, okay?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "",
+      "choices": [
+        {
+          "choiceText": "Accept her answer and keep playing together.",
+          "nextLineId": "p3a",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_respectful_choice",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Try the silly stone-button prank, then apologize.",
+          "nextLineId": "p3b",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_lava_prank",
+          "completeObjectiveId": ""
+        }
+      ]
+    },
+    {
+      "lineId": "p3a",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Okay. Thanks for telling me. We are still friends, and I will not make this awkward.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p4",
+      "choices": []
+    },
+    {
+      "lineId": "p3b",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The button triggers a harmless pixel-lava gag; Luna instantly respawns at the village. That was not cool of me. I am sorry.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p3c",
+      "choices": []
+    },
+    {
+      "lineId": "p3c",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Thanks for apologizing. Let us stay in the village and build something instead.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p4",
+      "choices": []
+    },
+    {
+      "lineId": "p4",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "A rejection stings, but it is not a reason to be mean. We can still be friends.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch01_proposal_resolved",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

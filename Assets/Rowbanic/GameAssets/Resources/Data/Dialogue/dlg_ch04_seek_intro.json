@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch04_seek_intro",
+  "title": "Seek appears",
+  "lines": [
+    {
+      "lineId": "s1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Everyone stay close! I will use the cube to push through the vortex.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "s2",
+      "choices": []
+    },
+    {
+      "lineId": "s2",
+      "speakerId": "seek",
+      "speakerName": "Seek",
+      "portraitResourceKey": "Art/Portraits/portrait_seek",
+      "text": "[A deep, distorted roar shakes the battlefield.]",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

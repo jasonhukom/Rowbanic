@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch04_villain",
+  "title": "The recovery center",
+  "lines": [
+    {
+      "lineId": "v1",
+      "speakerId": "villain",
+      "speakerName": "Red Villain",
+      "portraitResourceKey": "Art/Portraits/portrait_red_villain",
+      "text": "You are busy talking? Perfect. I have charged the Seek recovery center and brought him back!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "v2",
+      "choices": []
+    },
+    {
+      "lineId": "v2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "You revived a giant vortex monster while we were trying to have a normal day?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "v3",
+      "choices": []
+    },
+    {
+      "lineId": "v3",
+      "speakerId": "villain",
+      "speakerName": "Red Villain",
+      "portraitResourceKey": "Art/Portraits/portrait_red_villain",
+      "text": "Meet me outside, heroes!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch04_seek_revived",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

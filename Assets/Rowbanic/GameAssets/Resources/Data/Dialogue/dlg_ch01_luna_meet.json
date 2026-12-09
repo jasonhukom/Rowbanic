@@ -1,0 +1,100 @@
+{
+  "sequenceId": "dlg_ch01_luna_meet",
+  "title": "Meet Luna",
+  "lines": [
+    {
+      "lineId": "l1",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Hey! Spawn is over here. I am ShaiLuna7363. Want to see the village?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "l2",
+      "choices": []
+    },
+    {
+      "lineId": "l2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Absolutely. I have a totally normal amount of Minecraft knowledge. I watched three tutorials.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "l3",
+      "choices": []
+    },
+    {
+      "lineId": "l3",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "I am two years older, by the way. I am here to play and make friends. No pressure for anything else.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "l4",
+      "choices": []
+    },
+    {
+      "lineId": "l4",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Got it. Friends first, and I will ask instead of guessing. What is our first build?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "",
+      "choices": [
+        {
+          "choiceText": "Run over and say hi.",
+          "nextLineId": "l5",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_luna_met",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Wave first and keep my dignity.",
+          "nextLineId": "l6",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_luna_met",
+          "completeObjectiveId": ""
+        }
+      ]
+    },
+    {
+      "lineId": "l5",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I arrived at a normal speed. The sprint particles are unrelated.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "l7",
+      "choices": []
+    },
+    {
+      "lineId": "l6",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Hello. I am waving with the confidence of a loading screen.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "l7",
+      "choices": []
+    },
+    {
+      "lineId": "l7",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Let us start with the river. I saw a poppy nearby, if you want to bring one back.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

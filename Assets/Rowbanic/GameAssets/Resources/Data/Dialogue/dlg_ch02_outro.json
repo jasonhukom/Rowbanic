@@ -1,26 +1,37 @@
 {
   "sequenceId": "dlg_ch02_outro",
-  "title": "dlg_ch02_outro",
+  "title": "The blue hand",
   "lines": [
     {
-      "lineId": "s8",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "We made it. The lookout is quiet from here.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "s9",
-      "choices": []
-    },
-    {
-      "lineId": "s9",
+      "lineId": "o1",
       "speakerId": "rowbanic",
       "speakerName": "Rowbanic",
       "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "And the sun has been released on good behavior. Probably.",
+      "text": "I got out. I should go talk to Roblox Rowbanic before the next thing happens.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
+      "nextLineId": "o2",
+      "choices": []
+    },
+    {
+      "lineId": "o2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The room is empty. Did he go somewhere?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "o3",
+      "choices": []
+    },
+    {
+      "lineId": "o3",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "A strange blue hand reaches out of the dark and slams the door. That was definitely not part of the level.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch02_blue_hand_seen",
       "nextLineId": "__END__",
       "choices": []
     }

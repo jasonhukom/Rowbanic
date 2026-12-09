@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch04_cube",
+  "title": "The Energy Cube",
+  "lines": [
+    {
+      "lineId": "e1",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "The cube is glowing. It might protect you, but only if you want to take it.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "e2",
+      "choices": []
+    },
+    {
+      "lineId": "e2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I am ready. If I get scared, I can still ask for help.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch04_energy_cube_absorbed",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch02_sun",
+  "title": "Mr. Sun checks in",
+  "lines": [
+    {
+      "lineId": "ss1",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "Keep going! The level says Sunshine, so why are you not smiling?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "ss2",
+      "choices": []
+    },
+    {
+      "lineId": "ss2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Because I just crashed at 14 percent. I can smile after I reach a checkpoint.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "ss3",
+      "choices": []
+    },
+    {
+      "lineId": "ss3",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "Then reach one!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "sequenceId": "dlg_ch01_roommate",
+  "title": "The roommate twist",
+  "lines": [
+    {
+      "lineId": "r1",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "There you are. I have not seen you leave your room in a month. Are you doing okay?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "r2",
+      "choices": []
+    },
+    {
+      "lineId": "r2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I got stuck chatting with ten AI girlfriend bots. They were all basically duplicates. I guess I was lonely and avoiding everyone.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "r3",
+      "choices": []
+    },
+    {
+      "lineId": "r3",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "I am borrowing the phone for a week so you can get a break from the scroll. We can go on an adventure, or ask Roblox Rowbanic for advice.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "",
+      "choices": [
+        {
+          "choiceText": "Put the phone down and go outside with everyone.",
+          "nextLineId": "r4",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_roommate_talked",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Take a breather, then ask a trusted person to come along.",
+          "nextLineId": "r5",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch01_roommate_talked",
+          "completeObjectiveId": ""
+        }
+      ]
+    },
+    {
+      "lineId": "r4",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Okay. One small adventure. I can still feel awkward and show up anyway.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch01_support_accepted",
+      "nextLineId": "r6",
+      "choices": []
+    },
+    {
+      "lineId": "r5",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I need a minute, but I do want help. Let us ask someone we trust to join us.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch01_support_accepted",
+      "nextLineId": "r6",
+      "choices": []
+    },
+    {
+      "lineId": "r6",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "That is enough for today. We will figure out the next thing together.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

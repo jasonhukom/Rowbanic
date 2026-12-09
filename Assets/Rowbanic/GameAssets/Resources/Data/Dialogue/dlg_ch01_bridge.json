@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch01_bridge",
+  "title": "A bridge with Luna",
+  "lines": [
+    {
+      "lineId": "b1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "One more block here and the path across the river should be safe.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "b2",
+      "choices": []
+    },
+    {
+      "lineId": "b2",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Nice work! Now we can cross the river and explore the village together.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "b3",
+      "choices": []
+    },
+    {
+      "lineId": "b3",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Bridge built. I spotted a red poppy nearby; I will ask Luna if she wants it.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

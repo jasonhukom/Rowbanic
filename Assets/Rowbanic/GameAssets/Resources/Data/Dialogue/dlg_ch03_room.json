@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch03_room",
+  "title": "The open room",
+  "lines": [
+    {
+      "lineId": "r1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The lights are off. The room is empty, but something blue is glowing by the desk.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "r2",
+      "choices": []
+    },
+    {
+      "lineId": "r2",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "Let us check the mark, take a picture for the group, and leave together.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch03_room_checked",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

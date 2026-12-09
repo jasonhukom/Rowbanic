@@ -1,4 +1,5 @@
 using Rowbanic.Core;
+using Rowbanic.Content;
 using Rowbanic.Gameplay;
 using Rowbanic.Input;
 using Rowbanic.Persistence;
@@ -45,10 +46,11 @@ namespace Rowbanic.UI
             else
                 npcName = FindFirstObjectByType<StoryNpcInteractable>()?.DisplayPrompt ?? "your companion";
 
+            portal = CampaignSceneSetup.Configure(chapterId, player.transform, out npcName);
             ApplySavedPlayerPositionIfMatchingScene(player);
 
             InteractionDetector2D detector = player.GetComponent<InteractionDetector2D>();
-            AttachCameraFollow(player.transform);
+            AttachCameraFollow(player.transform, chapterId);
 
             HudController hud = FindFirstObjectByType<HudController>();
             if (hud == null)
@@ -94,7 +96,7 @@ namespace Rowbanic.UI
             }
         }
 
-        private static void AttachCameraFollow(Transform target)
+        private static void AttachCameraFollow(Transform target, string chapterId)
         {
             Camera cam = Camera.main;
             if (cam == null)
@@ -113,7 +115,10 @@ namespace Rowbanic.UI
                 follow = cam.gameObject.AddComponent<CameraFollow2D>();
 
             follow.SetTarget(target);
-            follow.SetBounds(new Vector2(-5f, -3f), new Vector2(5f, 3f));
+            float maxX = chapterId == "ch02_sun_hostage" ? 25f :
+                         chapterId == "ch04_depression_finale" ? 21f :
+                         chapterId == "ch03_confrontation" ? 15f : 14f;
+            follow.SetBounds(new Vector2(-9f, -3f), new Vector2(maxX, 3f));
         }
 
         private static void BuildStarterWorld(
@@ -143,19 +148,19 @@ namespace Rowbanic.UI
             SpriteRenderer groundRenderer = groundGo.AddComponent<SpriteRenderer>();
             groundRenderer.sprite = groundSprite;
             groundRenderer.drawMode = SpriteDrawMode.Tiled;
-            groundRenderer.size = new Vector2(18f, 12f);
+            groundRenderer.size = new Vector2(54f, 20f);
             groundRenderer.sortingOrder = -10;
 
             Sprite wallSprite = AssetCatalog.LoadOptionalSprite(wallKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.WallTile);
-            CreateWall(worldRoot.transform, "Wall_Top", wallSprite, new Vector2(0f, 5.5f), new Vector2(18f, 1f));
-            CreateWall(worldRoot.transform, "Wall_Bottom", wallSprite, new Vector2(0f, -5.5f), new Vector2(18f, 1f));
-            CreateWall(worldRoot.transform, "Wall_Left", wallSprite, new Vector2(-8.5f, 0f), new Vector2(1f, 10f));
-            CreateWall(worldRoot.transform, "Wall_Right", wallSprite, new Vector2(8.5f, 0f), new Vector2(1f, 10f));
+            CreateWall(worldRoot.transform, "Wall_Top", wallSprite, new Vector2(0f, 10.5f), new Vector2(54f, 1f));
+            CreateWall(worldRoot.transform, "Wall_Bottom", wallSprite, new Vector2(0f, -10.5f), new Vector2(54f, 1f));
+            CreateWall(worldRoot.transform, "Wall_Left", wallSprite, new Vector2(-26.5f, 0f), new Vector2(1f, 20f));
+            CreateWall(worldRoot.transform, "Wall_Right", wallSprite, new Vector2(26.5f, 0f), new Vector2(1f, 20f));
 
             PlaceDecorativeProps(worldRoot.transform, propKeys);
 
             var playerGo = new GameObject("Player_Rowbanic");
-            playerGo.transform.position = new Vector3(-4.5f, 0f, 0f);
+            playerGo.transform.position = new Vector3(-3f, 0f, 0f);
             SpriteRenderer playerSr = playerGo.AddComponent<SpriteRenderer>();
             playerSr.sprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.PlayerMenu)
                 ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.Protagonist);
@@ -248,6 +253,25 @@ namespace Rowbanic.UI
                         "Art/Environment/Props/env_lamp_night",
                         "Art/Environment/Props/env_tree_pine_night",
                         "Art/Environment/Props/env_flower_white_night"
+                    };
+                    break;
+
+                case "ch03_confrontation":
+                    groundKey = "Art/Environment/Tiles/env_tile_stone_night";
+                    wallKey = "Art/Environment/Tiles/env_tile_dirt_dark_night";
+                    partnerSpriteKey = "Art/Characters/char_friend_menu";
+                    partnerName = "IRL Rowbanic";
+                    dialogueId = "dlg_ch03_roommate";
+                    portalSpriteKey = "Art/Environment/Props/env_signpost_night";
+                    portalName = "Leave the Hallway";
+                    requiredFlag = "ch03_clue_found";
+                    lockedHint = "Check the open room and find the blue hand clue.";
+                    propKeys = new[]
+                    {
+                        "Art/Environment/Props/env_lamp_night",
+                        "Art/Environment/Props/env_phone_night",
+                        "Art/Environment/Props/env_journal_night",
+                        "Art/Environment/Props/env_bench_night"
                     };
                     break;
 

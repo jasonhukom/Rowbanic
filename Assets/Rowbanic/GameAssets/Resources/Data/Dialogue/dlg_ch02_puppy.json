@@ -1,0 +1,89 @@
+{
+  "sequenceId": "dlg_ch02_puppy",
+  "title": "The puppy distraction",
+  "lines": [
+    {
+      "lineId": "p1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Mr. Sun, look behind you! There is a puppy!",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p2",
+      "choices": []
+    },
+    {
+      "lineId": "p2",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "A puppy? Where?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p3",
+      "choices": []
+    },
+    {
+      "lineId": "p3",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "There is no puppy. But while you were looking, I found a better way to handle this.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "",
+      "choices": [
+        {
+          "choiceText": "Switch to Sunshine Auto for the joke ending.",
+          "nextLineId": "p4",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch02_used_auto",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Take a breath, practise, and beat the level myself.",
+          "nextLineId": "p5",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch02_practised",
+          "completeObjectiveId": ""
+        }
+      ]
+    },
+    {
+      "lineId": "p4",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "Sunshine Auto cleared it with zero jumps. That was the silliest victory screen ever.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p6",
+      "choices": []
+    },
+    {
+      "lineId": "p5",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I tried again after a break and finally cleared the level. Practice works better when I am not panicking.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "p6",
+      "choices": []
+    },
+    {
+      "lineId": "p6",
+      "speakerId": "sun",
+      "speakerName": "Mr. Sun",
+      "portraitResourceKey": "Art/Portraits/portrait_sun",
+      "text": "You cleared it! I am... surprised. Fine, you can go.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch02_run_complete",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

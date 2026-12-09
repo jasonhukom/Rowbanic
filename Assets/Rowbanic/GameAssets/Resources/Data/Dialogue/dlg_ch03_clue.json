@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch03_clue",
+  "title": "A clue from the blue hand",
+  "lines": [
+    {
+      "lineId": "c1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "There is a blue handprint by the desk. It looks like it came from the hallway.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "c2",
+      "choices": []
+    },
+    {
+      "lineId": "c2",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "We found something real, even if we do not know what caused it yet.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "c3",
+      "choices": []
+    },
+    {
+      "lineId": "c3",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "We will tell the others and stick together. If this becomes a confrontation, we face it as a team.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch03_clue_found",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

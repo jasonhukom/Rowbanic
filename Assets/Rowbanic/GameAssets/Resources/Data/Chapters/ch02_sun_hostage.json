@@ -2,10 +2,10 @@
   "chapterId": "ch02_sun_hostage",
   "chapterNumber": 2,
   "title": "Held Hostage by the Sun",
-  "subtitle": "Chapter 2",
-  "description": "The sun is acting like a dramatic final boss. Rowbanic and the crew solve a shade-and-timing puzzle to cross the hot canyon safely.",
+  "subtitle": "A very dramatic Geometry Dash challenge.",
+  "description": "Mr. Sun corners Rowbanic with the Sunshine level. Run through the checkpoints, find the distraction, and choose how to finish.",
   "sceneName": "Chapter02_SunHostage",
-  "openingDialogueId": "",
+  "openingDialogueId": "dlg_ch02_intro",
   "completionDialogueId": "dlg_ch02_outro",
   "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
   "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch02_sun_hostage",
@@ -13,17 +13,17 @@
   "completionFlag": "ch02_complete",
   "objectives": [
     {
-      "objectiveId": "ch02_find_shade",
-      "title": "Find the shade route",
-      "description": "Use the canyon shadows to reach the old lookout.",
-      "completionFlag": "ch02_shade_route_found",
+      "objectiveId": "ch02_start_run",
+      "title": "Start the Sunshine run",
+      "description": "Hear Mr. Sun’s challenge and enter the level.",
+      "completionFlag": "ch02_run_started",
       "isOptional": false
     },
     {
-      "objectiveId": "ch02_turn_the_mirrors",
-      "title": "Redirect the sunlight",
-      "description": "Align the harmless reflector tiles to open the gate.",
-      "completionFlag": "ch02_mirrors_aligned",
+      "objectiveId": "ch02_finish_sunshine",
+      "title": "Reach 100%",
+      "description": "Cross the final marker after finding a way through the level.",
+      "completionFlag": "ch02_level_complete",
       "isOptional": false
     }
   ]

@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch04_friend",
+  "title": "A quiet check-in",
+  "lines": [
+    {
+      "lineId": "f1",
+      "speakerId": "irl",
+      "speakerName": "IRL Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic_irl_capcut",
+      "text": "I am glad you came outside. We can take a slow walk, or sit somewhere quiet.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "f2",
+      "choices": []
+    },
+    {
+      "lineId": "f2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "A slow walk sounds good. I do not need to fix the whole month today.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

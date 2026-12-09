@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch03_outro",
+  "title": "Together",
+  "lines": [
+    {
+      "lineId": "o1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "We still do not know who left that mark. We do know we are not handling it alone.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "o2",
+      "choices": []
+    },
+    {
+      "lineId": "o2",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "Then let us head home together. We can check the village on the way.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

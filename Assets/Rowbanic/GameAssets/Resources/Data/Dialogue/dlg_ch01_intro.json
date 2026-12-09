@@ -1,24 +1,24 @@
 {
   "sequenceId": "dlg_ch01_intro",
-  "title": "dlg_ch01_intro",
+  "title": "The ten-like bet",
   "lines": [
     {
       "lineId": "n1",
       "speakerId": "rowbanic",
       "speakerName": "Rowbanic",
       "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "Ten likes. That was the deal. I did not expect the algorithm to assign me a side quest.",
+      "text": "Hey guys... remember that ten-like bet I made in Slap Battles? It reached ten. Why did I promise to find a girlfriend?",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
+      "setFlagOnDisplay": "ch01_bet_accepted",
       "nextLineId": "n2",
       "choices": []
     },
     {
       "lineId": "n2",
-      "speakerId": "friend",
-      "speakerName": "Friend",
-      "portraitResourceKey": "Art/Portraits/portrait_friend",
-      "text": "You said you wanted to meet someone. The internet heard 'please give him a quest marker'.",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I tried scrolling Threads for advice. Then an Instagram DM popped up from Luna, who plays Minecraft. That is one possible start, right?",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
       "nextLineId": "n3",
@@ -26,10 +26,10 @@
     },
     {
       "lineId": "n3",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "I found Luna. We can start with a world tour. Normal. Casual. Extremely not nervous.",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "Side quest unlocked. No speedrunning friendship, please.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
       "nextLineId": "n4",
@@ -37,154 +37,10 @@
     },
     {
       "lineId": "n4",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "Hey! Spawn is over here. I saved you a spot by the river.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "",
-      "choices": [
-        {
-          "choiceText": "Run over and say hi.",
-          "nextLineId": "n5",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch01_met_luna",
-          "completeObjectiveId": ""
-        },
-        {
-          "choiceText": "Wave first. Maintain dignity.",
-          "nextLineId": "n6",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch01_met_luna",
-          "completeObjectiveId": ""
-        }
-      ]
-    },
-    {
-      "lineId": "n5",
       "speakerId": "rowbanic",
       "speakerName": "Rowbanic",
       "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "I have arrived at a normal speed. The sprint particles are unrelated.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "n7",
-      "choices": []
-    },
-    {
-      "lineId": "n6",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "Hello. I am waving with the confidence of a loading screen.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "n7",
-      "choices": []
-    },
-    {
-      "lineId": "n7",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "Want to build a bridge together? It will make the river crossing easier.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "n8",
-      "choices": []
-    },
-    {
-      "lineId": "n8",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "A bridge. Great. I know how to place blocks. I have watched at least three tutorials.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "n9",
-      "choices": []
-    },
-    {
-      "lineId": "n9",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "That is already more preparation than I did. Let's make it a team project.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "n10",
-      "choices": []
-    },
-    {
-      "lineId": "n10",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "I like hanging out with you. Would you want to spend time together again sometime? No pressure if you'd rather keep it as friends.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "",
-      "nextLineId": "",
-      "choices": [
-        {
-          "choiceText": "Be honest and invite her to another co-op session.",
-          "nextLineId": "n11",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch01_choice_honest",
-          "completeObjectiveId": ""
-        },
-        {
-          "choiceText": "Keep it friendly and focus on the build.",
-          "nextLineId": "n12",
-          "nextSequenceId": "",
-          "requiredFlag": "",
-          "setFlagOnSelect": "ch01_choice_friendly",
-          "completeObjectiveId": ""
-        }
-      ]
-    },
-    {
-      "lineId": "n11",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "I'd like another co-op session. Let's see how it goes, one build at a time.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "ch01_choice_made",
-      "nextLineId": "n13",
-      "choices": []
-    },
-    {
-      "lineId": "n12",
-      "speakerId": "luna",
-      "speakerName": "Luna",
-      "portraitResourceKey": "Art/Portraits/portrait_luna",
-      "text": "A good build and a good friend group? That's a win. Let's finish the bridge.",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "ch01_choice_made",
-      "nextLineId": "n13",
-      "choices": []
-    },
-    {
-      "lineId": "n13",
-      "speakerId": "friend",
-      "speakerName": "Friend",
-      "portraitResourceKey": "Art/Portraits/portrait_friend",
-      "text": "Bridge completed. Social anxiety defeated?",
-      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
-      "setFlagOnDisplay": "ch01_bridge_complete",
-      "nextLineId": "n14",
-      "choices": []
-    },
-    {
-      "lineId": "n14",
-      "speakerId": "rowbanic",
-      "speakerName": "Rowbanic",
-      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
-      "text": "Not defeated. More like... politely asked to lower its volume. Progress.",
+      "text": "We can build a village, meet Luna, and see if we get along. Normal. Casual. Extremely not nervous.",
       "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
       "setFlagOnDisplay": "",
       "nextLineId": "__END__",
