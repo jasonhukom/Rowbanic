@@ -106,7 +106,9 @@ namespace Rowbanic.Core
             if (inspectorOverride != null)
                 return inspectorOverride;
 
-            Font customFont = Resources.Load<Font>(Data.CustomFontPath);
+            Font customFont = Resources.Load<Font>("Fonts/Rowbanic-UI");
+            if (customFont == null)
+                customFont = Resources.Load<Font>(Data.CustomFontPath);
             if (customFont != null)
                 return customFont;
 
