@@ -1,0 +1,26 @@
+{
+  "sequenceId": "prologue_intro",
+  "title": "Prologue Awakening",
+  "lines": [
+    {
+      "lineId": "intro_01",
+      "speakerId": "narrator",
+      "speakerName": "Narrator",
+      "portraitResourceKey": "",
+      "text": "The mist parts across the Quiet Crossroads. Rowbanic's ancient waystones hum softly in the morning light.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "prologue_started",
+      "choices": []
+    },
+    {
+      "lineId": "intro_02",
+      "speakerId": "protagonist",
+      "speakerName": "Aria",
+      "portraitResourceKey": "Art/Portraits/portrait_protagonist_neutral_placeholder",
+      "text": "That signal from the sanctuary... Elder Rowan must be waiting nearby. Let's look around.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "choices": []
+    }
+  ]
+}

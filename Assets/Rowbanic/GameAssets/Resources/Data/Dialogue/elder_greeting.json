@@ -1,0 +1,41 @@
+{
+  "sequenceId": "elder_greeting",
+  "title": "Elder Rowan's Guidance",
+  "lines": [
+    {
+      "lineId": "elder_01",
+      "speakerId": "elder_rowan",
+      "speakerName": "Elder Rowan",
+      "portraitResourceKey": "Art/Portraits/portrait_elder_neutral_placeholder",
+      "text": "Ah, Aria. You arrived just as the eastern lantern flickered back to life.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "choices": []
+    },
+    {
+      "lineId": "elder_02",
+      "speakerId": "elder_rowan",
+      "speakerName": "Elder Rowan",
+      "portraitResourceKey": "Art/Portraits/portrait_elder_neutral_placeholder",
+      "text": "The Eastern Waystone ahead leads toward the old citadel. Are you ready to depart?",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "met_elder_rowan",
+      "choices": [
+        {
+          "choiceText": "I am ready. Tell me what awaits beyond the gate.",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "waystone_unlocked",
+          "completeObjectiveId": "obj_talk_elder"
+        },
+        {
+          "choiceText": "Give me a moment to prepare first.",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "elder_asked_wait",
+          "completeObjectiveId": "obj_talk_elder"
+        }
+      ]
+    }
+  ]
+}

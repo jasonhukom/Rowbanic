@@ -1,0 +1,45 @@
+using System;
+using System.Collections.Generic;
+
+namespace Rowbanic.Dialogue
+{
+    /// <summary>
+    /// Branching choice displayed at the end of a dialogue line.
+    /// </summary>
+    [Serializable]
+    public sealed class DialogueChoiceData
+    {
+        public string choiceText = string.Empty;
+        public string nextSequenceId = string.Empty;
+        public string requiredFlag = string.Empty;
+        public string setFlagOnSelect = string.Empty;
+        public string completeObjectiveId = string.Empty;
+    }
+
+    /// <summary>
+    /// Single spoken or narrative line inside a dialogue sequence.
+    /// </summary>
+    [Serializable]
+    public sealed class DialogueLineData
+    {
+        public string lineId = string.Empty;
+        public string speakerId = string.Empty;
+        public string speakerName = string.Empty;
+        public string portraitResourceKey = string.Empty;
+        public string text = string.Empty;
+        public string voiceCueKey = string.Empty;
+        public string setFlagOnDisplay = string.Empty;
+        public List<DialogueChoiceData> choices = new List<DialogueChoiceData>();
+    }
+
+    /// <summary>
+    /// Complete dialogue sequence loaded from JSON or a ScriptableObject.
+    /// </summary>
+    [Serializable]
+    public sealed class DialogueSequenceData
+    {
+        public string sequenceId = string.Empty;
+        public string title = string.Empty;
+        public List<DialogueLineData> lines = new List<DialogueLineData>();
+    }
+}

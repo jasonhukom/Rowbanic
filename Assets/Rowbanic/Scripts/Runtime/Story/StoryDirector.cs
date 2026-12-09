@@ -1,0 +1,253 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using Rowbanic.Core;
+using Rowbanic.Persistence;
+using UnityEngine;
+
+namespace Rowbanic.Story
+{
+    /// <summary>
+    /// Coordinates chapters, story flags, quest objectives, and save-state snapshots.
+    /// </summary>
+    public sealed class StoryDirector
+    {
+        private readonly Dictionary<string, StoryChapterData> _chaptersById =
+            new Dictionary<string, StoryChapterData>(StringComparer.Ordinal);
+        private readonly List<StoryChapterData> _orderedChapters = new List<StoryChapterData>();
+
+        public StoryProgressState Progress { get; } = new StoryProgressState();
+
+        public StoryChapterData ActiveChapter =>
+            !string.IsNullOrEmpty(Progress.ActiveChapterId) &&
+            _chaptersById.TryGetValue(Progress.ActiveChapterId, out StoryChapterData chapter)
+                ? chapter
+                : null;
+
+        public IReadOnlyList<StoryChapterData> Chapters => _orderedChapters;
+
+        public event Action<StoryChapterData> OnChapterStarted;
+        public event Action<StoryChapterData> OnChapterCompleted;
+        public event Action<string, bool> OnFlagChanged;
+        public event Action<string> OnObjectiveCompleted;
+
+        public void LoadChaptersFromResources()
+        {
+            TextAsset[] assets = AssetCatalog.LoadAllDataAssets(AssetCatalog.Data.ChaptersFolder);
+            if (assets == null)
+                return;
+
+            foreach (TextAsset asset in assets)
+            {
+                if (asset == null || string.IsNullOrWhiteSpace(asset.text))
+                    continue;
+
+                try
+                {
+                    StoryChapterData parsed = JsonUtility.FromJson<StoryChapterData>(asset.text);
+                    if (parsed != null && !string.IsNullOrWhiteSpace(parsed.chapterId))
+                        RegisterChapter(parsed);
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogWarning($"[Rowbanic] Failed to parse chapter JSON '{asset.name}': {ex.Message}");
+                }
+            }
+        }
+
+        public void RegisterChapter(StoryChapterData chapter)
+        {
+            if (chapter == null || string.IsNullOrWhiteSpace(chapter.chapterId))
+                throw new ArgumentException("Chapter must have a non-empty chapterId.", nameof(chapter));
+
+            chapter.objectives ??= new List<StoryObjectiveData>();
+            _chaptersById[chapter.chapterId] = chapter;
+
+            _orderedChapters.RemoveAll(c => c.chapterId == chapter.chapterId);
+            _orderedChapters.Add(chapter);
+            _orderedChapters.Sort((a, b) => a.chapterNumber.CompareTo(b.chapterNumber));
+        }
+
+        public StoryChapterData GetFirstChapter() => _orderedChapters.Count > 0 ? _orderedChapters[0] : null;
+
+        public bool TryGetChapter(string chapterId, out StoryChapterData chapter)
+        {
+            if (string.IsNullOrWhiteSpace(chapterId))
+            {
+                chapter = null;
+                return false;
+            }
+
+            return _chaptersById.TryGetValue(chapterId, out chapter);
+        }
+
+        public bool IsChapterUnlocked(StoryChapterData chapter)
+        {
+            if (chapter == null)
+                return false;
+
+            if (string.IsNullOrWhiteSpace(chapter.requiredFlagToUnlock))
+                return true;
+
+            return HasFlag(chapter.requiredFlagToUnlock);
+        }
+
+        public bool IsChapterCompleted(string chapterId) =>
+            !string.IsNullOrEmpty(chapterId) && Progress.CompletedChapterIds.Contains(chapterId);
+
+        public void ResetProgress()
+        {
+            Progress.Clear();
+        }
+
+        public bool StartChapter(string chapterId)
+        {
+            if (!TryGetChapter(chapterId, out StoryChapterData chapter))
+            {
+                Debug.LogWarning($"[Rowbanic] Chapter '{chapterId}' not found.");
+                return false;
+            }
+
+            Progress.ActiveChapterId = chapter.chapterId;
+            OnChapterStarted?.Invoke(chapter);
+            return true;
+        }
+
+        public bool CompleteActiveChapter()
+        {
+            StoryChapterData active = ActiveChapter;
+            if (active == null)
+                return false;
+
+            Progress.CompletedChapterIds.Add(active.chapterId);
+            if (!string.IsNullOrWhiteSpace(active.completionFlag))
+                SetFlag(active.completionFlag, true);
+
+            OnChapterCompleted?.Invoke(active);
+            return true;
+        }
+
+        public bool HasFlag(string flagKey)
+        {
+            if (string.IsNullOrWhiteSpace(flagKey))
+                return false;
+
+            return Progress.Flags.TryGetValue(flagKey, out bool val) && val;
+        }
+
+        public void SetFlag(string flagKey, bool value)
+        {
+            if (string.IsNullOrWhiteSpace(flagKey))
+                return;
+
+            Progress.Flags[flagKey] = value;
+            OnFlagChanged?.Invoke(flagKey, value);
+
+            if (value)
+                SyncObjectivesForFlag(flagKey);
+        }
+
+        public bool CompleteObjective(string objectiveId)
+        {
+            if (string.IsNullOrWhiteSpace(objectiveId))
+                return false;
+
+            if (!Progress.CompletedObjectiveIds.Add(objectiveId))
+                return false;
+
+            OnObjectiveCompleted?.Invoke(objectiveId);
+            return true;
+        }
+
+        public bool IsObjectiveComplete(string objectiveId) =>
+            !string.IsNullOrEmpty(objectiveId) && Progress.CompletedObjectiveIds.Contains(objectiveId);
+
+        public StoryObjectiveData GetCurrentActiveObjective()
+        {
+            StoryChapterData active = ActiveChapter;
+            if (active == null || active.objectives == null)
+                return null;
+
+            return active.objectives.FirstOrDefault(obj => !IsObjectiveComplete(obj.objectiveId));
+        }
+
+        public SaveData CreateSaveSnapshot(string sceneName, Vector3 playerPosition)
+        {
+            var data = new SaveData
+            {
+                schemaVersion = 1,
+                activeChapterId = Progress.ActiveChapterId ?? string.Empty,
+                sceneName = sceneName ?? string.Empty,
+                playerPosX = playerPosition.x,
+                playerPosY = playerPosition.y,
+                playerPosZ = playerPosition.z,
+                completedChapterIds = new List<string>(Progress.CompletedChapterIds),
+                completedObjectiveIds = new List<string>(Progress.CompletedObjectiveIds),
+                storyFlags = new List<StoryFlagEntry>()
+            };
+
+            foreach (KeyValuePair<string, bool> pair in Progress.Flags)
+            {
+                data.storyFlags.Add(new StoryFlagEntry
+                {
+                    key = pair.Key,
+                    value = pair.Value
+                });
+            }
+
+            return data;
+        }
+
+        public void ApplySaveSnapshot(SaveData saveData)
+        {
+            if (saveData == null)
+                throw new ArgumentNullException(nameof(saveData));
+
+            Progress.Clear();
+            Progress.ActiveChapterId = saveData.activeChapterId ?? string.Empty;
+
+            if (saveData.completedChapterIds != null)
+            {
+                foreach (string id in saveData.completedChapterIds)
+                {
+                    if (!string.IsNullOrWhiteSpace(id))
+                        Progress.CompletedChapterIds.Add(id);
+                }
+            }
+
+            if (saveData.completedObjectiveIds != null)
+            {
+                foreach (string objId in saveData.completedObjectiveIds)
+                {
+                    if (!string.IsNullOrWhiteSpace(objId))
+                        Progress.CompletedObjectiveIds.Add(objId);
+                }
+            }
+
+            if (saveData.storyFlags != null)
+            {
+                foreach (StoryFlagEntry entry in saveData.storyFlags)
+                {
+                    if (!string.IsNullOrWhiteSpace(entry.key))
+                        Progress.Flags[entry.key] = entry.value;
+                }
+            }
+        }
+
+        private void SyncObjectivesForFlag(string flagKey)
+        {
+            StoryChapterData active = ActiveChapter;
+            if (active == null || active.objectives == null)
+                return;
+
+            foreach (StoryObjectiveData objective in active.objectives)
+            {
+                if (!string.IsNullOrWhiteSpace(objective.completionFlag) &&
+                    string.Equals(objective.completionFlag, flagKey, StringComparison.Ordinal))
+                {
+                    CompleteObjective(objective.objectiveId);
+                }
+            }
+        }
+    }
+}

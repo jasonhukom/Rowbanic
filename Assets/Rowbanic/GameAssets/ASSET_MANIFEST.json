@@ -1,0 +1,183 @@
+{
+  "gameTitle": "Rowbanic: Story Mode",
+  "engine": "Unity 6000.3.3f1 (2D URP)",
+  "assetsRoot": "Assets/Rowbanic/GameAssets",
+  "resourcesRoot": "Assets/Rowbanic/GameAssets/Resources",
+  "handoffRule": "Replace placeholder files IN-PLACE keeping the exact file name and relative path (or update AssetCatalog keys) so Unity .meta GUIDs and runtime Resources.Load paths remain unbroken.",
+  "placeholders": [
+    {
+      "id": "char_protagonist",
+      "category": "Art/Characters",
+      "resourcePath": "Art/Characters/char_protagonist_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Characters/char_protagonist_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "64x64 (or 128x128 sprite sheet)",
+      "pixelsPerUnit": 64,
+      "status": "placeholder"
+    },
+    {
+      "id": "char_elder_npc",
+      "category": "Art/Characters",
+      "resourcePath": "Art/Characters/char_elder_npc_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Characters/char_elder_npc_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "64x64",
+      "pixelsPerUnit": 64,
+      "status": "placeholder"
+    },
+    {
+      "id": "env_ground_tile",
+      "category": "Art/Environment",
+      "resourcePath": "Art/Environment/env_ground_tile_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Environment/env_ground_tile_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "64x64 seamless tile",
+      "pixelsPerUnit": 64,
+      "status": "placeholder"
+    },
+    {
+      "id": "env_wall_tile",
+      "category": "Art/Environment",
+      "resourcePath": "Art/Environment/env_wall_tile_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Environment/env_wall_tile_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "64x64 seamless tile",
+      "pixelsPerUnit": 64,
+      "status": "placeholder"
+    },
+    {
+      "id": "env_chapter_portal",
+      "category": "Art/Environment",
+      "resourcePath": "Art/Environment/env_chapter_portal_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Environment/env_chapter_portal_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "64x64 or 128x128",
+      "pixelsPerUnit": 64,
+      "status": "placeholder"
+    },
+    {
+      "id": "portrait_protagonist_neutral",
+      "category": "Art/Portraits",
+      "resourcePath": "Art/Portraits/portrait_protagonist_neutral_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Portraits/portrait_protagonist_neutral_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "256x256 or 512x512",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "portrait_elder_neutral",
+      "category": "Art/Portraits",
+      "resourcePath": "Art/Portraits/portrait_elder_neutral_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/Portraits/portrait_elder_neutral_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "256x256 or 512x512",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "ui_logo",
+      "category": "Art/UI",
+      "resourcePath": "Art/UI/ui_logo_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/UI/ui_logo_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "1024x256 (transparent PNG)",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "ui_panel_frame",
+      "category": "Art/UI",
+      "resourcePath": "Art/UI/ui_panel_frame_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/UI/ui_panel_frame_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI, 9-slice border 8px)",
+      "recommendedSize": "64x64 or 128x128",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "ui_joystick_base",
+      "category": "Art/UI",
+      "resourcePath": "Art/UI/ui_joystick_base_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/UI/ui_joystick_base_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "256x256 (transparent PNG)",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "ui_joystick_knob",
+      "category": "Art/UI",
+      "resourcePath": "Art/UI/ui_joystick_knob_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/UI/ui_joystick_knob_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "128x128 (transparent PNG)",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "ui_action_button",
+      "category": "Art/UI",
+      "resourcePath": "Art/UI/ui_action_button_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Art/UI/ui_action_button_placeholder.png",
+      "unityAssetType": "Sprite (2D and UI)",
+      "recommendedSize": "256x256 (transparent PNG)",
+      "pixelsPerUnit": 100,
+      "status": "placeholder"
+    },
+    {
+      "id": "bgm_main_menu",
+      "category": "Audio/BGM",
+      "resourcePath": "Audio/BGM/bgm_main_menu_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/BGM/bgm_main_menu_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "OGG or WAV 44.1kHz Stereo, seamless loop",
+      "status": "placeholder"
+    },
+    {
+      "id": "bgm_chapter01",
+      "category": "Audio/BGM",
+      "resourcePath": "Audio/BGM/bgm_chapter01_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/BGM/bgm_chapter01_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "OGG or WAV 44.1kHz Stereo, seamless loop",
+      "status": "placeholder"
+    },
+    {
+      "id": "sfx_ui_click",
+      "category": "Audio/SFX",
+      "resourcePath": "Audio/SFX/sfx_ui_click_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/SFX/sfx_ui_click_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "WAV 44.1kHz Mono/Stereo",
+      "status": "placeholder"
+    },
+    {
+      "id": "sfx_dialogue_blip",
+      "category": "Audio/SFX",
+      "resourcePath": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/SFX/sfx_dialogue_blip_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "WAV 44.1kHz Mono",
+      "status": "placeholder"
+    },
+    {
+      "id": "sfx_interact",
+      "category": "Audio/SFX",
+      "resourcePath": "Audio/SFX/sfx_interact_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/SFX/sfx_interact_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "WAV 44.1kHz Mono",
+      "status": "placeholder"
+    },
+    {
+      "id": "sfx_chapter_clear",
+      "category": "Audio/SFX",
+      "resourcePath": "Audio/SFX/sfx_chapter_clear_placeholder",
+      "filePath": "Assets/Rowbanic/GameAssets/Resources/Audio/SFX/sfx_chapter_clear_placeholder.wav",
+      "unityAssetType": "AudioClip",
+      "recommendedFormat": "WAV 44.1kHz Stereo",
+      "status": "placeholder"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapterId": "chapter_02_echoes",
+  "chapterNumber": 2,
+  "title": "Chapter II: Echoes Beyond the Gate",
+  "subtitle": "Act I (Placeholder Chapter)",
+  "description": "Continue the journey beyond the Eastern Waystone. Placeholder chapter definition for future scene expansion.",
+  "sceneName": "Chapter01_Prologue",
+  "openingDialogueId": "prologue_intro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "requiredFlagToUnlock": "chapter_01_complete",
+  "completionFlag": "chapter_02_complete",
+  "objectives": [
+    {
+      "objectiveId": "obj_ch2_explore",
+      "title": "Explore the Outer Ruins",
+      "description": "Placeholder objective ready for Chapter II level content.",
+      "completionFlag": "explored_outer_ruins",
+      "isOptional": false
+    }
+  ]
+}

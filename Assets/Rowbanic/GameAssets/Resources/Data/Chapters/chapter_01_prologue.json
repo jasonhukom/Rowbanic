@@ -1,0 +1,28 @@
+{
+  "chapterId": "chapter_01_prologue",
+  "chapterNumber": 1,
+  "title": "Chapter I: Quiet Crossroads",
+  "subtitle": "Prologue",
+  "description": "Awaken at the edge of Rowbanic Valley, speak with Elder Rowan, and open the Eastern Waystone.",
+  "sceneName": "Chapter01_Prologue",
+  "openingDialogueId": "prologue_intro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "requiredFlagToUnlock": "",
+  "completionFlag": "chapter_01_complete",
+  "objectives": [
+    {
+      "objectiveId": "obj_talk_elder",
+      "title": "Speak with Elder Rowan",
+      "description": "Approach the village elder near the sanctuary stones and listen to their tale.",
+      "completionFlag": "met_elder_rowan",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "obj_reach_portal",
+      "title": "Enter the Eastern Waystone",
+      "description": "Step into the glowing waystone portal once the elder unlocks the path.",
+      "completionFlag": "entered_eastern_waystone",
+      "isOptional": false
+    }
+  ]
+}
