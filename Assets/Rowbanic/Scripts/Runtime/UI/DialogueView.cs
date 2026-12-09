@@ -30,7 +30,20 @@ namespace Rowbanic.UI
 
         public void BuildDefaultUi(Transform safeAreaRoot)
         {
-            Image box = UiHelpers.CreatePanel("DialoguePanel", safeAreaRoot, new Color(0.06f, 0.08f, 0.14f, 0.95f));
+            Sprite panelSprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.DialoguePanel);
+            Image box;
+            if (panelSprite != null)
+            {
+                RectTransform boxRect = UiHelpers.CreateRectTransform("DialoguePanel", safeAreaRoot);
+                box = boxRect.gameObject.AddComponent<Image>();
+                box.sprite = panelSprite;
+                box.type = Image.Type.Sliced;
+                box.color = Color.white;
+            }
+            else
+            {
+                box = UiHelpers.CreatePanel("DialoguePanel", safeAreaRoot, new Color(0.06f, 0.08f, 0.14f, 0.95f));
+            }
             RectTransform rect = box.rectTransform;
             rect.anchorMin = new Vector2(0.08f, 0.04f);
             rect.anchorMax = new Vector2(0.92f, 0.34f);
@@ -289,6 +302,10 @@ namespace Rowbanic.UI
             ClearChoiceButtons();
             _choicesContainer.gameObject.SetActive(true);
 
+            Sprite choiceNormal = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.DialogueChoiceNormal);
+            Sprite choiceHover = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.DialogueChoiceHover);
+            Sprite choiceDisabled = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.DialogueChoiceDisabled);
+
             for (int i = 0; i < choices.Count; i++)
             {
                 int choiceIdx = i;
@@ -297,8 +314,22 @@ namespace Rowbanic.UI
                     _choicesContainer,
                     choices[i].choiceText,
                     () => GameServices.Dialogue?.SelectChoice(choiceIdx),
-                    new Vector2(0f, 60f),
+                    new Vector2(0f, 68f),
                     24);
+                if (choiceNormal != null)
+                {
+                    Image bg = btn.GetComponent<Image>();
+                    bg.sprite = choiceNormal;
+                    bg.type = Image.Type.Sliced;
+                    bg.color = Color.white;
+                    btn.transition = Selectable.Transition.SpriteSwap;
+                    btn.spriteState = new SpriteState
+                    {
+                        highlightedSprite = choiceHover ?? choiceNormal,
+                        pressedSprite = choiceHover ?? choiceNormal,
+                        disabledSprite = choiceDisabled ?? choiceNormal
+                    };
+                }
                 _spawnedChoiceButtons.Add(btn);
             }
         }

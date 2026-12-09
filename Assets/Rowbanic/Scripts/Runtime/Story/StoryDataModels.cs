@@ -29,7 +29,9 @@ namespace Rowbanic.Story
         public string description = string.Empty;
         public string sceneName = string.Empty;
         public string openingDialogueId = string.Empty;
+        public string completionDialogueId = string.Empty;
         public string bgmKey = string.Empty;
+        public string thumbnailResourceKey = string.Empty;
         public string requiredFlagToUnlock = string.Empty;
         public string completionFlag = string.Empty;
         public List<StoryObjectiveData> objectives = new List<StoryObjectiveData>();

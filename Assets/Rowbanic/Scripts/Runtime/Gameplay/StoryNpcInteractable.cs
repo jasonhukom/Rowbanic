@@ -8,8 +8,8 @@ namespace Rowbanic.Gameplay
     /// </summary>
     public sealed class StoryNpcInteractable : MonoBehaviour, IInteractable
     {
-        [SerializeField] private string npcDisplayName = "Elder Rowan";
-        [SerializeField] private string dialogueSequenceId = "elder_greeting";
+        [SerializeField] private string npcDisplayName = "Luna";
+        [SerializeField] private string dialogueSequenceId = "dlg_ch01_intro";
         [SerializeField] private string interactVerb = "Talk to";
 
         public string DisplayPrompt => $"{interactVerb} {npcDisplayName}";

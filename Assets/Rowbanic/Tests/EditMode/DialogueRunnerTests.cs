@@ -117,5 +117,43 @@ namespace Rowbanic.Tests
             Assert.IsFalse(_runner.IsRunning);
             Assert.IsTrue(ended);
         }
+
+        [Test]
+        public void InSequenceNodeBranching_JumpsToNextLineIdAndMerges()
+        {
+            _runner.RegisterSequence(new DialogueSequenceData
+            {
+                sequenceId = "seq_branch_merge",
+                lines =
+                {
+                    new DialogueLineData
+                    {
+                        lineId = "n1",
+                        text = "Pick a path.",
+                        choices =
+                        {
+                            new DialogueChoiceData { choiceText = "Left", nextLineId = "n2", setFlagOnSelect = "took_left" },
+                            new DialogueChoiceData { choiceText = "Right", nextLineId = "n3", setFlagOnSelect = "took_right" }
+                        }
+                    },
+                    new DialogueLineData { lineId = "n2", text = "Left branch.", nextLineId = "n4" },
+                    new DialogueLineData { lineId = "n3", text = "Right branch.", nextLineId = "n4" },
+                    new DialogueLineData { lineId = "n4", text = "Merged ending.", nextLineId = "__END__" }
+                }
+            });
+
+            Assert.IsTrue(_runner.StartDialogue("seq_branch_merge"));
+            Assert.AreEqual("n1", _runner.CurrentLine.lineId);
+
+            Assert.IsTrue(_runner.SelectChoice(0));
+            Assert.IsTrue(_story.HasFlag("took_left"));
+            Assert.AreEqual("n2", _runner.CurrentLine.lineId);
+
+            Assert.IsTrue(_runner.Advance());
+            Assert.AreEqual("n4", _runner.CurrentLine.lineId);
+
+            Assert.IsTrue(_runner.Advance());
+            Assert.IsFalse(_runner.IsRunning);
+        }
     }
 }

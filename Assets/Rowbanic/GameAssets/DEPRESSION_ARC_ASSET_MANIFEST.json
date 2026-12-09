@@ -1,0 +1,1963 @@
+{
+  "project": "Rowbanic: The Depression Arc",
+  "engine": "Unity 6 6000.3.3f1",
+  "pixel_art_import": {
+    "filterMode": "Point",
+    "compression": "Uncompressed",
+    "mipmapEnabled": false,
+    "worldSpritePPU": 16
+  },
+  "asset_count": 195,
+  "assets": [
+    {
+      "file": "Resources/Art/Characters/char_friend_idle_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 596
+    },
+    {
+      "file": "Resources/Art/Characters/char_friend_menu.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 352
+    },
+    {
+      "file": "Resources/Art/Characters/char_friend_walk_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 649
+    },
+    {
+      "file": "Resources/Art/Characters/char_luna_idle_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 600
+    },
+    {
+      "file": "Resources/Art/Characters/char_luna_menu.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 352
+    },
+    {
+      "file": "Resources/Art/Characters/char_luna_walk_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 652
+    },
+    {
+      "file": "Resources/Art/Characters/char_rowbanic_idle_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 589
+    },
+    {
+      "file": "Resources/Art/Characters/char_rowbanic_menu.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 396
+    },
+    {
+      "file": "Resources/Art/Characters/char_rowbanic_walk_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 645
+    },
+    {
+      "file": "Resources/Art/Characters/char_sun_idle_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 595
+    },
+    {
+      "file": "Resources/Art/Characters/char_sun_menu.png",
+      "format": "png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 352
+    },
+    {
+      "file": "Resources/Art/Characters/char_sun_walk_sheet.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 648
+    },
+    {
+      "file": "Resources/Art/Characters/ui_portrait_rowbanic.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 529
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch01_girlfriend_quest_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 61480
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch01_girlfriend_quest_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 52005
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch02_sun_hostage_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 72121
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch02_sun_hostage_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 59098
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch03_confrontation_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 70052
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch03_confrontation_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 55082
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch04_depression_finale_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 65063
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_ch04_depression_finale_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 52670
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_menu_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 329043
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/env_bg_menu_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 264173
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/thumb_ch01_girlfriend_quest.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 92530
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/thumb_ch02_sun_hostage.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 108532
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/thumb_ch03_confrontation.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 98816
+    },
+    {
+      "file": "Resources/Art/Environment/Backgrounds/thumb_ch04_depression_finale.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 98182
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_1_day.png",
+      "format": "png",
+      "dimensions": [
+        66,
+        30
+      ],
+      "mode": "RGBA",
+      "bytes": 450
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_1_night.png",
+      "format": "png",
+      "dimensions": [
+        66,
+        30
+      ],
+      "mode": "RGBA",
+      "bytes": 486
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_2_day.png",
+      "format": "png",
+      "dimensions": [
+        90,
+        36
+      ],
+      "mode": "RGBA",
+      "bytes": 558
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_2_night.png",
+      "format": "png",
+      "dimensions": [
+        90,
+        36
+      ],
+      "mode": "RGBA",
+      "bytes": 598
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_3_day.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        24
+      ],
+      "mode": "RGBA",
+      "bytes": 342
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_3_night.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        24
+      ],
+      "mode": "RGBA",
+      "bytes": 370
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_4_day.png",
+      "format": "png",
+      "dimensions": [
+        116,
+        42
+      ],
+      "mode": "RGBA",
+      "bytes": 771
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_4_night.png",
+      "format": "png",
+      "dimensions": [
+        116,
+        42
+      ],
+      "mode": "RGBA",
+      "bytes": 796
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_5_day.png",
+      "format": "png",
+      "dimensions": [
+        42,
+        20
+      ],
+      "mode": "RGBA",
+      "bytes": 343
+    },
+    {
+      "file": "Resources/Art/Environment/Clouds/env_cloud_5_night.png",
+      "format": "png",
+      "dimensions": [
+        42,
+        20
+      ],
+      "mode": "RGBA",
+      "bytes": 376
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_clouds_far_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 991
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_clouds_far_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 984
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_clouds_near_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1183
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_clouds_near_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1127
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_ground_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 730
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_ground_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 734
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_hills_far_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1199
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_hills_far_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1199
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_hills_mid_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1168
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_hills_mid_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1168
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_sky_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 931
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_sky_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 932
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_treeline_day.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 999
+    },
+    {
+      "file": "Resources/Art/Environment/Parallax/env_parallax_treeline_night.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 999
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bench_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 182
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bench_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 185
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bridge_piece_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 176
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bridge_piece_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 178
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bush_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 356
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_bush_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 363
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_camera_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 306
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_camera_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 306
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_campfire_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 265
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_campfire_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 265
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_cloud_hostage_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 351
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_cloud_hostage_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 351
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_red_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 195
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_red_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 195
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_white_day.png",
+      "format": "png",
+      "dimensions": [
+        9,
+        12
+      ],
+      "mode": "RGBA",
+      "bytes": 106
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_white_night.png",
+      "format": "png",
+      "dimensions": [
+        9,
+        12
+      ],
+      "mode": "RGBA",
+      "bytes": 136
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_yellow_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 194
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_flower_yellow_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 194
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_journal_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 203
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_journal_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 203
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_lamp_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 202
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_lamp_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 195
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_laptop_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 254
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_laptop_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 254
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_mailbox_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 245
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_mailbox_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 241
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_phone_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 251
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_phone_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 251
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_rock_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 299
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_rock_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 290
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_signpost_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 209
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_signpost_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 205
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_sun_cage_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 370
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_sun_cage_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 370
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_tree_pine_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 353
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_tree_pine_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 347
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_tree_round_day.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 368
+    },
+    {
+      "file": "Resources/Art/Environment/Props/env_tree_round_night.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 363
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_moon.png",
+      "format": "png",
+      "dimensions": [
+        40,
+        40
+      ],
+      "mode": "RGBA",
+      "bytes": 585
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_sky_day.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 144324
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_sky_night.jpg",
+      "format": "jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "bytes": 126228
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_stars_a.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 1100
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_stars_b.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        270
+      ],
+      "mode": "RGBA",
+      "bytes": 916
+    },
+    {
+      "file": "Resources/Art/Environment/Sky/env_sun.png",
+      "format": "png",
+      "dimensions": [
+        44,
+        44
+      ],
+      "mode": "RGBA",
+      "bytes": 506
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_dirt_dark_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 133
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_dirt_dark_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 133
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_dirt_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 126
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_dirt_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 126
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_grass_top_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 168
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_grass_top_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 167
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_path_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 132
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_path_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 132
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_sand_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 135
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_sand_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 135
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_stone_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 125
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_stone_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 125
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_water_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 156
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_water_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 156
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_wood_day.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 134
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tile_wood_night.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 134
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tileset_day.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 379
+    },
+    {
+      "file": "Resources/Art/Environment/Tiles/env_tileset_night.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        32
+      ],
+      "mode": "RGBA",
+      "bytes": 375
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_friend.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 796
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_luna.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 794
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_rowbanic.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 793
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_rowbanic_irl_capcut.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 882
+    },
+    {
+      "file": "Resources/Art/Portraits/portrait_sun.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 796
+    },
+    {
+      "file": "Resources/Art/UI/Buttons/ui_button_disabled.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        22
+      ],
+      "mode": "RGBA",
+      "bytes": 365
+    },
+    {
+      "file": "Resources/Art/UI/Buttons/ui_button_hover.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        22
+      ],
+      "mode": "RGBA",
+      "bytes": 414
+    },
+    {
+      "file": "Resources/Art/UI/Buttons/ui_button_normal.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        22
+      ],
+      "mode": "RGBA",
+      "bytes": 427
+    },
+    {
+      "file": "Resources/Art/UI/Buttons/ui_button_pressed.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        22
+      ],
+      "mode": "RGBA",
+      "bytes": 413
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_action_button.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 2009
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_checkbox_off.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 178
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_checkbox_on.png",
+      "format": "png",
+      "dimensions": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 317
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_interact_button.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 1121
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_joystick_base.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 1203
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_joystick_knob.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 939
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_pause_button.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 932
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_selector_left.png",
+      "format": "png",
+      "dimensions": [
+        9,
+        13
+      ],
+      "mode": "RGBA",
+      "bytes": 143
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_selector_right.png",
+      "format": "png",
+      "dimensions": [
+        9,
+        13
+      ],
+      "mode": "RGBA",
+      "bytes": 149
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_slider_fill.png",
+      "format": "png",
+      "dimensions": [
+        4,
+        4
+      ],
+      "mode": "RGBA",
+      "bytes": 90
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_slider_knob.png",
+      "format": "png",
+      "dimensions": [
+        10,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 173
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_slider_track.png",
+      "format": "png",
+      "dimensions": [
+        96,
+        10
+      ],
+      "mode": "RGBA",
+      "bytes": 202
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_sprint_button.png",
+      "format": "png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "bytes": 2467
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_toggle_daynight_day.png",
+      "format": "png",
+      "dimensions": [
+        56,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 876
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_toggle_daynight_night.png",
+      "format": "png",
+      "dimensions": [
+        56,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 773
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_toggle_track_day.png",
+      "format": "png",
+      "dimensions": [
+        56,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 427
+    },
+    {
+      "file": "Resources/Art/UI/Controls/ui_toggle_track_night.png",
+      "format": "png",
+      "dimensions": [
+        56,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 447
+    },
+    {
+      "file": "Resources/Art/UI/Cursors/ui_cursor_arrow.png",
+      "format": "png",
+      "dimensions": [
+        12,
+        17
+      ],
+      "mode": "RGBA",
+      "bytes": 156
+    },
+    {
+      "file": "Resources/Art/UI/Cursors/ui_cursor_hand.png",
+      "format": "png",
+      "dimensions": [
+        13,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 156
+    },
+    {
+      "file": "Resources/Art/UI/Dialogue/ui_dialogue_choice_disabled.png",
+      "format": "png",
+      "dimensions": [
+        360,
+        52
+      ],
+      "mode": "RGBA",
+      "bytes": 380
+    },
+    {
+      "file": "Resources/Art/UI/Dialogue/ui_dialogue_choice_hover.png",
+      "format": "png",
+      "dimensions": [
+        360,
+        52
+      ],
+      "mode": "RGBA",
+      "bytes": 381
+    },
+    {
+      "file": "Resources/Art/UI/Dialogue/ui_dialogue_choice_normal.png",
+      "format": "png",
+      "dimensions": [
+        360,
+        52
+      ],
+      "mode": "RGBA",
+      "bytes": 389
+    },
+    {
+      "file": "Resources/Art/UI/Dialogue/ui_dialogue_panel.png",
+      "format": "png",
+      "dimensions": [
+        480,
+        150
+      ],
+      "mode": "RGBA",
+      "bytes": 721
+    },
+    {
+      "file": "Resources/Art/UI/HUD/ui_objective_card.png",
+      "format": "png",
+      "dimensions": [
+        220,
+        88
+      ],
+      "mode": "RGBA",
+      "bytes": 428
+    },
+    {
+      "file": "Resources/Art/UI/HUD/ui_quest_banner.png",
+      "format": "png",
+      "dimensions": [
+        192,
+        50
+      ],
+      "mode": "RGBA",
+      "bytes": 336
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_capcut_pink_dashed_frame.png",
+      "format": "png",
+      "dimensions": [
+        96,
+        96
+      ],
+      "mode": "RGBA",
+      "bytes": 369
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_about_hover.png",
+      "format": "png",
+      "dimensions": [
+        28,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 309
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_about_normal.png",
+      "format": "png",
+      "dimensions": [
+        28,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 325
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_about_pressed.png",
+      "format": "png",
+      "dimensions": [
+        28,
+        28
+      ],
+      "mode": "RGBA",
+      "bytes": 323
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_camera.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_check.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 462
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_dialogue.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_friend.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_heart.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 516
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_inventory.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_lock.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 424
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_map.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_message.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_moon.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 474
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_portal.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 403
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_quest.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_save.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 399
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_star.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 545
+    },
+    {
+      "file": "Resources/Art/UI/Icons/ui_icon_sun.png",
+      "format": "png",
+      "dimensions": [
+        48,
+        48
+      ],
+      "mode": "RGBA",
+      "bytes": 545
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_back_hover.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 254
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_back_normal.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 259
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_continue_disabled.png",
+      "format": "png",
+      "dimensions": [
+        98,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 319
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_continue_hover.png",
+      "format": "png",
+      "dimensions": [
+        98,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 325
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_continue_normal.png",
+      "format": "png",
+      "dimensions": [
+        98,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 328
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_newgame_hover.png",
+      "format": "png",
+      "dimensions": [
+        94,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 362
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_newgame_normal.png",
+      "format": "png",
+      "dimensions": [
+        94,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 363
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_no_hover.png",
+      "format": "png",
+      "dimensions": [
+        26,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 199
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_no_normal.png",
+      "format": "png",
+      "dimensions": [
+        26,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 213
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_options_hover.png",
+      "format": "png",
+      "dimensions": [
+        86,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 322
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_options_normal.png",
+      "format": "png",
+      "dimensions": [
+        86,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 327
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_quit_hover.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 248
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_quit_normal.png",
+      "format": "png",
+      "dimensions": [
+        50,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 248
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_saves_disabled.png",
+      "format": "png",
+      "dimensions": [
+        62,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 277
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_saves_hover.png",
+      "format": "png",
+      "dimensions": [
+        62,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 288
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_saves_normal.png",
+      "format": "png",
+      "dimensions": [
+        62,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 287
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_start_hover.png",
+      "format": "png",
+      "dimensions": [
+        62,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 286
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_start_normal.png",
+      "format": "png",
+      "dimensions": [
+        62,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 281
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_yes_hover.png",
+      "format": "png",
+      "dimensions": [
+        38,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 247
+    },
+    {
+      "file": "Resources/Art/UI/Labels/ui_label_yes_normal.png",
+      "format": "png",
+      "dimensions": [
+        38,
+        18
+      ],
+      "mode": "RGBA",
+      "bytes": 248
+    },
+    {
+      "file": "Resources/Art/UI/Logo/ui_emblem_crown.png",
+      "format": "png",
+      "dimensions": [
+        22,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 216
+    },
+    {
+      "file": "Resources/Art/UI/Logo/ui_logo_title.png",
+      "format": "png",
+      "dimensions": [
+        385,
+        109
+      ],
+      "mode": "RGBA",
+      "bytes": 2620
+    },
+    {
+      "file": "Resources/Art/UI/Logo/ui_logo_title_text_only.png",
+      "format": "png",
+      "dimensions": [
+        385,
+        55
+      ],
+      "mode": "RGBA",
+      "bytes": 2196
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_panel_frame.png",
+      "format": "png",
+      "dimensions": [
+        64,
+        64
+      ],
+      "mode": "RGBA",
+      "bytes": 637
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_panel_large.png",
+      "format": "png",
+      "dimensions": [
+        200,
+        120
+      ],
+      "mode": "RGBA",
+      "bytes": 1113
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_save_slot_hover.png",
+      "format": "png",
+      "dimensions": [
+        160,
+        36
+      ],
+      "mode": "RGBA",
+      "bytes": 530
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_save_slot_normal.png",
+      "format": "png",
+      "dimensions": [
+        160,
+        36
+      ],
+      "mode": "RGBA",
+      "bytes": 527
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_save_slot_selected.png",
+      "format": "png",
+      "dimensions": [
+        160,
+        36
+      ],
+      "mode": "RGBA",
+      "bytes": 502
+    },
+    {
+      "file": "Resources/Art/UI/Panels/ui_version_plate.png",
+      "format": "png",
+      "dimensions": [
+        96,
+        16
+      ],
+      "mode": "RGBA",
+      "bytes": 248
+    }
+  ]
+}

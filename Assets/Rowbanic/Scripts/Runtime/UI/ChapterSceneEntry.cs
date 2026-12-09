@@ -11,33 +11,48 @@ namespace Rowbanic.UI
 {
     /// <summary>
     /// Entry component for Story Mode gameplay scenes. Uses Inspector-placed world/UI if present,
-    /// or constructs a complete playable 2D starter arena + responsive HUD + mobile controls.
+    /// or constructs a complete playable 2D chapter arena + responsive HUD + mobile controls.
     /// </summary>
     public sealed class ChapterSceneEntry : MonoBehaviour
     {
-        [SerializeField] private string fallbackChapterId = "chapter_01_prologue";
+        [SerializeField] private string fallbackChapterId = "ch01_girlfriend_quest";
 
         private void Start()
         {
             GameBootstrapper bootstrapper = GameBootstrapper.EnsureInitialized();
             if (GameServices.Story.ActiveChapter == null)
-                GameServices.Story.StartChapter(fallbackChapterId);
+            {
+                if (!GameServices.Story.StartChapter(fallbackChapterId))
+                {
+                    StoryChapterData first = GameServices.Story.GetFirstChapter();
+                    if (first != null)
+                        GameServices.Story.StartChapter(first.chapterId);
+                }
+            }
 
             bootstrapper.SetState(GameState.Playing);
 
             TopDownPlayerController2D player = FindFirstObjectByType<TopDownPlayerController2D>();
             ChapterExitPortal portal = FindFirstObjectByType<ChapterExitPortal>();
 
+            string chapterId = GameServices.Story.ActiveChapter != null
+                ? GameServices.Story.ActiveChapter.chapterId
+                : fallbackChapterId;
+
+            string npcName;
             if (player == null)
-                BuildStarterWorld(out player, out portal);
+                BuildStarterWorld(chapterId, out player, out portal, out npcName);
+            else
+                npcName = FindFirstObjectByType<StoryNpcInteractable>()?.DisplayPrompt ?? "your companion";
 
             ApplySavedPlayerPositionIfMatchingScene(player);
 
             InteractionDetector2D detector = player.GetComponent<InteractionDetector2D>();
             AttachCameraFollow(player.transform);
 
-            if (FindFirstObjectByType<HudController>() == null)
-                BuildStarterHud(player.transform, detector, portal);
+            HudController hud = FindFirstObjectByType<HudController>();
+            if (hud == null)
+                hud = BuildStarterHud(player.transform, detector, portal);
 
             StoryChapterData chapter = GameServices.Story.ActiveChapter;
             if (chapter != null)
@@ -46,9 +61,17 @@ namespace Rowbanic.UI
                 GameServices.Audio?.PlayBgm(bgmKey);
 
                 if (!string.IsNullOrEmpty(chapter.openingDialogueId) &&
-                    !GameServices.Story.HasFlag("prologue_started"))
+                    !GameServices.Story.HasFlag("opening_played_" + chapter.chapterId))
                 {
+                    GameServices.Story.SetFlag("opening_played_" + chapter.chapterId, true);
                     GameServices.Dialogue?.StartDialogue(chapter.openingDialogueId);
+                }
+                else if (hud != null)
+                {
+                    string moveHint = GameServices.Platform != null && GameServices.Platform.ShouldShowTouchControls
+                        ? $"Use stick to move — Tap Interact near {npcName}"
+                        : $"Move with WASD/Arrows — Press [E] near {npcName}";
+                    hud.ShowToast(moveHint, 4f);
                 }
             }
         }
@@ -80,7 +103,7 @@ namespace Rowbanic.UI
                 camObj.tag = "MainCamera";
                 cam = camObj.AddComponent<Camera>();
                 cam.orthographic = true;
-                cam.orthographicSize = 5f;
+                cam.orthographicSize = 5.5f;
                 cam.transform.position = new Vector3(0f, 0f, -10f);
                 camObj.AddComponent<AudioListener>();
             }
@@ -90,14 +113,31 @@ namespace Rowbanic.UI
                 follow = cam.gameObject.AddComponent<CameraFollow2D>();
 
             follow.SetTarget(target);
-            follow.SetBounds(new Vector2(-6f, -3.5f), new Vector2(6f, 3.5f));
+            follow.SetBounds(new Vector2(-5f, -3f), new Vector2(5f, 3f));
         }
 
-        private static void BuildStarterWorld(out TopDownPlayerController2D player, out ChapterExitPortal portal)
+        private static void BuildStarterWorld(
+            string chapterId,
+            out TopDownPlayerController2D player,
+            out ChapterExitPortal portal,
+            out string partnerName)
         {
-            var worldRoot = new GameObject("World_Prologue");
+            GetChapterTheme(
+                chapterId,
+                out string groundKey,
+                out string wallKey,
+                out string partnerSpriteKey,
+                out partnerName,
+                out string dialogueId,
+                out string portalSpriteKey,
+                out string portalName,
+                out string requiredFlag,
+                out string lockedHint,
+                out string[] propKeys);
 
-            Sprite groundSprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.GroundTile);
+            var worldRoot = new GameObject("World_" + chapterId);
+
+            Sprite groundSprite = AssetCatalog.LoadOptionalSprite(groundKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.GroundTile);
             var groundGo = new GameObject("GroundFloor");
             groundGo.transform.SetParent(worldRoot.transform);
             SpriteRenderer groundRenderer = groundGo.AddComponent<SpriteRenderer>();
@@ -106,51 +146,159 @@ namespace Rowbanic.UI
             groundRenderer.size = new Vector2(18f, 12f);
             groundRenderer.sortingOrder = -10;
 
-            Sprite wallSprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.WallTile);
+            Sprite wallSprite = AssetCatalog.LoadOptionalSprite(wallKey) ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.WallTile);
             CreateWall(worldRoot.transform, "Wall_Top", wallSprite, new Vector2(0f, 5.5f), new Vector2(18f, 1f));
             CreateWall(worldRoot.transform, "Wall_Bottom", wallSprite, new Vector2(0f, -5.5f), new Vector2(18f, 1f));
             CreateWall(worldRoot.transform, "Wall_Left", wallSprite, new Vector2(-8.5f, 0f), new Vector2(1f, 10f));
             CreateWall(worldRoot.transform, "Wall_Right", wallSprite, new Vector2(8.5f, 0f), new Vector2(1f, 10f));
 
-            var playerGo = new GameObject("Player_Aria");
-            playerGo.transform.position = new Vector3(-4f, 0f, 0f);
+            PlaceDecorativeProps(worldRoot.transform, propKeys);
+
+            var playerGo = new GameObject("Player_Rowbanic");
+            playerGo.transform.position = new Vector3(-4.5f, 0f, 0f);
             SpriteRenderer playerSr = playerGo.AddComponent<SpriteRenderer>();
-            playerSr.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.Protagonist);
+            playerSr.sprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.PlayerMenu)
+                ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.Protagonist);
             playerSr.sortingOrder = 5;
 
             BoxCollider2D playerCol = playerGo.AddComponent<BoxCollider2D>();
-            playerCol.size = new Vector2(0.75f, 0.75f);
+            playerCol.size = new Vector2(0.85f, 0.85f);
 
             player = playerGo.AddComponent<TopDownPlayerController2D>();
             playerGo.AddComponent<InteractionDetector2D>();
 
-            var elderGo = new GameObject("NPC_ElderRowan");
-            elderGo.transform.SetParent(worldRoot.transform);
-            elderGo.transform.position = new Vector3(0.5f, 1.2f, 0f);
-            SpriteRenderer elderSr = elderGo.AddComponent<SpriteRenderer>();
-            elderSr.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.ElderNpc);
-            elderSr.sortingOrder = 4;
+            var npcGo = new GameObject("NPC_" + partnerName.Replace(" ", string.Empty));
+            npcGo.transform.SetParent(worldRoot.transform);
+            npcGo.transform.position = new Vector3(0.5f, 0.8f, 0f);
+            SpriteRenderer npcSr = npcGo.AddComponent<SpriteRenderer>();
+            npcSr.sprite = AssetCatalog.LoadOptionalSprite(partnerSpriteKey)
+                ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.ElderNpc);
+            npcSr.sortingOrder = 4;
 
-            CircleCollider2D elderTrigger = elderGo.AddComponent<CircleCollider2D>();
-            elderTrigger.isTrigger = true;
-            elderTrigger.radius = 0.8f;
+            CircleCollider2D npcTrigger = npcGo.AddComponent<CircleCollider2D>();
+            npcTrigger.isTrigger = true;
+            npcTrigger.radius = 1.15f;
 
-            StoryNpcInteractable elderNpc = elderGo.AddComponent<StoryNpcInteractable>();
-            elderNpc.Configure("Elder Rowan", "elder_greeting", "Talk to");
+            StoryNpcInteractable npc = npcGo.AddComponent<StoryNpcInteractable>();
+            npc.Configure(partnerName, dialogueId, "Talk to");
 
-            var portalGo = new GameObject("EasternWaystonePortal");
+            var portalGo = new GameObject("ChapterExitPortal");
             portalGo.transform.SetParent(worldRoot.transform);
             portalGo.transform.position = new Vector3(5.5f, 0f, 0f);
             SpriteRenderer portalSr = portalGo.AddComponent<SpriteRenderer>();
-            portalSr.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.ChapterPortal);
+            portalSr.sprite = AssetCatalog.LoadOptionalSprite(portalSpriteKey)
+                ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.ChapterPortal);
             portalSr.sortingOrder = 3;
 
             CircleCollider2D portalTrigger = portalGo.AddComponent<CircleCollider2D>();
             portalTrigger.isTrigger = true;
-            portalTrigger.radius = 0.9f;
+            portalTrigger.radius = 1.15f;
 
             portal = portalGo.AddComponent<ChapterExitPortal>();
-            portal.Configure("Eastern Waystone", "met_elder_rowan", "entered_eastern_waystone");
+            portal.Configure(portalName, requiredFlag, string.Empty, lockedHint);
+        }
+
+        private static void GetChapterTheme(
+            string chapterId,
+            out string groundKey,
+            out string wallKey,
+            out string partnerSpriteKey,
+            out string partnerName,
+            out string dialogueId,
+            out string portalSpriteKey,
+            out string portalName,
+            out string requiredFlag,
+            out string lockedHint,
+            out string[] propKeys)
+        {
+            switch (chapterId)
+            {
+                case "ch02_sun_hostage":
+                    groundKey = "Art/Environment/Tiles/env_tile_sand_day";
+                    wallKey = "Art/Environment/Tiles/env_tile_stone_day";
+                    partnerSpriteKey = AssetCatalog.PixelArt.SunMenu;
+                    partnerName = "The Sun & Crew";
+                    dialogueId = "dlg_ch02_intro";
+                    portalSpriteKey = "Art/Environment/Props/env_signpost_day";
+                    portalName = "Canyon Gate";
+                    requiredFlag = "ch02_mirrors_aligned";
+                    lockedHint = "Talk to the crew and align the reflectors first.";
+                    propKeys = new[]
+                    {
+                        "Art/Environment/Props/env_sun_cage_day",
+                        "Art/Environment/Props/env_rock_day",
+                        "Art/Environment/Props/env_bush_day",
+                        "Art/Environment/Props/env_rock_day"
+                    };
+                    break;
+
+                case "ch04_depression_finale":
+                    groundKey = "Art/Environment/Tiles/env_tile_grass_top_night";
+                    wallKey = "Art/Environment/Tiles/env_tile_dirt_dark_night";
+                    partnerSpriteKey = AssetCatalog.PixelArt.FriendMenu;
+                    partnerName = "Friend & Luna";
+                    dialogueId = "dlg_ch04_intro";
+                    portalSpriteKey = "Art/Environment/Props/env_bench_night";
+                    portalName = "Lakeside Bench";
+                    requiredFlag = "ch04_next_step_chosen";
+                    lockedHint = "Talk with your friends by the lakeside first.";
+                    propKeys = new[]
+                    {
+                        "Art/Environment/Props/env_campfire_night",
+                        "Art/Environment/Props/env_lamp_night",
+                        "Art/Environment/Props/env_tree_pine_night",
+                        "Art/Environment/Props/env_flower_white_night"
+                    };
+                    break;
+
+                case "ch01_girlfriend_quest":
+                default:
+                    groundKey = "Art/Environment/Tiles/env_tile_grass_top_day";
+                    wallKey = "Art/Environment/Tiles/env_tile_dirt_dark_day";
+                    partnerSpriteKey = AssetCatalog.PixelArt.LunaMenu;
+                    partnerName = "Luna";
+                    dialogueId = "dlg_ch01_intro";
+                    portalSpriteKey = "Art/Environment/Props/env_bridge_piece_day";
+                    portalName = "River Bridge";
+                    requiredFlag = chapterId == "ch03_confrontation" ? string.Empty : "ch01_bridge_complete";
+                    lockedHint = "Talk to Luna and finish building the bridge first.";
+                    propKeys = new[]
+                    {
+                        "Art/Environment/Props/env_tree_pine_day",
+                        "Art/Environment/Props/env_tree_round_day",
+                        "Art/Environment/Props/env_flower_red_day",
+                        "Art/Environment/Props/env_rock_day"
+                    };
+                    break;
+            }
+        }
+
+        private static void PlaceDecorativeProps(Transform parent, string[] propKeys)
+        {
+            if (propKeys == null || propKeys.Length == 0)
+                return;
+
+            Vector2[] spots =
+            {
+                new Vector2(-6.2f, 3.2f),
+                new Vector2(2.8f, 3.3f),
+                new Vector2(-2.2f, -3.1f),
+                new Vector2(6.0f, -3.0f)
+            };
+
+            for (int i = 0; i < spots.Length; i++)
+            {
+                Sprite propSprite = AssetCatalog.LoadOptionalSprite(propKeys[i % propKeys.Length]);
+                if (propSprite == null)
+                    continue;
+
+                var propGo = new GameObject($"Prop_{i}");
+                propGo.transform.SetParent(parent);
+                propGo.transform.position = new Vector3(spots[i].x, spots[i].y, 0f);
+                SpriteRenderer sr = propGo.AddComponent<SpriteRenderer>();
+                sr.sprite = propSprite;
+                sr.sortingOrder = 1;
+            }
         }
 
         private static void CreateWall(Transform parent, string name, Sprite sprite, Vector2 pos, Vector2 size)
@@ -169,7 +317,7 @@ namespace Rowbanic.UI
             col.size = size;
         }
 
-        private static void BuildStarterHud(
+        private static HudController BuildStarterHud(
             Transform playerTransform,
             InteractionDetector2D detector,
             ChapterExitPortal portal)
@@ -188,6 +336,7 @@ namespace Rowbanic.UI
             pauseMenu.BuildDefaultUi(safeArea, playerTransform, hud);
 
             BuildMobileControls(safeArea, hudCanvas.gameObject);
+            return hud;
         }
 
         private static void BuildMobileControls(Transform safeAreaRoot, GameObject hostGo)
@@ -203,8 +352,9 @@ namespace Rowbanic.UI
             stickBaseRect.sizeDelta = new Vector2(210f, 210f);
 
             Image baseImg = stickBaseRect.gameObject.AddComponent<Image>();
-            baseImg.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiJoystickBase);
-            baseImg.color = new Color(1f, 1f, 1f, 0.72f);
+            baseImg.sprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.JoystickBase)
+                ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiJoystickBase);
+            baseImg.color = new Color(1f, 1f, 1f, 0.78f);
 
             RectTransform knobRect = UiHelpers.CreateRectTransform("VirtualJoystickKnob", stickBaseRect);
             knobRect.anchorMin = new Vector2(0.5f, 0.5f);
@@ -212,7 +362,8 @@ namespace Rowbanic.UI
             knobRect.sizeDelta = new Vector2(96f, 96f);
 
             Image knobImg = knobRect.gameObject.AddComponent<Image>();
-            knobImg.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiJoystickKnob);
+            knobImg.sprite = AssetCatalog.LoadOptionalSprite(AssetCatalog.PixelArt.JoystickKnob)
+                ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiJoystickKnob);
 
             OnScreenStick stick = knobRect.gameObject.AddComponent<OnScreenStick>();
             stick.movementRange = 70f;
@@ -222,6 +373,7 @@ namespace Rowbanic.UI
                 container,
                 "TouchInteractButton",
                 "INTERACT",
+                AssetCatalog.PixelArt.InteractButton,
                 new Vector2(-130f, 150f),
                 124f,
                 "<Gamepad>/buttonNorth");
@@ -230,6 +382,7 @@ namespace Rowbanic.UI
                 container,
                 "TouchAttackButton",
                 "ACTION",
+                AssetCatalog.PixelArt.ActionButton,
                 new Vector2(-280f, 120f),
                 104f,
                 "<Gamepad>/buttonWest");
@@ -238,6 +391,7 @@ namespace Rowbanic.UI
                 container,
                 "TouchSprintButton",
                 "SPRINT",
+                AssetCatalog.PixelArt.SprintButton,
                 new Vector2(-120f, 300f),
                 96f,
                 "<Gamepad>/leftStickPress");
@@ -250,6 +404,7 @@ namespace Rowbanic.UI
             Transform parent,
             string name,
             string label,
+            string pixelArtKey,
             Vector2 anchoredPos,
             float size,
             string controlPath)
@@ -262,11 +417,15 @@ namespace Rowbanic.UI
             rect.sizeDelta = new Vector2(size, size);
 
             Image img = rect.gameObject.AddComponent<Image>();
-            img.sprite = AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiActionButton);
+            Sprite pixelSprite = AssetCatalog.LoadOptionalSprite(pixelArtKey);
+            img.sprite = pixelSprite ?? AssetCatalog.LoadSprite(AssetCatalog.Sprites.UiActionButton);
 
-            Text txt = UiHelpers.CreateText("Label", rect, label, 18, TextAnchor.MiddleCenter, UiHelpers.TextPrimary, FontStyle.Bold);
-            UiHelpers.StretchFull(txt.rectTransform);
-            txt.raycastTarget = false;
+            if (pixelSprite == null)
+            {
+                Text txt = UiHelpers.CreateText("Label", rect, label, 18, TextAnchor.MiddleCenter, UiHelpers.TextPrimary, FontStyle.Bold);
+                UiHelpers.StretchFull(txt.rectTransform);
+                txt.raycastTarget = false;
+            }
 
             OnScreenButton btn = rect.gameObject.AddComponent<OnScreenButton>();
             btn.controlPath = controlPath;

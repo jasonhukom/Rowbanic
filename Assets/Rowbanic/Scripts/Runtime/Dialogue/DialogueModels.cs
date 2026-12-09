@@ -10,6 +10,7 @@ namespace Rowbanic.Dialogue
     public sealed class DialogueChoiceData
     {
         public string choiceText = string.Empty;
+        public string nextLineId = string.Empty;
         public string nextSequenceId = string.Empty;
         public string requiredFlag = string.Empty;
         public string setFlagOnSelect = string.Empty;
@@ -29,6 +30,7 @@ namespace Rowbanic.Dialogue
         public string text = string.Empty;
         public string voiceCueKey = string.Empty;
         public string setFlagOnDisplay = string.Empty;
+        public string nextLineId = string.Empty;
         public List<DialogueChoiceData> choices = new List<DialogueChoiceData>();
     }
 

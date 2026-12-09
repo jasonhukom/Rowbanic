@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 0cead415bf0bbf84c97d60bf8b8639a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1639456280557558652
+    second: env_parallax_treeline_night_0
+  - first:
+      213: -379550905275169469
+    second: env_parallax_treeline_night_1
+  - first:
+      213: -3273144398979021212
+    second: env_parallax_treeline_night_2
+  - first:
+      213: 195974928230259211
+    second: env_parallax_treeline_night_3
+  - first:
+      213: -7143274878836768658
+    second: env_parallax_treeline_night_4
+  - first:
+      213: 723013784397555688
+    second: env_parallax_treeline_night_5
+  - first:
+      213: 5110771567122890218
+    second: env_parallax_treeline_night_6
+  - first:
+      213: 4049641431115169206
+    second: env_parallax_treeline_night_7
+  - first:
+      213: -4674457794352357841
+    second: env_parallax_treeline_night_8
+  - first:
+      213: 6258012770439504234
+    second: env_parallax_treeline_night_9
+  - first:
+      213: -4560593226928121975
+    second: env_parallax_treeline_night_10
+  - first:
+      213: 984440292494349725
+    second: env_parallax_treeline_night_11
+  - first:
+      213: 8975462053799187042
+    second: env_parallax_treeline_night_12
+  - first:
+      213: 4205274119210668753
+    second: env_parallax_treeline_night_13
+  - first:
+      213: -1557524276232110556
+    second: env_parallax_treeline_night_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 32
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b9a6b0dc480c610800000000000000
+      internalID: 1639456280557558652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34545ec66709bbaf0800000000000000
+      internalID: -379550905275169469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466cb40d2847392d0800000000000000
+      internalID: -3273144398979021212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a1c0ea82e38b200800000000000000
+      internalID: 195974928230259211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6086f9285dfddc90800000000000000
+      internalID: -7143274878836768658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_5
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e72abac439a80a00800000000000000
+      internalID: 723013784397555688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_6
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedb68a89ab1de640800000000000000
+      internalID: 5110771567122890218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_7
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdf259fc67333830800000000000000
+      internalID: 4049641431115169206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e5212076df02fb0800000000000000
+      internalID: -4674457794352357841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_9
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61a7e5557de8d650800000000000000
+      internalID: 6258012770439504234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_10
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98795e78f9485b0c0800000000000000
+      internalID: -4560593226928121975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_11
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9515b0fa3f69ad00800000000000000
+      internalID: 984440292494349725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_12
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262d2b31f2f3f8c70800000000000000
+      internalID: 8975462053799187042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_13
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 36
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d212bae7822c5a30800000000000000
+      internalID: 4205274119210668753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: env_parallax_treeline_night_14
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 72
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e33224cef826ae0800000000000000
+      internalID: -1557524276232110556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      env_parallax_treeline_night_0: 1639456280557558652
+      env_parallax_treeline_night_1: -379550905275169469
+      env_parallax_treeline_night_10: -4560593226928121975
+      env_parallax_treeline_night_11: 984440292494349725
+      env_parallax_treeline_night_12: 8975462053799187042
+      env_parallax_treeline_night_13: 4205274119210668753
+      env_parallax_treeline_night_14: -1557524276232110556
+      env_parallax_treeline_night_2: -3273144398979021212
+      env_parallax_treeline_night_3: 195974928230259211
+      env_parallax_treeline_night_4: -7143274878836768658
+      env_parallax_treeline_night_5: 723013784397555688
+      env_parallax_treeline_night_6: 5110771567122890218
+      env_parallax_treeline_night_7: 4049641431115169206
+      env_parallax_treeline_night_8: -4674457794352357841
+      env_parallax_treeline_night_9: 6258012770439504234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

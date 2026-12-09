@@ -24,6 +24,25 @@ namespace Rowbanic.Core
             public const string UiActionButton = "Art/UI/ui_action_button_placeholder";
         }
 
+        public static class PixelArt
+        {
+            public const string PlayerMenu = "Art/Characters/char_rowbanic_menu";
+            public const string LunaMenu = "Art/Characters/char_luna_menu";
+            public const string SunMenu = "Art/Characters/char_sun_menu";
+            public const string FriendMenu = "Art/Characters/char_friend_menu";
+
+            public const string DialoguePanel = "Art/UI/Dialogue/ui_dialogue_panel";
+            public const string DialogueChoiceNormal = "Art/UI/Dialogue/ui_dialogue_choice_normal";
+            public const string DialogueChoiceHover = "Art/UI/Dialogue/ui_dialogue_choice_hover";
+            public const string DialogueChoiceDisabled = "Art/UI/Dialogue/ui_dialogue_choice_disabled";
+
+            public const string JoystickBase = "Art/UI/Controls/ui_joystick_base";
+            public const string JoystickKnob = "Art/UI/Controls/ui_joystick_knob";
+            public const string InteractButton = "Art/UI/Controls/ui_interact_button";
+            public const string ActionButton = "Art/UI/Controls/ui_action_button";
+            public const string SprintButton = "Art/UI/Controls/ui_sprint_button";
+        }
+
         public static class Audio
         {
             public const string BgmMainMenu = "Audio/BGM/bgm_main_menu_placeholder";

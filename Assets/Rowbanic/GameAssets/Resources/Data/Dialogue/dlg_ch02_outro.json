@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch02_outro",
+  "title": "dlg_ch02_outro",
+  "lines": [
+    {
+      "lineId": "s8",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "We made it. The lookout is quiet from here.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "s9",
+      "choices": []
+    },
+    {
+      "lineId": "s9",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "And the sun has been released on good behavior. Probably.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

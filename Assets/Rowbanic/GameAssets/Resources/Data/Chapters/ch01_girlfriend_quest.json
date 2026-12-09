@@ -1,0 +1,30 @@
+{
+  "chapterId": "ch01_girlfriend_quest",
+  "chapterNumber": 1,
+  "title": "The Girlfriend Quest",
+  "subtitle": "Chapter 1",
+  "description": "A ten-like challenge becomes an awkward, funny search for connection. Rowbanic meets Luna online and they explore a shared block-world together.",
+  "sceneName": "Chapter01_Prologue",
+  "openingDialogueId": "",
+  "completionDialogueId": "dlg_ch01_outro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch01_girlfriend_quest",
+  "requiredFlagToUnlock": "",
+  "completionFlag": "ch01_complete",
+  "objectives": [
+    {
+      "objectiveId": "ch01_find_luna",
+      "title": "Find Luna",
+      "description": "Follow the message clue and meet Luna at the world spawn.",
+      "completionFlag": "ch01_met_luna",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch01_build_together",
+      "title": "Build something together",
+      "description": "Gather materials and finish a small bridge near spawn.",
+      "completionFlag": "ch01_bridge_complete",
+      "isOptional": false
+    }
+  ]
+}

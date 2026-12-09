@@ -1,0 +1,30 @@
+{
+  "chapterId": "ch02_sun_hostage",
+  "chapterNumber": 2,
+  "title": "Held Hostage by the Sun",
+  "subtitle": "Chapter 2",
+  "description": "The sun is acting like a dramatic final boss. Rowbanic and the crew solve a shade-and-timing puzzle to cross the hot canyon safely.",
+  "sceneName": "Chapter02_SunHostage",
+  "openingDialogueId": "",
+  "completionDialogueId": "dlg_ch02_outro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch02_sun_hostage",
+  "requiredFlagToUnlock": "ch01_complete",
+  "completionFlag": "ch02_complete",
+  "objectives": [
+    {
+      "objectiveId": "ch02_find_shade",
+      "title": "Find the shade route",
+      "description": "Use the canyon shadows to reach the old lookout.",
+      "completionFlag": "ch02_shade_route_found",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch02_turn_the_mirrors",
+      "title": "Redirect the sunlight",
+      "description": "Align the harmless reflector tiles to open the gate.",
+      "completionFlag": "ch02_mirrors_aligned",
+      "isOptional": false
+    }
+  ]
+}

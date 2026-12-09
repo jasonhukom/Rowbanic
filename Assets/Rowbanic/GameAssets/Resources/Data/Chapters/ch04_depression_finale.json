@@ -1,0 +1,37 @@
+{
+  "chapterId": "ch04_depression_finale",
+  "chapterNumber": 4,
+  "title": "The Depression Finale",
+  "subtitle": "Chapter 4",
+  "description": "After the noise fades, Rowbanic has a difficult stretch and starts withdrawing from the people around him. The finale is about honest conversation, small steps, and accepting support.",
+  "sceneName": "Chapter04_DepressionFinale",
+  "openingDialogueId": "",
+  "completionDialogueId": "dlg_ch04_outro",
+  "bgmKey": "Audio/BGM/bgm_main_menu_placeholder",
+  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch04_depression_finale",
+  "requiredFlagToUnlock": "ch02_complete",
+  "completionFlag": "ch04_complete",
+  "objectives": [
+    {
+      "objectiveId": "ch04_reach_the_lakeside",
+      "title": "Reach the quiet lakeside",
+      "description": "Take a calm walk through the familiar world.",
+      "completionFlag": "ch04_reached_lakeside",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_answer_a_friend",
+      "title": "Answer a friend",
+      "description": "Choose how Rowbanic wants to reconnect and ask for support.",
+      "completionFlag": "ch04_accepted_support",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_make_a_small_plan",
+      "title": "Choose one small next step",
+      "description": "Pick a manageable action for tomorrow.",
+      "completionFlag": "ch04_next_step_chosen",
+      "isOptional": false
+    }
+  ]
+}

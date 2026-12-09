@@ -1,18 +1,21 @@
 using System;
 using Rowbanic.Core;
+using Rowbanic.Story;
 using UnityEngine;
 
 namespace Rowbanic.Gameplay
 {
     /// <summary>
-    /// End-of-chapter waystone portal that completes the active Story Mode chapter when unlocked.
+    /// End-of-chapter portal that plays any completion dialogue and completes the active Story Mode chapter.
     /// </summary>
     public sealed class ChapterExitPortal : MonoBehaviour, IInteractable
     {
-        [SerializeField] private string portalName = "Eastern Waystone";
-        [SerializeField] private string requiredStoryFlag = "met_elder_rowan";
-        [SerializeField] private string lockedHintMessage = "Speak with Elder Rowan first to attune the Waystone.";
-        [SerializeField] private string portalObjectiveFlag = "entered_eastern_waystone";
+        [SerializeField] private string portalName = "Chapter Exit";
+        [SerializeField] private string requiredStoryFlag = "ch01_bridge_complete";
+        [SerializeField] private string lockedHintMessage = "Complete the current story conversation first.";
+        [SerializeField] private string portalObjectiveFlag = string.Empty;
+
+        private bool _awaitingCompletionDialogue;
 
         public event Action<string> OnPortalLockedFeedback;
 
@@ -21,17 +24,33 @@ namespace Rowbanic.Gameplay
 
         public Transform InteractionTransform => transform;
 
-        public void Configure(string displayName, string requiredFlag, string objectiveFlag)
+        public void Configure(
+            string displayName,
+            string requiredFlag,
+            string objectiveFlag = "",
+            string lockedHint = "")
         {
             portalName = displayName;
             requiredStoryFlag = requiredFlag;
-            portalObjectiveFlag = objectiveFlag;
+            portalObjectiveFlag = objectiveFlag ?? string.Empty;
+            if (!string.IsNullOrWhiteSpace(lockedHint))
+                lockedHintMessage = lockedHint;
+        }
+
+        private void OnDisable()
+        {
+            if (_awaitingCompletionDialogue && GameServices.Dialogue != null)
+            {
+                GameServices.Dialogue.OnDialogueEnded -= HandleCompletionDialogueEnded;
+                _awaitingCompletionDialogue = false;
+            }
         }
 
         public bool CanInteract(GameObject interactor)
         {
-            return GameServices.Bootstrapper == null ||
-                   GameServices.Bootstrapper.CurrentState == GameState.Playing;
+            return !_awaitingCompletionDialogue &&
+                   (GameServices.Bootstrapper == null ||
+                    GameServices.Bootstrapper.CurrentState == GameState.Playing);
         }
 
         public bool IsUnlocked()
@@ -54,9 +73,40 @@ namespace Rowbanic.Gameplay
             if (!string.IsNullOrWhiteSpace(portalObjectiveFlag))
                 GameServices.Story?.SetFlag(portalObjectiveFlag, true);
 
+            StoryChapterData active = GameServices.Story?.ActiveChapter;
+            string outroId = active != null ? active.completionDialogueId : string.Empty;
+            if (!string.IsNullOrWhiteSpace(outroId) && GameServices.Dialogue != null && !GameServices.Dialogue.IsRunning)
+            {
+                _awaitingCompletionDialogue = true;
+                GameServices.Dialogue.OnDialogueEnded += HandleCompletionDialogueEnded;
+                if (GameServices.Dialogue.StartDialogue(outroId))
+                    return;
+
+                GameServices.Dialogue.OnDialogueEnded -= HandleCompletionDialogueEnded;
+                _awaitingCompletionDialogue = false;
+            }
+
+            FinalizeChapterCompletion(interactor != null ? interactor.transform.position : Vector3.zero);
+        }
+
+        private void HandleCompletionDialogueEnded()
+        {
+            if (!_awaitingCompletionDialogue)
+                return;
+
+            _awaitingCompletionDialogue = false;
+            if (GameServices.Dialogue != null)
+                GameServices.Dialogue.OnDialogueEnded -= HandleCompletionDialogueEnded;
+
+            TopDownPlayerController2D player = FindFirstObjectByType<TopDownPlayerController2D>();
+            FinalizeChapterCompletion(player != null ? player.transform.position : Vector3.zero);
+        }
+
+        private static void FinalizeChapterCompletion(Vector3 playerPos)
+        {
             GameServices.Audio?.PlaySfx(AssetCatalog.Audio.SfxChapterClear);
             GameServices.Story?.CompleteActiveChapter();
-            GameServices.Bootstrapper?.SaveCurrentProgress(0, interactor.transform.position);
+            GameServices.Bootstrapper?.SaveCurrentProgress(0, playerPos);
             GameServices.Bootstrapper?.SetState(GameState.ChapterComplete);
         }
     }

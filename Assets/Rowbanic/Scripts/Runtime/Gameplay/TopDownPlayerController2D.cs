@@ -41,6 +41,10 @@ namespace Rowbanic.Gameplay
             if (spriteRenderer == null)
                 spriteRenderer = GetComponentInChildren<SpriteRenderer>();
 
+            Sprite selectedCharacter = RowbanicCharacterSelection.LoadCurrentSprite();
+            if (spriteRenderer != null && selectedCharacter != null)
+                spriteRenderer.sprite = selectedCharacter;
+
             if (animator == null)
                 animator = GetComponentInChildren<Animator>();
 

@@ -20,6 +20,8 @@ namespace Rowbanic.UI
         private Text _toastText;
         private GameObject _chapterCompleteOverlay;
         private Text _chapterCompleteTitle;
+        private Button _nextChapterButton;
+        private string _nextChapterId = string.Empty;
 
         private InteractionDetector2D _detector;
         private ChapterExitPortal _portal;
@@ -190,12 +192,12 @@ namespace Rowbanic.UI
             RectTransform rect = panel.rectTransform;
             rect.anchorMin = new Vector2(0.5f, 0.5f);
             rect.anchorMax = new Vector2(0.5f, 0.5f);
-            rect.sizeDelta = new Vector2(680f, 400f);
+            rect.sizeDelta = new Vector2(680f, 460f);
             _chapterCompleteOverlay = panel.gameObject;
 
             VerticalLayoutGroup layout = _chapterCompleteOverlay.AddComponent<VerticalLayoutGroup>();
             layout.padding = new RectOffset(40, 40, 36, 36);
-            layout.spacing = 22f;
+            layout.spacing = 18f;
             layout.childAlignment = TextAnchor.MiddleCenter;
             layout.childControlWidth = true;
             layout.childControlHeight = false;
@@ -206,11 +208,11 @@ namespace Rowbanic.UI
                 "Title",
                 rect,
                 "CHAPTER COMPLETE!",
-                38,
+                36,
                 TextAnchor.MiddleCenter,
                 UiHelpers.AccentGold,
                 FontStyle.Bold);
-            _chapterCompleteTitle.rectTransform.sizeDelta = new Vector2(0f, 60f);
+            _chapterCompleteTitle.rectTransform.sizeDelta = new Vector2(0f, 56f);
 
             Text sub = UiHelpers.CreateText(
                 "Body",
@@ -219,7 +221,18 @@ namespace Rowbanic.UI
                 24,
                 TextAnchor.MiddleCenter,
                 UiHelpers.TextPrimary);
-            sub.rectTransform.sizeDelta = new Vector2(0f, 64f);
+            sub.rectTransform.sizeDelta = new Vector2(0f, 60f);
+
+            _nextChapterButton = UiHelpers.CreateButton(
+                "NextChapterButton",
+                rect,
+                "Continue to Next Chapter",
+                () =>
+                {
+                    if (!string.IsNullOrEmpty(_nextChapterId))
+                        GameServices.Bootstrapper?.StartChapter(_nextChapterId);
+                },
+                new Vector2(0f, 64f));
 
             UiHelpers.CreateButton(
                 "MainMenuButton",
@@ -234,7 +247,7 @@ namespace Rowbanic.UI
                 "Replay Chapter",
                 () =>
                 {
-                    string id = GameServices.Story?.ActiveChapter?.chapterId ?? "chapter_01_prologue";
+                    string id = GameServices.Story?.ActiveChapter?.chapterId ?? GameServices.Story?.GetFirstChapter()?.chapterId ?? "ch01_girlfriend_quest";
                     GameServices.Bootstrapper?.StartChapter(id);
                 },
                 new Vector2(0f, 60f));
@@ -256,8 +269,30 @@ namespace Rowbanic.UI
                 bool showComplete = state == GameState.ChapterComplete;
                 _chapterCompleteOverlay.SetActive(showComplete);
                 if (showComplete && _chapterCompleteTitle != null && GameServices.Story?.ActiveChapter != null)
+                {
                     _chapterCompleteTitle.text = $"{GameServices.Story.ActiveChapter.title} Complete!";
+                    RefreshNextChapterButton();
+                }
             }
+        }
+
+        private void RefreshNextChapterButton()
+        {
+            _nextChapterId = string.Empty;
+            if (_nextChapterButton == null || GameServices.Story == null || GameServices.Story.ActiveChapter == null)
+                return;
+
+            int activeOrder = GameServices.Story.ActiveChapter.chapterNumber;
+            foreach (StoryChapterData candidate in GameServices.Story.Chapters)
+            {
+                if (candidate.chapterNumber > activeOrder && GameServices.Story.IsChapterUnlocked(candidate))
+                {
+                    _nextChapterId = candidate.chapterId;
+                    break;
+                }
+            }
+
+            _nextChapterButton.gameObject.SetActive(!string.IsNullOrEmpty(_nextChapterId));
         }
 
         private void RefreshInteractPrompt()

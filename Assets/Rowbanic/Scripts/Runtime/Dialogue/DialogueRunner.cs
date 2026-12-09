@@ -103,19 +103,11 @@ namespace Rowbanic.Dialogue
             if (availableChoices.Count > 0)
                 return false;
 
-            _currentLineIndex++;
-            if (_currentLineIndex >= _activeSequence.lines.Count)
-            {
-                EndDialogue();
-                return true;
-            }
-
-            PresentCurrentLine();
-            return true;
+            return AdvanceToLineOrNext(CurrentLine?.nextLineId);
         }
 
         /// <summary>
-        /// Applies a player's dialogue choice and either chains into nextSequenceId or continues/ends.
+        /// Applies a player's dialogue choice and either jumps to nextLineId, chains into nextSequenceId, or continues/ends.
         /// </summary>
         public bool SelectChoice(int availableChoiceIndex)
         {
@@ -136,6 +128,34 @@ namespace Rowbanic.Dialogue
 
             if (!string.IsNullOrWhiteSpace(choice.nextSequenceId))
                 return StartDialogue(choice.nextSequenceId);
+
+            return AdvanceToLineOrNext(choice.nextLineId);
+        }
+
+        private bool AdvanceToLineOrNext(string targetLineId)
+        {
+            if (!string.IsNullOrWhiteSpace(targetLineId))
+            {
+                if (string.Equals(targetLineId, "__END__", StringComparison.Ordinal))
+                {
+                    EndDialogue();
+                    return true;
+                }
+
+                for (int i = 0; i < _activeSequence.lines.Count; i++)
+                {
+                    if (string.Equals(_activeSequence.lines[i].lineId, targetLineId, StringComparison.Ordinal))
+                    {
+                        _currentLineIndex = i;
+                        PresentCurrentLine();
+                        return true;
+                    }
+                }
+
+                Debug.LogWarning($"[Rowbanic] Dialogue target line '{targetLineId}' not found in '{_activeSequence.sequenceId}'. Ending dialogue.");
+                EndDialogue();
+                return true;
+            }
 
             _currentLineIndex++;
             if (_currentLineIndex >= _activeSequence.lines.Count)

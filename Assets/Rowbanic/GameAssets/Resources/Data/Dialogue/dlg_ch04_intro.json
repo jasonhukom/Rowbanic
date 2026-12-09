@@ -1,0 +1,130 @@
+{
+  "sequenceId": "dlg_ch04_intro",
+  "title": "dlg_ch04_intro",
+  "lines": [
+    {
+      "lineId": "d1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The world kept moving. I just stopped answering messages for a while.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch04_reached_lakeside",
+      "nextLineId": "d2",
+      "choices": []
+    },
+    {
+      "lineId": "d2",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "You don't have to turn up with a perfect explanation. I'm glad you answered.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "d3",
+      "choices": []
+    },
+    {
+      "lineId": "d3",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I haven't felt like myself lately. Even the things I usually enjoy take more effort.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "d4",
+      "choices": []
+    },
+    {
+      "lineId": "d4",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Thanks for telling us. We can listen, take a quiet walk, or help you find someone you trust to talk to.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "",
+      "choices": [
+        {
+          "choiceText": "Talk with the group here.",
+          "nextLineId": "d5",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch04_accepted_support",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Ask a trusted adult for help too.",
+          "nextLineId": "d6",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch04_accepted_support",
+          "completeObjectiveId": ""
+        },
+        {
+          "choiceText": "Take a breather and choose one small step.",
+          "nextLineId": "d7",
+          "nextSequenceId": "",
+          "requiredFlag": "",
+          "setFlagOnSelect": "ch04_accepted_support",
+          "completeObjectiveId": ""
+        }
+      ]
+    },
+    {
+      "lineId": "d5",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "I'm listening. You don't have to solve everything tonight.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "d8",
+      "choices": []
+    },
+    {
+      "lineId": "d6",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I'll talk to someone I trust outside this chat too. I think that is a good next step.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "d8",
+      "choices": []
+    },
+    {
+      "lineId": "d7",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "A small step counts. We can make a plan that feels manageable.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "d8",
+      "choices": []
+    },
+    {
+      "lineId": "d8",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "I don't feel magically fixed. But I don't have to carry the whole map alone.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "ch04_next_step_chosen",
+      "nextLineId": "d9",
+      "choices": []
+    },
+    {
+      "lineId": "d9",
+      "speakerId": "friend",
+      "speakerName": "Friend",
+      "portraitResourceKey": "Art/Portraits/portrait_friend",
+      "text": "Tomorrow can be one small thing. We'll check in, and you can ask for help when you need it.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "sequenceId": "dlg_ch04_outro",
+  "title": "dlg_ch04_outro",
+  "lines": [
+    {
+      "lineId": "f1",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The sky is getting brighter. Nothing is suddenly perfect, but I can try the next step.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "f2",
+      "choices": []
+    },
+    {
+      "lineId": "f2",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "We'll take it one day at a time. You matter even on the quiet days.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "f3",
+      "choices": []
+    },
+    {
+      "lineId": "f3",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "End of this chapter. Not the end of the story.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

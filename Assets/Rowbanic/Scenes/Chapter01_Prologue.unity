@@ -394,4 +394,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a0b792dc6810fca12dc2cf8a2a43121, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  fallbackChapterId: chapter_01_prologue
+  fallbackChapterId: ch01_girlfriend_quest

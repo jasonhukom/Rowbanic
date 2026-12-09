@@ -1,0 +1,28 @@
+{
+  "sequenceId": "dlg_ch01_outro",
+  "title": "dlg_ch01_outro",
+  "lines": [
+    {
+      "lineId": "out1",
+      "speakerId": "luna",
+      "speakerName": "Luna",
+      "portraitResourceKey": "Art/Portraits/portrait_luna",
+      "text": "Thanks for building with me. This world feels a little less empty now.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "out2",
+      "choices": []
+    },
+    {
+      "lineId": "out2",
+      "speakerId": "rowbanic",
+      "speakerName": "Rowbanic",
+      "portraitResourceKey": "Art/Portraits/portrait_rowbanic",
+      "text": "The quest reward was a bridge, a new friend, and only a medium amount of embarrassment.",
+      "voiceCueKey": "Audio/SFX/sfx_dialogue_blip_placeholder",
+      "setFlagOnDisplay": "",
+      "nextLineId": "__END__",
+      "choices": []
+    }
+  ]
+}

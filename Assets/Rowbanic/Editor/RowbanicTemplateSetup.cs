@@ -14,7 +14,10 @@ namespace Rowbanic.Editor
         {
             "Assets/Rowbanic/Scenes/Boot.unity",
             "Assets/Rowbanic/Scenes/MainMenu.unity",
-            "Assets/Rowbanic/Scenes/Chapter01_Prologue.unity"
+            "Assets/Rowbanic/Scenes/Chapter01_Prologue.unity",
+            "Assets/Rowbanic/Scenes/Chapter02_SunHostage.unity",
+            "Assets/Rowbanic/Scenes/Chapter03_Confrontation.unity",
+            "Assets/Rowbanic/Scenes/Chapter04_DepressionFinale.unity"
         };
 
         [MenuItem("Rowbanic/Setup/Sync Build Settings Scenes")]
