@@ -26,6 +26,7 @@ namespace Rowbanic.UI
         private GameObject _aboutPanel;
         private SettingsPanelController _settingsPanel;
         private Image _background;
+        private AnimatedMenuBackground _animatedBackground;
         private Image _themeToggle;
         private Image _characterImage;
         private Text _characterChoiceLabel;
@@ -61,6 +62,9 @@ namespace Rowbanic.UI
                 Vector2.zero);
             UiHelpers.StretchFull(_background.rectTransform);
             _background.preserveAspect = false;
+
+            _animatedBackground = bgRoot.gameObject.AddComponent<AnimatedMenuBackground>();
+            _animatedBackground.Initialize(bgRoot, _background, _isNight);
 
             RectTransform safeRoot = UiHelpers.CreateSafeAreaRoot(canvas.transform, "MenuRoot");
 
@@ -643,6 +647,8 @@ namespace Rowbanic.UI
                 : "Art/Environment/Backgrounds/env_bg_menu_day");
             if (_background != null && background != null)
                 _background.sprite = background;
+
+            _animatedBackground?.SetNightTheme(_isNight);
 
             Sprite toggle = Resources.Load<Sprite>(_isNight
                 ? "Art/UI/Controls/ui_toggle_daynight_night"
