@@ -1,0 +1,9 @@
+{
+  "name": "Rowbanic.PackTools.Runtime",
+  "rootNamespace": "Rowbanic.PackTools",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}
