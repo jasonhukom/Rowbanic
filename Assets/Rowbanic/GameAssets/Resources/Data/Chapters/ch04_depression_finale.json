@@ -33,21 +33,40 @@
   },
   "objectives": [
     {
+      "objectiveId": "obj_walk",
+      "title": "Walk the memory path",
+      "description": "Walk the memory path",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_walk",
       "text": "Walk the memory path"
     },
     {
+      "objectiveId": "obj_find_rob",
+      "title": "Find Rob",
+      "description": "Find Rob",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_find_rob",
       "text": "Find Rob"
     },
     {
+      "objectiveId": "obj_hill",
+      "title": "Climb the hill",
+      "description": "Climb the hill",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_hill",
       "text": "Climb the hill"
     },
     {
+      "objectiveId": "obj_credits",
+      "title": "Enjoy the sunrise",
+      "description": "Enjoy the sunrise",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_credits",
-      "text": "Enjoy the sunrise",
-      "hidden": true
+      "text": "Enjoy the sunrise"
     }
   ],
   "characters": [
@@ -766,5 +785,81 @@
       "end": true
     }
   ],
-  "_note": "Tone: comedic but sincere. No self-harm content; the arc is about reaching out. Keep it that way when expanding."
+  "_note": "Tone: comedic but sincere. No self-harm content; the arc is about reaching out. Keep it that way when expanding.",
+  "chapterNumber": 4,
+  "description": "Glow-up loading...",
+  "openingDialogueId": "",
+  "completionDialogueId": "",
+  "bgmKey": "",
+  "thumbnailResourceKey": "Art/Backgrounds/Thumbnails/thumb_ch04_depression_finale",
+  "requiredFlagToUnlock": "ch03_complete",
+  "completionFlag": "finale_done",
+  "flagDefaultsList": [
+    {
+      "key": "cafe_done",
+      "value": false
+    },
+    {
+      "key": "opened_up",
+      "value": false
+    },
+    {
+      "key": "deflected",
+      "value": false
+    },
+    {
+      "key": "told_rob",
+      "value": false
+    },
+    {
+      "key": "minimized",
+      "value": false
+    },
+    {
+      "key": "rob_done",
+      "value": false
+    },
+    {
+      "key": "field_done",
+      "value": false
+    },
+    {
+      "key": "chat_done",
+      "value": false
+    },
+    {
+      "key": "thanked_chat",
+      "value": false
+    },
+    {
+      "key": "asked_sun",
+      "value": false
+    },
+    {
+      "key": "sun_ally",
+      "value": false
+    },
+    {
+      "key": "ending_full_glowup",
+      "value": false
+    },
+    {
+      "key": "ending_slow_sunrise",
+      "value": false
+    },
+    {
+      "key": "finale_done",
+      "value": false
+    }
+  ],
+  "statDefaultsList": [
+    {
+      "key": "aura",
+      "value": 20
+    },
+    {
+      "key": "cringe",
+      "value": 0
+    }
+  ]
 }

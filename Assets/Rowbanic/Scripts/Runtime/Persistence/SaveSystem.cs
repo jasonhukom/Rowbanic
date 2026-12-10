@@ -89,6 +89,7 @@ namespace Rowbanic.Persistence
                 parsed.storyFlags ??= new List<StoryFlagEntry>();
                 parsed.inventoryItems ??= new List<InventoryItemEntry>();
                 parsed.collectedWorldObjectIds ??= new List<string>();
+                parsed.stats ??= new List<StoryStatEntry>();
 
                 data = parsed;
                 return true;

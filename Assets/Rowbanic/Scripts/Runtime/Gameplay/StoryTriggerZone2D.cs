@@ -1,11 +1,12 @@
 using Rowbanic.Core;
+using Rowbanic.PackTools;
 using UnityEngine;
 
 namespace Rowbanic.Gameplay
 {
     /// <summary>
-    /// Story trigger volume that fires once when the player enters to set a flag, complete an objective,
-    /// or trigger a narrative sequence.
+    /// Story trigger volume that fires when the player enters to set flags, complete objectives,
+    /// or trigger a narrative sequence. Supports both legacy fields and RowbanicStoryBinding.
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
     public sealed class StoryTriggerZone2D : MonoBehaviour
@@ -48,6 +49,13 @@ namespace Rowbanic.Gameplay
             if (other.GetComponent<TopDownPlayerController2D>() == null)
                 return;
 
+            RowbanicStoryBinding binding = GetComponent<RowbanicStoryBinding>();
+            if (binding != null)
+            {
+                HandlePackBindingTrigger(binding);
+                return;
+            }
+
             if (triggerOnlyOnce && _hasTriggered)
                 return;
 
@@ -84,6 +92,44 @@ namespace Rowbanic.Gameplay
             if (!string.IsNullOrWhiteSpace(dialogueSequenceId) &&
                 (GameServices.Dialogue == null || !GameServices.Dialogue.IsRunning))
                 GameServices.Dialogue?.StartDialogue(dialogueSequenceId);
+        }
+
+        private void HandlePackBindingTrigger(RowbanicStoryBinding binding)
+        {
+            if (!binding.autoStart)
+                return;
+
+            if (GameServices.Story == null)
+                return;
+
+            if (!binding.IsVisible(GameServices.Story.HasFlag))
+                return;
+
+            string onceFlag = !string.IsNullOrWhiteSpace(binding.id) ? "zone_fired_" + binding.id : string.Empty;
+            if (binding.once && (_hasTriggered || (!string.IsNullOrEmpty(onceFlag) && GameServices.Story.HasFlag(onceFlag))))
+                return;
+
+            if (GameServices.Dialogue != null && GameServices.Dialogue.IsRunning)
+                return;
+
+            _hasTriggered = true;
+            if (binding.once && !string.IsNullOrEmpty(onceFlag))
+                GameServices.Story.SetFlag(onceFlag, true);
+
+            if (binding.onEnterSetFlags != null)
+            {
+                foreach (string flag in binding.onEnterSetFlags)
+                {
+                    if (!string.IsNullOrWhiteSpace(flag))
+                        GameServices.Story.SetFlag(flag, true);
+                }
+            }
+
+            if (!string.IsNullOrWhiteSpace(binding.startNode) && GameServices.Story.ActiveChapter != null)
+            {
+                string seqId = "pack_" + GameServices.Story.ActiveChapter.chapterId;
+                GameServices.Dialogue?.StartDialogue(seqId, binding.startNode);
+            }
         }
     }
 }

@@ -36,26 +36,56 @@
   },
   "objectives": [
     {
+      "objectiveId": "obj_gf",
+      "title": "Get a girlfriend (allegedly)",
+      "description": "Get a girlfriend (allegedly)",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_gf",
       "text": "Get a girlfriend (allegedly)"
     },
     {
+      "objectiveId": "obj_find_rob",
+      "title": "Find your wingman, Rob",
+      "description": "Find your wingman, Rob",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_find_rob",
       "text": "Find your wingman, Rob"
     },
     {
+      "objectiveId": "obj_get_tie",
+      "title": "Get a tie from Slap Noob",
+      "description": "Get a tie from Slap Noob",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_get_tie",
       "text": "Get a tie from Slap Noob"
     },
     {
+      "objectiveId": "obj_cafe",
+      "title": "Head to the cafe",
+      "description": "Head to the cafe",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_cafe",
       "text": "Head to the cafe"
     },
     {
+      "objectiveId": "obj_talk_mina",
+      "title": "Talk to Mina",
+      "description": "Talk to Mina",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_talk_mina",
       "text": "Talk to Mina"
     },
     {
+      "objectiveId": "obj_go_east",
+      "title": "Head east. Why is it so bright?",
+      "description": "Head east. Why is it so bright?",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_go_east",
       "text": "Head east. Why is it so bright?"
     }
@@ -961,6 +991,94 @@
         "fx": "flash_white"
       },
       "end": true
+    }
+  ],
+  "chapterNumber": 1,
+  "description": "A quest to get a girlfriend (??)",
+  "openingDialogueId": "",
+  "completionDialogueId": "",
+  "bgmKey": "",
+  "thumbnailResourceKey": "Art/Backgrounds/Thumbnails/thumb_ch01_girlfriend_quest",
+  "requiredFlagToUnlock": "",
+  "completionFlag": "ch01_complete",
+  "flagDefaultsList": [
+    {
+      "key": "plan_style",
+      "value": false
+    },
+    {
+      "key": "plan_wingman",
+      "value": false
+    },
+    {
+      "key": "met_rob",
+      "value": false
+    },
+    {
+      "key": "mode_smooth",
+      "value": false
+    },
+    {
+      "key": "mode_honest",
+      "value": false
+    },
+    {
+      "key": "mode_run",
+      "value": false
+    },
+    {
+      "key": "noob_negotiated",
+      "value": false
+    },
+    {
+      "key": "got_tie",
+      "value": false
+    },
+    {
+      "key": "has_coffee",
+      "value": false
+    },
+    {
+      "key": "line_smooth",
+      "value": false
+    },
+    {
+      "key": "line_coffee",
+      "value": false
+    },
+    {
+      "key": "line_honest",
+      "value": false
+    },
+    {
+      "key": "ai_reveal",
+      "value": false
+    },
+    {
+      "key": "mina_friend",
+      "value": false
+    },
+    {
+      "key": "mina_minute",
+      "value": false
+    },
+    {
+      "key": "mina_tutor",
+      "value": false
+    },
+    {
+      "key": "ch01_complete",
+      "value": false
+    }
+  ],
+  "statDefaultsList": [
+    {
+      "key": "aura",
+      "value": 30
+    },
+    {
+      "key": "cringe",
+      "value": 0
     }
   ]
 }

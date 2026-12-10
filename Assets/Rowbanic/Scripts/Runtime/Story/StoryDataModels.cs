@@ -17,6 +17,26 @@ namespace Rowbanic.Story
     }
 
     /// <summary>
+    /// Serializable default flag entry declared on a chapter JSON.
+    /// </summary>
+    [Serializable]
+    public sealed class StoryFlagDefaultEntry
+    {
+        public string key = string.Empty;
+        public bool value;
+    }
+
+    /// <summary>
+    /// Serializable default stat entry declared on a chapter JSON.
+    /// </summary>
+    [Serializable]
+    public sealed class StoryStatDefaultEntry
+    {
+        public string key = string.Empty;
+        public int value;
+    }
+
+    /// <summary>
     /// Serializable Story Mode chapter definition (loaded from JSON or ScriptableObject).
     /// </summary>
     [Serializable]
@@ -28,6 +48,8 @@ namespace Rowbanic.Story
         public string subtitle = string.Empty;
         public string description = string.Empty;
         public string sceneName = string.Empty;
+        public string nextChapterId = string.Empty;
+        public string startNode = string.Empty;
         public string openingDialogueId = string.Empty;
         public string completionDialogueId = string.Empty;
         public string bgmKey = string.Empty;
@@ -35,5 +57,7 @@ namespace Rowbanic.Story
         public string requiredFlagToUnlock = string.Empty;
         public string completionFlag = string.Empty;
         public List<StoryObjectiveData> objectives = new List<StoryObjectiveData>();
+        public List<StoryFlagDefaultEntry> flagDefaultsList = new List<StoryFlagDefaultEntry>();
+        public List<StoryStatDefaultEntry> statDefaultsList = new List<StoryStatDefaultEntry>();
     }
 }

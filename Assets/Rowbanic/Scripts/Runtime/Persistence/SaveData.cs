@@ -25,6 +25,16 @@ namespace Rowbanic.Persistence
     }
 
     /// <summary>
+    /// Serializable integer stat entry (e.g. aura, cringe) compatible with Unity JsonUtility.
+    /// </summary>
+    [Serializable]
+    public struct StoryStatEntry
+    {
+        public string key;
+        public int value;
+    }
+
+    /// <summary>
     /// Versioned Story Mode save-slot payload serialized to JSON on both PC and Mobile.
     /// </summary>
     [Serializable]
@@ -42,5 +52,6 @@ namespace Rowbanic.Persistence
         public List<StoryFlagEntry> storyFlags = new List<StoryFlagEntry>();
         public List<InventoryItemEntry> inventoryItems = new List<InventoryItemEntry>();
         public List<string> collectedWorldObjectIds = new List<string>();
+        public List<StoryStatEntry> stats = new List<StoryStatEntry>();
     }
 }

@@ -13,7 +13,9 @@ namespace Rowbanic.UI
     public sealed class DialogueView : MonoBehaviour
     {
         private GameObject _rootPanel;
+        private GameObject _portraitFrame;
         private Image _portraitImage;
+        private RectTransform _textColRect;
         private Text _speakerNameText;
         private Text _bodyText;
         private Text _continueHintText;
@@ -57,6 +59,7 @@ namespace Rowbanic.UI
 
             // Portrait Frame
             Image portraitBg = UiHelpers.CreatePanel("PortraitFrame", rect, new Color(0.11f, 0.14f, 0.22f, 1f));
+            _portraitFrame = portraitBg.gameObject;
             RectTransform pRect = portraitBg.rectTransform;
             pRect.anchorMin = new Vector2(0f, 0.1f);
             pRect.anchorMax = new Vector2(0f, 0.9f);
@@ -74,6 +77,7 @@ namespace Rowbanic.UI
 
             // Text Column
             RectTransform textCol = UiHelpers.CreateRectTransform("TextColumn", rect);
+            _textColRect = textCol;
             textCol.anchorMin = new Vector2(0f, 0f);
             textCol.anchorMax = new Vector2(1f, 1f);
             textCol.offsetMin = new Vector2(230f, 20f);
@@ -151,6 +155,7 @@ namespace Rowbanic.UI
             {
                 GameServices.Input.OnInteractPressed += HandleAdvanceInput;
                 GameServices.Input.OnSubmitPressed += HandleAdvanceInput;
+                GameServices.Input.OnAttackPressed += HandleAdvanceInput;
             }
         }
 
@@ -167,6 +172,7 @@ namespace Rowbanic.UI
             {
                 GameServices.Input.OnInteractPressed -= HandleAdvanceInput;
                 GameServices.Input.OnSubmitPressed -= HandleAdvanceInput;
+                GameServices.Input.OnAttackPressed -= HandleAdvanceInput;
             }
         }
 
@@ -216,6 +222,10 @@ namespace Rowbanic.UI
                 Sprite portrait = AssetCatalog.LoadOptionalSprite(line.portraitResourceKey);
                 _portraitImage.sprite = portrait;
                 _portraitImage.enabled = portrait != null;
+                if (_portraitFrame != null)
+                    _portraitFrame.SetActive(portrait != null);
+                if (_textColRect != null)
+                    _textColRect.offsetMin = new Vector2(portrait != null ? 230f : 24f, 20f);
             }
 
             _fullText = line.text ?? string.Empty;

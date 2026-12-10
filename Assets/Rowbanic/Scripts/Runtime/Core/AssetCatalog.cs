@@ -73,7 +73,7 @@ namespace Rowbanic.Core
 
             if (!string.IsNullOrEmpty(resourceKey))
             {
-                Sprite loaded = Resources.Load<Sprite>(resourceKey);
+                Sprite loaded = Resources.Load<Sprite>(resourceKey) ?? PackArtCatalog.TryGetSprite(resourceKey);
                 if (loaded != null)
                     return loaded;
             }
@@ -92,7 +92,7 @@ namespace Rowbanic.Core
             if (string.IsNullOrEmpty(resourceKey))
                 return null;
 
-            return Resources.Load<Sprite>(resourceKey);
+            return Resources.Load<Sprite>(resourceKey) ?? PackArtCatalog.TryGetSprite(resourceKey);
         }
 
         /// <summary>

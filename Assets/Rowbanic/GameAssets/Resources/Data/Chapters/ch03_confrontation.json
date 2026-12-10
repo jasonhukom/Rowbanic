@@ -190,5 +190,24 @@
       "requireFlags": [],
       "hideIfFlags": []
     }
-  }
+  },
+  "chapterNumber": 3,
+  "description": "Something in the dark is looking back",
+  "openingDialogueId": "",
+  "completionDialogueId": "",
+  "bgmKey": "",
+  "thumbnailResourceKey": "Art/Backgrounds/Thumbnails/thumb_ch03_confrontation",
+  "requiredFlagToUnlock": "ch02_complete",
+  "completionFlag": "ch03_complete",
+  "flagDefaultsList": [],
+  "statDefaultsList": [
+    {
+      "key": "aura",
+      "value": 30
+    },
+    {
+      "key": "cringe",
+      "value": 0
+    }
+  ]
 }

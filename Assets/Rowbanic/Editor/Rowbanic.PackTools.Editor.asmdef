@@ -1,7 +1,7 @@
 {
   "name": "Rowbanic.PackTools.Editor",
   "rootNamespace": "Rowbanic.PackTools.Editor",
-  "references": ["Rowbanic.PackTools.Runtime", "Unity.InputSystem"],
+  "references": ["Rowbanic.PackTools.Runtime", "Rowbanic.Runtime", "Unity.InputSystem", "UnityEngine.UI"],
   "includePlatforms": ["Editor"],
   "excludePlatforms": [],
   "allowUnsafeCode": false,

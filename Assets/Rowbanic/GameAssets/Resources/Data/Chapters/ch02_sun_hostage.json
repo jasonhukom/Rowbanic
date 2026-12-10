@@ -30,14 +30,29 @@
   },
   "objectives": [
     {
+      "objectiveId": "obj_find_heat",
+      "title": "Find out why it's so bright",
+      "description": "Find out why it's so bright",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_find_heat",
       "text": "Find out why it's so bright"
     },
     {
+      "objectiveId": "obj_sun_demands",
+      "title": "Survive the Sun's demands",
+      "description": "Survive the Sun's demands",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_sun_demands",
       "text": "Survive the Sun's demands"
     },
     {
+      "objectiveId": "obj_into_dark",
+      "title": "Head east into the dark",
+      "description": "Head east into the dark",
+      "completionFlag": "",
+      "isOptional": false,
       "id": "obj_into_dark",
       "text": "Head east into the dark"
     }
@@ -682,6 +697,70 @@
       "portrait": "chat_neutral",
       "text": "We'd help, but we're lowkey scared of the Sun. Good luck!",
       "end": true
+    }
+  ],
+  "chapterNumber": 2,
+  "description": "Sol has a few demands",
+  "openingDialogueId": "",
+  "completionDialogueId": "",
+  "bgmKey": "",
+  "thumbnailResourceKey": "Art/Backgrounds/Thumbnails/thumb_ch02_sun_hostage",
+  "requiredFlagToUnlock": "ch01_complete",
+  "completionFlag": "ch02_complete",
+  "flagDefaultsList": [
+    {
+      "key": "sun_arrived",
+      "value": false
+    },
+    {
+      "key": "tax_done",
+      "value": false
+    },
+    {
+      "key": "poem_done",
+      "value": false
+    },
+    {
+      "key": "complain_done",
+      "value": false
+    },
+    {
+      "key": "sun_cared",
+      "value": false
+    },
+    {
+      "key": "sun_ally",
+      "value": false
+    },
+    {
+      "key": "sun_resolved",
+      "value": false
+    },
+    {
+      "key": "rob_hint",
+      "value": false
+    },
+    {
+      "key": "ch02_complete",
+      "value": false
+    },
+    {
+      "key": "got_tie",
+      "value": false
+    },
+    {
+      "key": "has_coffee",
+      "value": false
+    }
+  ],
+  "statDefaultsList": [
+    {
+      "key": "aura",
+      "value": 30
+    },
+    {
+      "key": "cringe",
+      "value": 0
     }
   ]
 }

@@ -1,0 +1,1517 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bc658940e827d4f9f7bfab2bf2677a, type: 3}
+  m_Name: PackArtCatalog
+  m_EditorClassIdentifier: Rowbanic.Runtime::Rowbanic.Core.PackArtCatalog
+  entries:
+  - key: Art/Sprites/Items/item_note_x4
+    sprite: {fileID: 21300000, guid: 01e6daeedc94ea4468650680d7dfbe66, type: 3}
+  - key: item_note_x4
+    sprite: {fileID: 21300000, guid: 01e6daeedc94ea4468650680d7dfbe66, type: 3}
+  - key: Art/Backgrounds/bg_ch03_void_arena
+    sprite: {fileID: 21300000, guid: 02e222085bf3b3f4d91453d9e16ca9a7, type: 3}
+  - key: bg_ch03_void_arena
+    sprite: {fileID: 21300000, guid: 02e222085bf3b3f4d91453d9e16ca9a7, type: 3}
+  - key: Art/Sprites/UI/ui_logo_title_small
+    sprite: {fileID: 21300000, guid: 031f43c0ae42e0e4b954fe57d337d21e, type: 3}
+  - key: ui_logo_title_small
+    sprite: {fileID: 21300000, guid: 031f43c0ae42e0e4b954fe57d337d21e, type: 3}
+  - key: Art/Backgrounds/Thumbnails/thumb_ch02_sun_hostage
+    sprite: {fileID: 21300000, guid: 043e12acc34da9a4a9f53ee70f9f4f7c, type: 3}
+  - key: thumb_ch02_sun_hostage
+    sprite: {fileID: 21300000, guid: 043e12acc34da9a4a9f53ee70f9f4f7c, type: 3}
+  - key: Art/Sprites/Props/prop_cloud_1
+    sprite: {fileID: 21300000, guid: 05b02abbff0d7b44cb31af123110614b, type: 3}
+  - key: prop_cloud_1
+    sprite: {fileID: 21300000, guid: 05b02abbff0d7b44cb31af123110614b, type: 3}
+  - key: Art/Backgrounds/Parallax/par_hills_far_night
+    sprite: {fileID: 21300000, guid: 07d080268093989489e7ede2959333e0, type: 3}
+  - key: par_hills_far_night
+    sprite: {fileID: 21300000, guid: 07d080268093989489e7ede2959333e0, type: 3}
+  - key: Art/Sprites/Items/item_phone_x4
+    sprite: {fileID: 21300000, guid: 087d02ed8e6715547a88713997d55a69, type: 3}
+  - key: item_phone_x4
+    sprite: {fileID: 21300000, guid: 087d02ed8e6715547a88713997d55a69, type: 3}
+  - key: Art/Sprites/Characters/chat_green_idle
+    sprite: {fileID: 21300000, guid: 08d0ca6187f9f894f9ceb97827c2e474, type: 3}
+  - key: chat_green_idle
+    sprite: {fileID: 21300000, guid: 08d0ca6187f9f894f9ceb97827c2e474, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_idle
+    sprite: {fileID: 21300000, guid: 08e48fb46ad789f48af5debda145c4cf, type: 3}
+  - key: rowbanic_suit_idle
+    sprite: {fileID: 21300000, guid: 08e48fb46ad789f48af5debda145c4cf, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_idle
+    sprite: {fileID: 21300000, guid: 097852e4625b91f46a102fa9dece0e38, type: 3}
+  - key: chat_blue_idle
+    sprite: {fileID: 21300000, guid: 097852e4625b91f46a102fa9dece0e38, type: 3}
+  - key: Art/Backgrounds/bg_menu_day
+    sprite: {fileID: 21300000, guid: 0d926aada2ec2a44fa3f14477f56b1c2, type: 3}
+  - key: bg_menu_day
+    sprite: {fileID: 21300000, guid: 0d926aada2ec2a44fa3f14477f56b1c2, type: 3}
+  - key: Art/Sprites/Icons/marker_quest
+    sprite: {fileID: 21300000, guid: 0eeee478f311b4b43824cd0754496838, type: 3}
+  - key: marker_quest
+    sprite: {fileID: 21300000, guid: 0eeee478f311b4b43824cd0754496838, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32
+    sprite: {fileID: -2057659507853681003, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_0
+    sprite: {fileID: -2057659507853681003, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_0
+    sprite: {fileID: -2057659507853681003, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_1
+    sprite: {fileID: -4463948493407546989, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_1
+    sprite: {fileID: -4463948493407546989, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_2
+    sprite: {fileID: -603331282071210800, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_2
+    sprite: {fileID: -603331282071210800, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_3
+    sprite: {fileID: 5827518717146894644, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_3
+    sprite: {fileID: 5827518717146894644, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_4
+    sprite: {fileID: -6197513474513905923, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_4
+    sprite: {fileID: -6197513474513905923, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_5
+    sprite: {fileID: 3822038656443328964, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_5
+    sprite: {fileID: 3822038656443328964, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_6
+    sprite: {fileID: -6113039770085021762, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_6
+    sprite: {fileID: -6113039770085021762, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_7
+    sprite: {fileID: 204498916676715024, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_7
+    sprite: {fileID: 204498916676715024, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_8
+    sprite: {fileID: -6579436360668901233, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_8
+    sprite: {fileID: -6579436360668901233, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_9
+    sprite: {fileID: 2932424081622919335, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_9
+    sprite: {fileID: 2932424081622919335, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_10
+    sprite: {fileID: -6018378057724742125, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_10
+    sprite: {fileID: -6018378057724742125, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_11
+    sprite: {fileID: 2774952074545604932, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_11
+    sprite: {fileID: 2774952074545604932, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_12
+    sprite: {fileID: -8852808481868885616, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_12
+    sprite: {fileID: -8852808481868885616, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_13
+    sprite: {fileID: 7331798792192408523, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_13
+    sprite: {fileID: 7331798792192408523, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_14
+    sprite: {fileID: -3719440439967847631, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_14
+    sprite: {fileID: -3719440439967847631, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Characters/chat_blue_walk_s32x32/chat_blue_walk_15
+    sprite: {fileID: -1493217300243194205, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: chat_blue_walk_15
+    sprite: {fileID: -1493217300243194205, guid: 0ffc37b0647a593469bb5b0c715ac13d, type: 3}
+  - key: Art/Sprites/Items/item_gx_glove
+    sprite: {fileID: 21300000, guid: 1062fb62460f2444eae3c2af6ce6648f, type: 3}
+  - key: item_gx_glove
+    sprite: {fileID: 21300000, guid: 1062fb62460f2444eae3c2af6ce6648f, type: 3}
+  - key: Art/Sprites/UI/ui_slider_fill_nine8
+    sprite: {fileID: 21300000, guid: 10f8999bb1e14d5468a1bfc70ff00c53, type: 3}
+  - key: ui_slider_fill_nine8
+    sprite: {fileID: 21300000, guid: 10f8999bb1e14d5468a1bfc70ff00c53, type: 3}
+  - key: Art/Sprites/MobileControls/mc_stick_knob
+    sprite: {fileID: 21300000, guid: 11c29d02bb7d6f64dbd47668902a7ba4, type: 3}
+  - key: mc_stick_knob
+    sprite: {fileID: 21300000, guid: 11c29d02bb7d6f64dbd47668902a7ba4, type: 3}
+  - key: Art/Backgrounds/bg_ch04_sunrise_glowup
+    sprite: {fileID: 21300000, guid: 15e9dff40ff869e4c80d7f118c5dab7b, type: 3}
+  - key: bg_ch04_sunrise_glowup
+    sprite: {fileID: 21300000, guid: 15e9dff40ff869e4c80d7f118c5dab7b, type: 3}
+  - key: Art/Sprites/Items/item_save_crystal
+    sprite: {fileID: 21300000, guid: 1759d9015b690ac4ab90408a29cefa1c, type: 3}
+  - key: item_save_crystal
+    sprite: {fileID: 21300000, guid: 1759d9015b690ac4ab90408a29cefa1c, type: 3}
+  - key: Art/Sprites/Items/item_coffee
+    sprite: {fileID: 21300000, guid: 19f745828f92c6147b8d2c96096902a1, type: 3}
+  - key: item_coffee
+    sprite: {fileID: 21300000, guid: 19f745828f92c6147b8d2c96096902a1, type: 3}
+  - key: Art/Sprites/UI/ui_button_disabled_nine20
+    sprite: {fileID: 21300000, guid: 1b2e62e91d49a7944a3fad408cbe1cd1, type: 3}
+  - key: ui_button_disabled_nine20
+    sprite: {fileID: 21300000, guid: 1b2e62e91d49a7944a3fad408cbe1cd1, type: 3}
+  - key: Art/Sprites/Props/prop_cloud_2
+    sprite: {fileID: 21300000, guid: 1be1ff4dd4616eb498d91e0efb026ab6, type: 3}
+  - key: prop_cloud_2
+    sprite: {fileID: 21300000, guid: 1be1ff4dd4616eb498d91e0efb026ab6, type: 3}
+  - key: Art/Sprites/Portraits/sun_sad
+    sprite: {fileID: 21300000, guid: 1d94abc6a14b196409a9e14168636d49, type: 3}
+  - key: sun_sad
+    sprite: {fileID: 21300000, guid: 1d94abc6a14b196409a9e14168636d49, type: 3}
+  - key: Art/Backgrounds/bg_menu_night
+    sprite: {fileID: 21300000, guid: 1e522eb364ba123419e2c4f0283e8e21, type: 3}
+  - key: bg_menu_night
+    sprite: {fileID: 21300000, guid: 1e522eb364ba123419e2c4f0283e8e21, type: 3}
+  - key: Art/Sprites/Icons/marker_exclaim_x4
+    sprite: {fileID: 21300000, guid: 20d739f06e15e92468771b24c771edbb, type: 3}
+  - key: marker_exclaim_x4
+    sprite: {fileID: 21300000, guid: 20d739f06e15e92468771b24c771edbb, type: 3}
+  - key: Art/Sprites/Icons/icon_coin
+    sprite: {fileID: 21300000, guid: 215821bbc2454564393c079ddb92bff3, type: 3}
+  - key: icon_coin
+    sprite: {fileID: 21300000, guid: 215821bbc2454564393c079ddb92bff3, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_interact
+    sprite: {fileID: 21300000, guid: 2524392843d18ef4aa58971bedd17dee, type: 3}
+  - key: mc_btn_interact
+    sprite: {fileID: 21300000, guid: 2524392843d18ef4aa58971bedd17dee, type: 3}
+  - key: Art/Sprites/Characters/barista_idle
+    sprite: {fileID: 21300000, guid: 27205371cc5e7f54b8b41b1ec26b0e54, type: 3}
+  - key: barista_idle
+    sprite: {fileID: 21300000, guid: 27205371cc5e7f54b8b41b1ec26b0e54, type: 3}
+  - key: Art/Sprites/UI/ui_button_normal_nine20
+    sprite: {fileID: 21300000, guid: 27c8f2f590444d2418f3823d003b6f52, type: 3}
+  - key: ui_button_normal_nine20
+    sprite: {fileID: 21300000, guid: 27c8f2f590444d2418f3823d003b6f52, type: 3}
+  - key: Art/Sprites/Characters/mina_idle
+    sprite: {fileID: 21300000, guid: 282ee0fd9d5570e44b3731f036cdbb8d, type: 3}
+  - key: mina_idle
+    sprite: {fileID: 21300000, guid: 282ee0fd9d5570e44b3731f036cdbb8d, type: 3}
+  - key: Art/Sprites/Icons/icon_heart
+    sprite: {fileID: 21300000, guid: 29a9ad1b03c3ae24790bb41da4264545, type: 3}
+  - key: icon_heart
+    sprite: {fileID: 21300000, guid: 29a9ad1b03c3ae24790bb41da4264545, type: 3}
+  - key: Art/Sprites/Items/item_sunscreen
+    sprite: {fileID: 21300000, guid: 2b4518ab321fb634286386ad084dbfa7, type: 3}
+  - key: item_sunscreen
+    sprite: {fileID: 21300000, guid: 2b4518ab321fb634286386ad084dbfa7, type: 3}
+  - key: Art/Sprites/Icons/icon_cloud_x4
+    sprite: {fileID: 21300000, guid: 2b608b1167a74744cb89b4b4c0a8daea, type: 3}
+  - key: icon_cloud_x4
+    sprite: {fileID: 21300000, guid: 2b608b1167a74744cb89b4b4c0a8daea, type: 3}
+  - key: Art/Sprites/Props/prop_tree
+    sprite: {fileID: 21300000, guid: 2e01583f2c1c96f40a21530f946a4b04, type: 3}
+  - key: prop_tree
+    sprite: {fileID: 21300000, guid: 2e01583f2c1c96f40a21530f946a4b04, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_menu
+    sprite: {fileID: 21300000, guid: 2f561835f4375194ea08fdcc5c1dd4b6, type: 3}
+  - key: mc_btn_menu
+    sprite: {fileID: 21300000, guid: 2f561835f4375194ea08fdcc5c1dd4b6, type: 3}
+  - key: Art/Sprites/Items/item_sunglasses_x4
+    sprite: {fileID: 21300000, guid: 2f7cb8f7bd2a14746b86a2a3f0a3710c, type: 3}
+  - key: item_sunglasses_x4
+    sprite: {fileID: 21300000, guid: 2f7cb8f7bd2a14746b86a2a3f0a3710c, type: 3}
+  - key: Art/Sprites/Items/item_sunscreen_x4
+    sprite: {fileID: 21300000, guid: 304037a9661ef1b45be2529a10eb3104, type: 3}
+  - key: item_sunscreen_x4
+    sprite: {fileID: 21300000, guid: 304037a9661ef1b45be2529a10eb3104, type: 3}
+  - key: Art/Sprites/Icons/icon_heart_x4
+    sprite: {fileID: 21300000, guid: 3244dcfcf201ff64e99d0e195eb0016f, type: 3}
+  - key: icon_heart_x4
+    sprite: {fileID: 21300000, guid: 3244dcfcf201ff64e99d0e195eb0016f, type: 3}
+  - key: Art/Sprites/UI/ui_bar_aura_nine10
+    sprite: {fileID: 21300000, guid: 33401ef75a7e30e408750cf54b2010df, type: 3}
+  - key: ui_bar_aura_nine10
+    sprite: {fileID: 21300000, guid: 33401ef75a7e30e408750cf54b2010df, type: 3}
+  - key: Art/Backgrounds/bg_ch00_home
+    sprite: {fileID: 21300000, guid: 342cbd6ee38fca847a68da5a42dcdffb, type: 3}
+  - key: bg_ch00_home
+    sprite: {fileID: 21300000, guid: 342cbd6ee38fca847a68da5a42dcdffb, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_suit
+    sprite: {fileID: 21300000, guid: 343eb01f390bfc24cad420af1a6561ad, type: 3}
+  - key: rowbanic_suit
+    sprite: {fileID: 21300000, guid: 343eb01f390bfc24cad420af1a6561ad, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32
+    sprite: {fileID: 586961612788024135, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_0
+    sprite: {fileID: 586961612788024135, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_0
+    sprite: {fileID: 586961612788024135, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_1
+    sprite: {fileID: 2521282689488599784, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_1
+    sprite: {fileID: 2521282689488599784, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_2
+    sprite: {fileID: 4861364792976160316, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_2
+    sprite: {fileID: 4861364792976160316, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_3
+    sprite: {fileID: 4341029538081874388, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_3
+    sprite: {fileID: 4341029538081874388, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_4
+    sprite: {fileID: 3809631323279714610, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_4
+    sprite: {fileID: 3809631323279714610, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_5
+    sprite: {fileID: 6133498325985647897, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_5
+    sprite: {fileID: 6133498325985647897, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_6
+    sprite: {fileID: -9208065235114907214, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_6
+    sprite: {fileID: -9208065235114907214, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_7
+    sprite: {fileID: -7397987569592753273, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_7
+    sprite: {fileID: -7397987569592753273, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_8
+    sprite: {fileID: -3457715342817495083, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_8
+    sprite: {fileID: -3457715342817495083, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_9
+    sprite: {fileID: 8308758850020996405, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_9
+    sprite: {fileID: 8308758850020996405, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_10
+    sprite: {fileID: -2235011714867845122, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_10
+    sprite: {fileID: -2235011714867845122, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_11
+    sprite: {fileID: 972878670308662083, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_11
+    sprite: {fileID: 972878670308662083, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_12
+    sprite: {fileID: 8546390438015550290, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_12
+    sprite: {fileID: 8546390438015550290, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_13
+    sprite: {fileID: -1176003952767744078, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_13
+    sprite: {fileID: -1176003952767744078, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_14
+    sprite: {fileID: 1223730582773192896, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_14
+    sprite: {fileID: 1223730582773192896, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/Characters/barista_walk_s32x32/barista_walk_15
+    sprite: {fileID: 5212889936698567429, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: barista_walk_15
+    sprite: {fileID: 5212889936698567429, guid: 384baa852a0d5024b83d4e361bbdac2a, type: 3}
+  - key: Art/Sprites/UI/ui_nameplate_nine16
+    sprite: {fileID: 21300000, guid: 3a07e08370ebaf440b96a630609228da, type: 3}
+  - key: ui_nameplate_nine16
+    sprite: {fileID: 21300000, guid: 3a07e08370ebaf440b96a630609228da, type: 3}
+  - key: Art/Sprites/Icons/icon_door
+    sprite: {fileID: 21300000, guid: 3a27ef5b9e9542e488ed017274ee072a, type: 3}
+  - key: icon_door
+    sprite: {fileID: 21300000, guid: 3a27ef5b9e9542e488ed017274ee072a, type: 3}
+  - key: Art/Sprites/Effects/fx_portal_s64x64
+    sprite: {fileID: 2384446611991290191, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: Art/Sprites/Effects/fx_portal_s64x64/fx_portal_0
+    sprite: {fileID: 2384446611991290191, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: fx_portal_0
+    sprite: {fileID: 2384446611991290191, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: Art/Sprites/Effects/fx_portal_s64x64/fx_portal_1
+    sprite: {fileID: -8924642625994246705, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: fx_portal_1
+    sprite: {fileID: -8924642625994246705, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: Art/Sprites/Effects/fx_portal_s64x64/fx_portal_2
+    sprite: {fileID: 1476176441309501828, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: fx_portal_2
+    sprite: {fileID: 1476176441309501828, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: Art/Sprites/Effects/fx_portal_s64x64/fx_portal_3
+    sprite: {fileID: 2457149860107457285, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: fx_portal_3
+    sprite: {fileID: 2457149860107457285, guid: 3b73528e6b50f284da3547aa7e8e6f54, type: 3}
+  - key: Art/Sprites/UI/ui_toggle_on
+    sprite: {fileID: 21300000, guid: 3d5aca58ba0349745bb871700063e1e0, type: 3}
+  - key: ui_toggle_on
+    sprite: {fileID: 21300000, guid: 3d5aca58ba0349745bb871700063e1e0, type: 3}
+  - key: Art/Sprites/Portraits/slap_noob_neutral
+    sprite: {fileID: 21300000, guid: 3f520e4936baff5488f63f199979a391, type: 3}
+  - key: slap_noob_neutral
+    sprite: {fileID: 21300000, guid: 3f520e4936baff5488f63f199979a391, type: 3}
+  - key: Art/Sprites/Icons/icon_cloud
+    sprite: {fileID: 21300000, guid: 3fe0c70353c551c428a3359fb459c655, type: 3}
+  - key: icon_cloud
+    sprite: {fileID: 21300000, guid: 3fe0c70353c551c428a3359fb459c655, type: 3}
+  - key: Art/Sprites/Props/prop_bench
+    sprite: {fileID: 21300000, guid: 40fe4b44e13891f42a1fb018c7ff1473, type: 3}
+  - key: prop_bench
+    sprite: {fileID: 21300000, guid: 40fe4b44e13891f42a1fb018c7ff1473, type: 3}
+  - key: Art/Sprites/Icons/icon_door_x4
+    sprite: {fileID: 21300000, guid: 413792a2a51c9e9489b8da1fe9eecee9, type: 3}
+  - key: icon_door_x4
+    sprite: {fileID: 21300000, guid: 413792a2a51c9e9489b8da1fe9eecee9, type: 3}
+  - key: Art/Sprites/Portraits/sun_smug
+    sprite: {fileID: 21300000, guid: 43494e4d1ab487d4889961bff0a58a0c, type: 3}
+  - key: sun_smug
+    sprite: {fileID: 21300000, guid: 43494e4d1ab487d4889961bff0a58a0c, type: 3}
+  - key: Art/Sprites/Effects/fx_sunbeam
+    sprite: {fileID: 21300000, guid: 44d428faff6792f41b21a4545c4d1345, type: 3}
+  - key: fx_sunbeam
+    sprite: {fileID: 21300000, guid: 44d428faff6792f41b21a4545c4d1345, type: 3}
+  - key: Art/Sprites/UI/ui_version_plate_nine12
+    sprite: {fileID: 21300000, guid: 44eb28c3bbda6f14ca7d2c4cad63b3ba, type: 3}
+  - key: ui_version_plate_nine12
+    sprite: {fileID: 21300000, guid: 44eb28c3bbda6f14ca7d2c4cad63b3ba, type: 3}
+  - key: Art/Sprites/UI/ui_dialogue_box_nine16
+    sprite: {fileID: 21300000, guid: 47a7ba627449d91439a5fdb949c2fe45, type: 3}
+  - key: ui_dialogue_box_nine16
+    sprite: {fileID: 21300000, guid: 47a7ba627449d91439a5fdb949c2fe45, type: 3}
+  - key: Art/Sprites/Icons/marker_interact_hand
+    sprite: {fileID: 21300000, guid: 47b7e15aaa60aa342ad9fe74a77f9474, type: 3}
+  - key: marker_interact_hand
+    sprite: {fileID: 21300000, guid: 47b7e15aaa60aa342ad9fe74a77f9474, type: 3}
+  - key: Art/Sprites/Portraits/mina_happy
+    sprite: {fileID: 21300000, guid: 493ccee103405b04aa78b26c2ba5d674, type: 3}
+  - key: mina_happy
+    sprite: {fileID: 21300000, guid: 493ccee103405b04aa78b26c2ba5d674, type: 3}
+  - key: Art/Backgrounds/Thumbnails/thumb_ch04_depression_finale
+    sprite: {fileID: 21300000, guid: 4a7bd26f71e89ec48a3cd4b2a17f804c, type: 3}
+  - key: thumb_ch04_depression_finale
+    sprite: {fileID: 21300000, guid: 4a7bd26f71e89ec48a3cd4b2a17f804c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32
+    sprite: {fileID: 4357749748150044367, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_0
+    sprite: {fileID: 4357749748150044367, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_0
+    sprite: {fileID: 4357749748150044367, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_1
+    sprite: {fileID: 4999398975371676174, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_1
+    sprite: {fileID: 4999398975371676174, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_2
+    sprite: {fileID: -6892107909840238251, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_2
+    sprite: {fileID: -6892107909840238251, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_3
+    sprite: {fileID: 5549294643299924922, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_3
+    sprite: {fileID: 5549294643299924922, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_4
+    sprite: {fileID: 8744770488918388550, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_4
+    sprite: {fileID: 8744770488918388550, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_5
+    sprite: {fileID: 7388689849808453723, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_5
+    sprite: {fileID: 7388689849808453723, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_6
+    sprite: {fileID: 2211347603001650549, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_6
+    sprite: {fileID: 2211347603001650549, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_7
+    sprite: {fileID: -7893260461642710393, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_7
+    sprite: {fileID: -7893260461642710393, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_8
+    sprite: {fileID: -1534711164372536835, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_8
+    sprite: {fileID: -1534711164372536835, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_9
+    sprite: {fileID: 1218929927233628400, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_9
+    sprite: {fileID: 1218929927233628400, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_10
+    sprite: {fileID: 412445686430219524, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_10
+    sprite: {fileID: 412445686430219524, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_11
+    sprite: {fileID: -8707363820172399467, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_11
+    sprite: {fileID: -8707363820172399467, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_12
+    sprite: {fileID: 5939303568030419314, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_12
+    sprite: {fileID: 5939303568030419314, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_13
+    sprite: {fileID: 4266915956925355994, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_13
+    sprite: {fileID: 4266915956925355994, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_14
+    sprite: {fileID: 8078648849302279371, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_14
+    sprite: {fileID: 8078648849302279371, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_15
+    sprite: {fileID: -5520232058408001077, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_15
+    sprite: {fileID: -5520232058408001077, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_16
+    sprite: {fileID: -9136590965580363532, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_16
+    sprite: {fileID: -9136590965580363532, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_17
+    sprite: {fileID: -6296993200536515819, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_17
+    sprite: {fileID: -6296993200536515819, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_18
+    sprite: {fileID: -7800247204948375134, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_18
+    sprite: {fileID: -7800247204948375134, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_19
+    sprite: {fileID: 6280581067647292193, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_19
+    sprite: {fileID: 6280581067647292193, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_20
+    sprite: {fileID: 2745744193341824022, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_20
+    sprite: {fileID: 2745744193341824022, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_21
+    sprite: {fileID: -223488663737685941, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_21
+    sprite: {fileID: -223488663737685941, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_22
+    sprite: {fileID: -1752367460662100688, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_22
+    sprite: {fileID: -1752367460662100688, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_23
+    sprite: {fileID: 3847527178807411467, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_23
+    sprite: {fileID: 3847527178807411467, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_24
+    sprite: {fileID: 2928242730884422476, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_24
+    sprite: {fileID: 2928242730884422476, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_25
+    sprite: {fileID: 6632504889862706824, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_25
+    sprite: {fileID: 6632504889862706824, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_26
+    sprite: {fileID: 7929244939161578321, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_26
+    sprite: {fileID: 7929244939161578321, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_27
+    sprite: {fileID: -648702527295442790, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_27
+    sprite: {fileID: -648702527295442790, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_28
+    sprite: {fileID: -4014747111676948807, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_28
+    sprite: {fileID: -4014747111676948807, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_29
+    sprite: {fileID: -2842352962489136859, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_29
+    sprite: {fileID: -2842352962489136859, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_30
+    sprite: {fileID: 3434592334581608201, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_30
+    sprite: {fileID: 3434592334581608201, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Tilemaps/rowbanic_tileset_s32x32/rowbanic_tileset_31
+    sprite: {fileID: 2825191685722801314, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: rowbanic_tileset_31
+    sprite: {fileID: 2825191685722801314, guid: 4ac0e5d985adcfb429e38304b231139c, type: 3}
+  - key: Art/Sprites/Props/prop_cloud_3
+    sprite: {fileID: 21300000, guid: 4cbaea20761600646ba8d84f09ee9916, type: 3}
+  - key: prop_cloud_3
+    sprite: {fileID: 21300000, guid: 4cbaea20761600646ba8d84f09ee9916, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_idle
+    sprite: {fileID: 21300000, guid: 50d3b4fbe7a8d694bbe72e26216b7a59, type: 3}
+  - key: swarm_clone_idle
+    sprite: {fileID: 21300000, guid: 50d3b4fbe7a8d694bbe72e26216b7a59, type: 3}
+  - key: Art/Sprites/Props/prop_flowers
+    sprite: {fileID: 21300000, guid: 554e78c94a2284044b46c939333cbfce, type: 3}
+  - key: prop_flowers
+    sprite: {fileID: 21300000, guid: 554e78c94a2284044b46c939333cbfce, type: 3}
+  - key: Art/Sprites/Icons/icon_aura_x4
+    sprite: {fileID: 21300000, guid: 55ed680e620870f4dbf4edfef47a9262, type: 3}
+  - key: icon_aura_x4
+    sprite: {fileID: 21300000, guid: 55ed680e620870f4dbf4edfef47a9262, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32
+    sprite: {fileID: 6814160647292409707, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_0
+    sprite: {fileID: 6814160647292409707, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_0
+    sprite: {fileID: 6814160647292409707, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_1
+    sprite: {fileID: 3794836651611790780, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_1
+    sprite: {fileID: 3794836651611790780, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_2
+    sprite: {fileID: -8822910659121356122, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_2
+    sprite: {fileID: -8822910659121356122, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_3
+    sprite: {fileID: 5308057008091908940, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_3
+    sprite: {fileID: 5308057008091908940, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_4
+    sprite: {fileID: -7428635709952177687, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_4
+    sprite: {fileID: -7428635709952177687, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_5
+    sprite: {fileID: -387302917657802326, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_5
+    sprite: {fileID: -387302917657802326, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_6
+    sprite: {fileID: -4313394201973807729, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_6
+    sprite: {fileID: -4313394201973807729, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_7
+    sprite: {fileID: 3905904559977110336, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_7
+    sprite: {fileID: 3905904559977110336, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_8
+    sprite: {fileID: -8160815589484987412, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_8
+    sprite: {fileID: -8160815589484987412, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_9
+    sprite: {fileID: -3382730979050084757, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_9
+    sprite: {fileID: -3382730979050084757, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_10
+    sprite: {fileID: -2840964326831503983, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_10
+    sprite: {fileID: -2840964326831503983, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_11
+    sprite: {fileID: 2426513133882716740, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_11
+    sprite: {fileID: 2426513133882716740, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_12
+    sprite: {fileID: 6551495511824449132, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_12
+    sprite: {fileID: 6551495511824449132, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_13
+    sprite: {fileID: -2202407951754333478, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_13
+    sprite: {fileID: -2202407951754333478, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_14
+    sprite: {fileID: -4300835627291087146, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_14
+    sprite: {fileID: -4300835627291087146, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Characters/mina_walk_s32x32/mina_walk_15
+    sprite: {fileID: -2293859737654531899, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: mina_walk_15
+    sprite: {fileID: -2293859737654531899, guid: 564c2773623fcf6408fa1a03ff0735c9, type: 3}
+  - key: Art/Sprites/Icons/icon_cringe
+    sprite: {fileID: 21300000, guid: 5727f629100490f4889c97735b337658, type: 3}
+  - key: icon_cringe
+    sprite: {fileID: 21300000, guid: 5727f629100490f4889c97735b337658, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32
+    sprite: {fileID: 7066313209187606196, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_0
+    sprite: {fileID: 7066313209187606196, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_0
+    sprite: {fileID: 7066313209187606196, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_1
+    sprite: {fileID: -4186187195014815826, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_1
+    sprite: {fileID: -4186187195014815826, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_2
+    sprite: {fileID: -7026030475688099950, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_2
+    sprite: {fileID: -7026030475688099950, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_3
+    sprite: {fileID: -665329376516843927, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_3
+    sprite: {fileID: -665329376516843927, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_4
+    sprite: {fileID: 1380390901275609791, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_4
+    sprite: {fileID: 1380390901275609791, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_5
+    sprite: {fileID: 5016511259907034081, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_5
+    sprite: {fileID: 5016511259907034081, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_6
+    sprite: {fileID: 7729382184625560731, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_6
+    sprite: {fileID: 7729382184625560731, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_7
+    sprite: {fileID: 1723686490140473256, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_7
+    sprite: {fileID: 1723686490140473256, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_8
+    sprite: {fileID: 3861750171690605624, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_8
+    sprite: {fileID: 3861750171690605624, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_9
+    sprite: {fileID: 7648567530484942068, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_9
+    sprite: {fileID: 7648567530484942068, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_10
+    sprite: {fileID: 2963472784604762156, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_10
+    sprite: {fileID: 2963472784604762156, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_11
+    sprite: {fileID: -3288166639406443238, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_11
+    sprite: {fileID: -3288166639406443238, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_12
+    sprite: {fileID: 9032032538478238121, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_12
+    sprite: {fileID: 9032032538478238121, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_13
+    sprite: {fileID: -2541362415442945640, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_13
+    sprite: {fileID: -2541362415442945640, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_14
+    sprite: {fileID: 5885206033496336866, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_14
+    sprite: {fileID: 5885206033496336866, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Characters/chat_green_walk_s32x32/chat_green_walk_15
+    sprite: {fileID: 3885132397185493022, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: chat_green_walk_15
+    sprite: {fileID: 3885132397185493022, guid: 5769dc2e13da64a43a56c30eafa02898, type: 3}
+  - key: Art/Sprites/Icons/icon_sun_x4
+    sprite: {fileID: 21300000, guid: 57e6dc515140b1f40aae551012a44da7, type: 3}
+  - key: icon_sun_x4
+    sprite: {fileID: 21300000, guid: 57e6dc515140b1f40aae551012a44da7, type: 3}
+  - key: Art/Sprites/Props/prop_bush
+    sprite: {fileID: 21300000, guid: 59099053f1aaf8e4693ff48ad361809f, type: 3}
+  - key: prop_bush
+    sprite: {fileID: 21300000, guid: 59099053f1aaf8e4693ff48ad361809f, type: 3}
+  - key: Art/Sprites/Icons/icon_options
+    sprite: {fileID: 21300000, guid: 5a6008fb1e3eac14baadb7616faeca5f, type: 3}
+  - key: icon_options
+    sprite: {fileID: 21300000, guid: 5a6008fb1e3eac14baadb7616faeca5f, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32
+    sprite: {fileID: -5359899096693023522, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_0
+    sprite: {fileID: -5359899096693023522, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_0
+    sprite: {fileID: -5359899096693023522, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_1
+    sprite: {fileID: -2235341066384456877, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_1
+    sprite: {fileID: -2235341066384456877, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_2
+    sprite: {fileID: 161080921117143751, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_2
+    sprite: {fileID: 161080921117143751, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_3
+    sprite: {fileID: 4692754306899920938, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_3
+    sprite: {fileID: 4692754306899920938, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_4
+    sprite: {fileID: 470485200994164075, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_4
+    sprite: {fileID: 470485200994164075, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_5
+    sprite: {fileID: -1297583897494728153, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_5
+    sprite: {fileID: -1297583897494728153, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_6
+    sprite: {fileID: -5908692823673154036, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_6
+    sprite: {fileID: -5908692823673154036, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_7
+    sprite: {fileID: -1887880802734902233, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_7
+    sprite: {fileID: -1887880802734902233, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_8
+    sprite: {fileID: 1318140973312575923, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_8
+    sprite: {fileID: 1318140973312575923, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_9
+    sprite: {fileID: -2608821016711637273, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_9
+    sprite: {fileID: -2608821016711637273, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_10
+    sprite: {fileID: -4681347918679676947, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_10
+    sprite: {fileID: -4681347918679676947, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_11
+    sprite: {fileID: 8979416606227030287, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_11
+    sprite: {fileID: 8979416606227030287, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_12
+    sprite: {fileID: 1254439091500276827, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_12
+    sprite: {fileID: 1254439091500276827, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_13
+    sprite: {fileID: 8147599914214215693, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_13
+    sprite: {fileID: 8147599914214215693, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_14
+    sprite: {fileID: 4177198660117645396, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_14
+    sprite: {fileID: 4177198660117645396, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_walk_s32x32/chat_pink_walk_15
+    sprite: {fileID: 4536831071143108422, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: chat_pink_walk_15
+    sprite: {fileID: 4536831071143108422, guid: 5c87660ff4dcf594091d727b88f5c59d, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_panic
+    sprite: {fileID: 21300000, guid: 5caebf5be9d4d5e469f0e632380de0bc, type: 3}
+  - key: rowbanic_panic
+    sprite: {fileID: 21300000, guid: 5caebf5be9d4d5e469f0e632380de0bc, type: 3}
+  - key: Art/Sprites/Portraits/sun_angry
+    sprite: {fileID: 21300000, guid: 5f17319d266f6a443b22ae9adf997ee0, type: 3}
+  - key: sun_angry
+    sprite: {fileID: 21300000, guid: 5f17319d266f6a443b22ae9adf997ee0, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_skip_pressed
+    sprite: {fileID: 21300000, guid: 6145956d6a2b6dd4f9a5a5f68fcaf297, type: 3}
+  - key: mc_btn_skip_pressed
+    sprite: {fileID: 21300000, guid: 6145956d6a2b6dd4f9a5a5f68fcaf297, type: 3}
+  - key: Art/Sprites/Props/prop_cafe_table
+    sprite: {fileID: 21300000, guid: 61e378bb4acb4014f802edca7e1c7951, type: 3}
+  - key: prop_cafe_table
+    sprite: {fileID: 21300000, guid: 61e378bb4acb4014f802edca7e1c7951, type: 3}
+  - key: Art/Backgrounds/Parallax/par_hills_far_day
+    sprite: {fileID: 21300000, guid: 66ea2e0b4abe4cf41baa6fa399e83272, type: 3}
+  - key: par_hills_far_day
+    sprite: {fileID: 21300000, guid: 66ea2e0b4abe4cf41baa6fa399e83272, type: 3}
+  - key: Art/Sprites/Icons/icon_options_x4
+    sprite: {fileID: 21300000, guid: 67efc0b18b6ccdf4081dabf92bd58110, type: 3}
+  - key: icon_options_x4
+    sprite: {fileID: 21300000, guid: 67efc0b18b6ccdf4081dabf92bd58110, type: 3}
+  - key: Art/Sprites/Icons/icon_moon_x4
+    sprite: {fileID: 21300000, guid: 6bfe46ace2384ad4cb2b8516d1b1aaee, type: 3}
+  - key: icon_moon_x4
+    sprite: {fileID: 21300000, guid: 6bfe46ace2384ad4cb2b8516d1b1aaee, type: 3}
+  - key: Art/Sprites/Effects/fx_sparkle_s32x32
+    sprite: {fileID: 3765875492723238644, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: Art/Sprites/Effects/fx_sparkle_s32x32/fx_sparkle_0
+    sprite: {fileID: 3765875492723238644, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: fx_sparkle_0
+    sprite: {fileID: 3765875492723238644, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: Art/Sprites/Effects/fx_sparkle_s32x32/fx_sparkle_1
+    sprite: {fileID: 6765864360577915513, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: fx_sparkle_1
+    sprite: {fileID: 6765864360577915513, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: Art/Sprites/Effects/fx_sparkle_s32x32/fx_sparkle_2
+    sprite: {fileID: 2271727578478167165, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: fx_sparkle_2
+    sprite: {fileID: 2271727578478167165, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: Art/Sprites/Effects/fx_sparkle_s32x32/fx_sparkle_3
+    sprite: {fileID: 3733385529324072051, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: fx_sparkle_3
+    sprite: {fileID: 3733385529324072051, guid: 6cb8fc2377a04ad4da4150b5fc4b9387, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32
+    sprite: {fileID: 1907393259938670574, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_0
+    sprite: {fileID: 1907393259938670574, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_0
+    sprite: {fileID: 1907393259938670574, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_1
+    sprite: {fileID: 1641540070097219826, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_1
+    sprite: {fileID: 1641540070097219826, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_2
+    sprite: {fileID: 6371130625256434789, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_2
+    sprite: {fileID: 6371130625256434789, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_3
+    sprite: {fileID: -5620386803308881276, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_3
+    sprite: {fileID: -5620386803308881276, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_4
+    sprite: {fileID: -431485746296809385, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_4
+    sprite: {fileID: -431485746296809385, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_5
+    sprite: {fileID: -6438419952309866669, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_5
+    sprite: {fileID: -6438419952309866669, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_6
+    sprite: {fileID: 8815143460615512211, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_6
+    sprite: {fileID: 8815143460615512211, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_7
+    sprite: {fileID: 2115135784443578177, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_7
+    sprite: {fileID: 2115135784443578177, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_8
+    sprite: {fileID: -6127355706546966049, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_8
+    sprite: {fileID: -6127355706546966049, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_9
+    sprite: {fileID: -925477677579635027, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_9
+    sprite: {fileID: -925477677579635027, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_10
+    sprite: {fileID: -7350877983792728339, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_10
+    sprite: {fileID: -7350877983792728339, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_11
+    sprite: {fileID: 1875725255211275185, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_11
+    sprite: {fileID: 1875725255211275185, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_12
+    sprite: {fileID: 3547498637020843717, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_12
+    sprite: {fileID: 3547498637020843717, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_13
+    sprite: {fileID: 5905577914270956657, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_13
+    sprite: {fileID: 5905577914270956657, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_14
+    sprite: {fileID: -4720977979310287572, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_14
+    sprite: {fileID: -4720977979310287572, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/swarm_clone_walk_s32x32/swarm_clone_walk_15
+    sprite: {fileID: 218094674020775595, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: swarm_clone_walk_15
+    sprite: {fileID: 218094674020775595, guid: 7024c610c04511041b7a3d5f7970211f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_idle
+    sprite: {fileID: 21300000, guid: 705ba863424f98646ab39f63b40359d1, type: 3}
+  - key: slap_noob_idle
+    sprite: {fileID: 21300000, guid: 705ba863424f98646ab39f63b40359d1, type: 3}
+  - key: Art/Sprites/UI/ui_panel_plain_nine16
+    sprite: {fileID: 21300000, guid: 708d856008866464fb004e890f2b673d, type: 3}
+  - key: ui_panel_plain_nine16
+    sprite: {fileID: 21300000, guid: 708d856008866464fb004e890f2b673d, type: 3}
+  - key: Art/Backgrounds/bg_ch01_town_day
+    sprite: {fileID: 21300000, guid: 7155c928a51aa494aa1023085f9348d8, type: 3}
+  - key: bg_ch01_town_day
+    sprite: {fileID: 21300000, guid: 7155c928a51aa494aa1023085f9348d8, type: 3}
+  - key: Art/Sprites/Items/item_red_tie_x4
+    sprite: {fileID: 21300000, guid: 7303c9ff735dc504f9c5ee6cbb17d164, type: 3}
+  - key: item_red_tie_x4
+    sprite: {fileID: 21300000, guid: 7303c9ff735dc504f9c5ee6cbb17d164, type: 3}
+  - key: Art/Backgrounds/Parallax/par_grass_floor_day
+    sprite: {fileID: 21300000, guid: 739ebe1adb0e0a84bb73a25fcb5c00c4, type: 3}
+  - key: par_grass_floor_day
+    sprite: {fileID: 21300000, guid: 739ebe1adb0e0a84bb73a25fcb5c00c4, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_interact_pressed
+    sprite: {fileID: 21300000, guid: 744d02c47cfce8441bddc1feeb5f1481, type: 3}
+  - key: mc_btn_interact_pressed
+    sprite: {fileID: 21300000, guid: 744d02c47cfce8441bddc1feeb5f1481, type: 3}
+  - key: Art/Sprites/Icons/icon_cringe_x4
+    sprite: {fileID: 21300000, guid: 7787f097bfd765042a2c4b0de0d455e4, type: 3}
+  - key: icon_cringe_x4
+    sprite: {fileID: 21300000, guid: 7787f097bfd765042a2c4b0de0d455e4, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_run_pressed
+    sprite: {fileID: 21300000, guid: 7a2de2634b8319142b1c1fac2d83e9ea, type: 3}
+  - key: mc_btn_run_pressed
+    sprite: {fileID: 21300000, guid: 7a2de2634b8319142b1c1fac2d83e9ea, type: 3}
+  - key: Art/Sprites/Items/item_sunglasses
+    sprite: {fileID: 21300000, guid: 7e519c888e9897048b232105cf331d7b, type: 3}
+  - key: item_sunglasses
+    sprite: {fileID: 21300000, guid: 7e519c888e9897048b232105cf331d7b, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_run
+    sprite: {fileID: 21300000, guid: 801dd9d27e460fe42b70e54a9adb4635, type: 3}
+  - key: mc_btn_run
+    sprite: {fileID: 21300000, guid: 801dd9d27e460fe42b70e54a9adb4635, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32
+    sprite: {fileID: 5383926112261713244, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_0
+    sprite: {fileID: 5383926112261713244, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_0
+    sprite: {fileID: 5383926112261713244, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_1
+    sprite: {fileID: -3665320480360471493, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_1
+    sprite: {fileID: -3665320480360471493, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_2
+    sprite: {fileID: 4723595734853120978, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_2
+    sprite: {fileID: 4723595734853120978, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_3
+    sprite: {fileID: 4281341391072271636, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_3
+    sprite: {fileID: 4281341391072271636, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_4
+    sprite: {fileID: 7104851788706033339, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_4
+    sprite: {fileID: 7104851788706033339, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_5
+    sprite: {fileID: -5071673176052888413, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_5
+    sprite: {fileID: -5071673176052888413, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_6
+    sprite: {fileID: 6555584045193451847, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_6
+    sprite: {fileID: 6555584045193451847, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_7
+    sprite: {fileID: -3781536742383857451, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_7
+    sprite: {fileID: -3781536742383857451, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_8
+    sprite: {fileID: 7103869140588364439, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_8
+    sprite: {fileID: 7103869140588364439, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_9
+    sprite: {fileID: 2310397330847215356, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_9
+    sprite: {fileID: 2310397330847215356, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_10
+    sprite: {fileID: 4452807363709870492, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_10
+    sprite: {fileID: 4452807363709870492, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_11
+    sprite: {fileID: 3711697081181325418, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_11
+    sprite: {fileID: 3711697081181325418, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_12
+    sprite: {fileID: 4091721437559767082, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_12
+    sprite: {fileID: 4091721437559767082, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_13
+    sprite: {fileID: 4562654543823306149, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_13
+    sprite: {fileID: 4562654543823306149, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_14
+    sprite: {fileID: 207336029961410664, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_14
+    sprite: {fileID: 207336029961410664, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Characters/slap_noob_walk_s32x32/slap_noob_walk_15
+    sprite: {fileID: 4869933531576001541, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: slap_noob_walk_15
+    sprite: {fileID: 4869933531576001541, guid: 80374fbae8c0d15469cf12d907015b2f, type: 3}
+  - key: Art/Sprites/Icons/icon_star_x4
+    sprite: {fileID: 21300000, guid: 80406ff5c9f4f7d4b8034934ed86448d, type: 3}
+  - key: icon_star_x4
+    sprite: {fileID: 21300000, guid: 80406ff5c9f4f7d4b8034934ed86448d, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32
+    sprite: {fileID: -6767768427177033208, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_0
+    sprite: {fileID: -6767768427177033208, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_0
+    sprite: {fileID: -6767768427177033208, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_1
+    sprite: {fileID: -9133791723927585191, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_1
+    sprite: {fileID: -9133791723927585191, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_2
+    sprite: {fileID: -9198353581970233306, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_2
+    sprite: {fileID: -9198353581970233306, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_3
+    sprite: {fileID: 811183110626576946, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_3
+    sprite: {fileID: 811183110626576946, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_4
+    sprite: {fileID: 312047080274418468, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_4
+    sprite: {fileID: 312047080274418468, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_5
+    sprite: {fileID: 5071600035871918775, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_5
+    sprite: {fileID: 5071600035871918775, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_6
+    sprite: {fileID: -5665854931949068676, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_6
+    sprite: {fileID: -5665854931949068676, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_7
+    sprite: {fileID: -8698891357664923521, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_7
+    sprite: {fileID: -8698891357664923521, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_8
+    sprite: {fileID: 8632478672783576110, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_8
+    sprite: {fileID: 8632478672783576110, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_9
+    sprite: {fileID: 7777182232257193903, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_9
+    sprite: {fileID: 7777182232257193903, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_10
+    sprite: {fileID: 2174653977975058255, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_10
+    sprite: {fileID: 2174653977975058255, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_11
+    sprite: {fileID: -2604510508614580417, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_11
+    sprite: {fileID: -2604510508614580417, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_12
+    sprite: {fileID: -531973223589434727, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_12
+    sprite: {fileID: -531973223589434727, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_13
+    sprite: {fileID: -5604482956012770961, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_13
+    sprite: {fileID: -5604482956012770961, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_14
+    sprite: {fileID: 4334269462650211876, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_14
+    sprite: {fileID: 4334269462650211876, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_walk_s32x32/rowbanic_walk_15
+    sprite: {fileID: 4961304599722758727, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: rowbanic_walk_15
+    sprite: {fileID: 4961304599722758727, guid: 825e5997d21be2247acfcc9053196106, type: 3}
+  - key: Art/Backgrounds/bg_ch04_storm_dusk
+    sprite: {fileID: 21300000, guid: 837f7fcf9058c23449707aa2e8fd9a2a, type: 3}
+  - key: bg_ch04_storm_dusk
+    sprite: {fileID: 21300000, guid: 837f7fcf9058c23449707aa2e8fd9a2a, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_sad
+    sprite: {fileID: 21300000, guid: 8631df0ba73871a4b855a957d99b2db4, type: 3}
+  - key: rowbanic_sad
+    sprite: {fileID: 21300000, guid: 8631df0ba73871a4b855a957d99b2db4, type: 3}
+  - key: Art/Sprites/UI/ui_fade_black
+    sprite: {fileID: 21300000, guid: 8a7216fc64f58864a9c03f41f7ede38d, type: 3}
+  - key: ui_fade_black
+    sprite: {fileID: 21300000, guid: 8a7216fc64f58864a9c03f41f7ede38d, type: 3}
+  - key: Art/Sprites/UI/ui_portrait_frame
+    sprite: {fileID: 21300000, guid: 8ae8a9d0a3cf51046b070f66fa3d841e, type: 3}
+  - key: ui_portrait_frame
+    sprite: {fileID: 21300000, guid: 8ae8a9d0a3cf51046b070f66fa3d841e, type: 3}
+  - key: Art/Sprites/Props/prop_cafe_building
+    sprite: {fileID: 21300000, guid: 8c6901488b2d4674996e9cf0f6058c1f, type: 3}
+  - key: prop_cafe_building
+    sprite: {fileID: 21300000, guid: 8c6901488b2d4674996e9cf0f6058c1f, type: 3}
+  - key: Art/Sprites/Props/prop_rock
+    sprite: {fileID: 21300000, guid: 8dc5ff8187903304bb42b8dd43e39cc9, type: 3}
+  - key: prop_rock
+    sprite: {fileID: 21300000, guid: 8dc5ff8187903304bb42b8dd43e39cc9, type: 3}
+  - key: Art/Backgrounds/Thumbnails/thumb_ch00_prologue
+    sprite: {fileID: 21300000, guid: 8e9d6b02b0c4acd4a89766e7cb3a93a8, type: 3}
+  - key: thumb_ch00_prologue
+    sprite: {fileID: 21300000, guid: 8e9d6b02b0c4acd4a89766e7cb3a93a8, type: 3}
+  - key: Art/Backgrounds/Parallax/par_hills_near_night
+    sprite: {fileID: 21300000, guid: 8f3708233a502f44e99b04f360e72d57, type: 3}
+  - key: par_hills_near_night
+    sprite: {fileID: 21300000, guid: 8f3708233a502f44e99b04f360e72d57, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_shocked
+    sprite: {fileID: 21300000, guid: 9120345d44e1b164a89ff060896ab499, type: 3}
+  - key: rowbanic_shocked
+    sprite: {fileID: 21300000, guid: 9120345d44e1b164a89ff060896ab499, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32
+    sprite: {fileID: 1302866797819954744, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32/fx_emotes_0
+    sprite: {fileID: 1302866797819954744, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: fx_emotes_0
+    sprite: {fileID: 1302866797819954744, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32/fx_emotes_1
+    sprite: {fileID: -3316399327194390246, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: fx_emotes_1
+    sprite: {fileID: -3316399327194390246, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32/fx_emotes_2
+    sprite: {fileID: -6195243724040042319, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: fx_emotes_2
+    sprite: {fileID: -6195243724040042319, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32/fx_emotes_3
+    sprite: {fileID: -1226560300079910603, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: fx_emotes_3
+    sprite: {fileID: -1226560300079910603, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Effects/fx_emotes_s32x32/fx_emotes_4
+    sprite: {fileID: 712218897396114462, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: fx_emotes_4
+    sprite: {fileID: 712218897396114462, guid: 92adc10217e8b9a4aa200f581fde1161, type: 3}
+  - key: Art/Sprites/Icons/icon_sun
+    sprite: {fileID: 21300000, guid: 9444809ec98fc9c4b8fbc378651ca473, type: 3}
+  - key: icon_sun
+    sprite: {fileID: 21300000, guid: 9444809ec98fc9c4b8fbc378651ca473, type: 3}
+  - key: Art/Sprites/UI/ui_logo_title
+    sprite: {fileID: 21300000, guid: 9578194d070cfbd4e801870b60f94fbd, type: 3}
+  - key: ui_logo_title
+    sprite: {fileID: 21300000, guid: 9578194d070cfbd4e801870b60f94fbd, type: 3}
+  - key: Art/Sprites/Props/prop_lamp
+    sprite: {fileID: 21300000, guid: 99cf83c3dd46227488f6eb24b1159f28, type: 3}
+  - key: prop_lamp
+    sprite: {fileID: 21300000, guid: 99cf83c3dd46227488f6eb24b1159f28, type: 3}
+  - key: Art/Sprites/Portraits/mina_awkward
+    sprite: {fileID: 21300000, guid: a026261ead12fcc4aabd11479fac744c, type: 3}
+  - key: mina_awkward
+    sprite: {fileID: 21300000, guid: a026261ead12fcc4aabd11479fac744c, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_idle
+    sprite: {fileID: 21300000, guid: a41a0cc54b1583648bf72a9e23cd423c, type: 3}
+  - key: rowbanic_idle
+    sprite: {fileID: 21300000, guid: a41a0cc54b1583648bf72a9e23cd423c, type: 3}
+  - key: Art/Sprites/Items/item_note
+    sprite: {fileID: 21300000, guid: a48669c3f5a3cb9418342c2cd26fb184, type: 3}
+  - key: item_note
+    sprite: {fileID: 21300000, guid: a48669c3f5a3cb9418342c2cd26fb184, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_irl
+    sprite: {fileID: 21300000, guid: a4af4f2e433527a48b7c1f55a435beef, type: 3}
+  - key: rowbanic_irl
+    sprite: {fileID: 21300000, guid: a4af4f2e433527a48b7c1f55a435beef, type: 3}
+  - key: Art/Sprites/Icons/marker_exclaim
+    sprite: {fileID: 21300000, guid: a5cf38515495cb0419226627cf0a25b0, type: 3}
+  - key: marker_exclaim
+    sprite: {fileID: 21300000, guid: a5cf38515495cb0419226627cf0a25b0, type: 3}
+  - key: Art/Sprites/Icons/icon_coin_x4
+    sprite: {fileID: 21300000, guid: a62ad5d9516e310468659011a8bbe640, type: 3}
+  - key: icon_coin_x4
+    sprite: {fileID: 21300000, guid: a62ad5d9516e310468659011a8bbe640, type: 3}
+  - key: Art/Sprites/UI/ui_chapter_card_frame
+    sprite: {fileID: 21300000, guid: a7c14c23ef655fa4bafd1e78f5b47f7a, type: 3}
+  - key: ui_chapter_card_frame
+    sprite: {fileID: 21300000, guid: a7c14c23ef655fa4bafd1e78f5b47f7a, type: 3}
+  - key: Art/Sprites/Icons/icon_about
+    sprite: {fileID: 21300000, guid: a88abd8bffa510845a23e375964ecbfe, type: 3}
+  - key: icon_about
+    sprite: {fileID: 21300000, guid: a88abd8bffa510845a23e375964ecbfe, type: 3}
+  - key: Art/Sprites/UI/ui_slider_handle
+    sprite: {fileID: 21300000, guid: a8b7da3d49759cd42b81262eab3ce46b, type: 3}
+  - key: ui_slider_handle
+    sprite: {fileID: 21300000, guid: a8b7da3d49759cd42b81262eab3ce46b, type: 3}
+  - key: Art/Backgrounds/Parallax/par_grass_floor_night
+    sprite: {fileID: 21300000, guid: aa8c1844503c37040bbb87b4e6986120, type: 3}
+  - key: par_grass_floor_night
+    sprite: {fileID: 21300000, guid: aa8c1844503c37040bbb87b4e6986120, type: 3}
+  - key: Art/Sprites/Items/item_crown
+    sprite: {fileID: 21300000, guid: aacd03507ca665243b5337fe6eee99e9, type: 3}
+  - key: item_crown
+    sprite: {fileID: 21300000, guid: aacd03507ca665243b5337fe6eee99e9, type: 3}
+  - key: Art/Sprites/Portraits/seek_neutral
+    sprite: {fileID: 21300000, guid: aacd8eb05f847c54bbdae6b4bee65c52, type: 3}
+  - key: seek_neutral
+    sprite: {fileID: 21300000, guid: aacd8eb05f847c54bbdae6b4bee65c52, type: 3}
+  - key: Art/Sprites/UI/ui_choice_normal_nine16
+    sprite: {fileID: 21300000, guid: ab44311e40158f64bb42b12e735f34be, type: 3}
+  - key: ui_choice_normal_nine16
+    sprite: {fileID: 21300000, guid: ab44311e40158f64bb42b12e735f34be, type: 3}
+  - key: Art/Sprites/Items/item_gx_glove_x4
+    sprite: {fileID: 21300000, guid: ab9b983faacb8404684b895615938ed9, type: 3}
+  - key: item_gx_glove_x4
+    sprite: {fileID: 21300000, guid: ab9b983faacb8404684b895615938ed9, type: 3}
+  - key: Art/Sprites/Portraits/mina_chatbot
+    sprite: {fileID: 21300000, guid: ac99afc0524215e4694b491822746ee8, type: 3}
+  - key: mina_chatbot
+    sprite: {fileID: 21300000, guid: ac99afc0524215e4694b491822746ee8, type: 3}
+  - key: Art/Sprites/UI/ui_toggle_off
+    sprite: {fileID: 21300000, guid: ad05edcfd3080464cb88f9eca51fc00c, type: 3}
+  - key: ui_toggle_off
+    sprite: {fileID: 21300000, guid: ad05edcfd3080464cb88f9eca51fc00c, type: 3}
+  - key: Art/Sprites/Props/prop_raincloud
+    sprite: {fileID: 21300000, guid: aed2403d4fdfc4b4a99d326b65d7536c, type: 3}
+  - key: prop_raincloud
+    sprite: {fileID: 21300000, guid: aed2403d4fdfc4b4a99d326b65d7536c, type: 3}
+  - key: Art/Backgrounds/Parallax/par_hills_near_day
+    sprite: {fileID: 21300000, guid: afbf2a52825ac4c458764039a2fb0ffe, type: 3}
+  - key: par_hills_near_day
+    sprite: {fileID: 21300000, guid: afbf2a52825ac4c458764039a2fb0ffe, type: 3}
+  - key: Art/Sprites/Icons/icon_aura
+    sprite: {fileID: 21300000, guid: b21cf587612388e4c92b05a2a7cec8a8, type: 3}
+  - key: icon_aura
+    sprite: {fileID: 21300000, guid: b21cf587612388e4c92b05a2a7cec8a8, type: 3}
+  - key: Art/Sprites/Portraits/rob_neutral
+    sprite: {fileID: 21300000, guid: b398c876e34dc0843b8e4f2cb339d616, type: 3}
+  - key: rob_neutral
+    sprite: {fileID: 21300000, guid: b398c876e34dc0843b8e4f2cb339d616, type: 3}
+  - key: Art/Backgrounds/Thumbnails/thumb_ch01_girlfriend_quest
+    sprite: {fileID: 21300000, guid: b6e16ff62c7c1db438f5e7b21aa8a9b2, type: 3}
+  - key: thumb_ch01_girlfriend_quest
+    sprite: {fileID: 21300000, guid: b6e16ff62c7c1db438f5e7b21aa8a9b2, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_angry
+    sprite: {fileID: 21300000, guid: bc663f0c912566145857dfcc8629a8c9, type: 3}
+  - key: rowbanic_angry
+    sprite: {fileID: 21300000, guid: bc663f0c912566145857dfcc8629a8c9, type: 3}
+  - key: Art/Sprites/Portraits/chat_neutral
+    sprite: {fileID: 21300000, guid: bef81ea03014f524496f056497993480, type: 3}
+  - key: chat_neutral
+    sprite: {fileID: 21300000, guid: bef81ea03014f524496f056497993480, type: 3}
+  - key: Art/Sprites/Characters/the_sun_idle_s64x64
+    sprite: {fileID: -821559276507833113, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: Art/Sprites/Characters/the_sun_idle_s64x64/the_sun_idle_0
+    sprite: {fileID: -821559276507833113, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: the_sun_idle_0
+    sprite: {fileID: -821559276507833113, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: Art/Sprites/Characters/the_sun_idle_s64x64/the_sun_idle_1
+    sprite: {fileID: 7016159182512372, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: the_sun_idle_1
+    sprite: {fileID: 7016159182512372, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: Art/Sprites/Characters/the_sun_idle_s64x64/the_sun_idle_2
+    sprite: {fileID: -204880329870088525, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: the_sun_idle_2
+    sprite: {fileID: -204880329870088525, guid: bff401860ad407f46bb95f4abbf72321, type: 3}
+  - key: Art/Sprites/Icons/icon_star
+    sprite: {fileID: 21300000, guid: c36e74ddf5cd3724ca6c8d05f161776a, type: 3}
+  - key: icon_star
+    sprite: {fileID: 21300000, guid: c36e74ddf5cd3724ca6c8d05f161776a, type: 3}
+  - key: Art/Sprites/Props/prop_fence_h
+    sprite: {fileID: 21300000, guid: c4716e8967be53d4b89b0021dd4364c6, type: 3}
+  - key: prop_fence_h
+    sprite: {fileID: 21300000, guid: c4716e8967be53d4b89b0021dd4364c6, type: 3}
+  - key: Art/Sprites/Portraits/rob_hype
+    sprite: {fileID: 21300000, guid: c4a97c2468cc1e64a9450490ced1c181, type: 3}
+  - key: rob_hype
+    sprite: {fileID: 21300000, guid: c4a97c2468cc1e64a9450490ced1c181, type: 3}
+  - key: Art/Sprites/UI/ui_button_hover_nine20
+    sprite: {fileID: 21300000, guid: c5223b3a71a77d1448ead26dba3c236e, type: 3}
+  - key: ui_button_hover_nine20
+    sprite: {fileID: 21300000, guid: c5223b3a71a77d1448ead26dba3c236e, type: 3}
+  - key: Art/Sprites/Icons/marker_interact_hand_x4
+    sprite: {fileID: 21300000, guid: c5fafff6987b49d49aaac530003c9b31, type: 3}
+  - key: marker_interact_hand_x4
+    sprite: {fileID: 21300000, guid: c5fafff6987b49d49aaac530003c9b31, type: 3}
+  - key: Art/Sprites/Portraits/seek_angry
+    sprite: {fileID: 21300000, guid: c6c687cd4a1d27945b5f93c125ef4d75, type: 3}
+  - key: seek_angry
+    sprite: {fileID: 21300000, guid: c6c687cd4a1d27945b5f93c125ef4d75, type: 3}
+  - key: Art/Sprites/Items/item_phone
+    sprite: {fileID: 21300000, guid: c72dbfb1fea7d6040b0ed8f42aeb57ff, type: 3}
+  - key: item_phone
+    sprite: {fileID: 21300000, guid: c72dbfb1fea7d6040b0ed8f42aeb57ff, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_neutral
+    sprite: {fileID: 21300000, guid: c837426eec808b24f9e5fd6ede2d6144, type: 3}
+  - key: rowbanic_neutral
+    sprite: {fileID: 21300000, guid: c837426eec808b24f9e5fd6ede2d6144, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_menu_pressed
+    sprite: {fileID: 21300000, guid: cd710e5ff46ebf5459cfcec12ccb8f9a, type: 3}
+  - key: mc_btn_menu_pressed
+    sprite: {fileID: 21300000, guid: cd710e5ff46ebf5459cfcec12ccb8f9a, type: 3}
+  - key: Art/Sprites/UI/ui_next_arrow_s32x32
+    sprite: {fileID: -4067948337661441802, guid: cdaa5d4ce6547234aa84e19d683d9f63, type: 3}
+  - key: Art/Sprites/UI/ui_next_arrow_s32x32/ui_next_arrow_0
+    sprite: {fileID: -4067948337661441802, guid: cdaa5d4ce6547234aa84e19d683d9f63, type: 3}
+  - key: ui_next_arrow_0
+    sprite: {fileID: -4067948337661441802, guid: cdaa5d4ce6547234aa84e19d683d9f63, type: 3}
+  - key: Art/Sprites/UI/ui_next_arrow_s32x32/ui_next_arrow_1
+    sprite: {fileID: 5066039744457041881, guid: cdaa5d4ce6547234aa84e19d683d9f63, type: 3}
+  - key: ui_next_arrow_1
+    sprite: {fileID: 5066039744457041881, guid: cdaa5d4ce6547234aa84e19d683d9f63, type: 3}
+  - key: Art/Sprites/MobileControls/mc_btn_skip
+    sprite: {fileID: 21300000, guid: ce3f068811ce5294497b2b0d32be7011, type: 3}
+  - key: mc_btn_skip
+    sprite: {fileID: 21300000, guid: ce3f068811ce5294497b2b0d32be7011, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_glowup
+    sprite: {fileID: 21300000, guid: d0a62f43b8a091640856acd73c411249, type: 3}
+  - key: rowbanic_glowup
+    sprite: {fileID: 21300000, guid: d0a62f43b8a091640856acd73c411249, type: 3}
+  - key: Art/Sprites/Icons/marker_quest_x4
+    sprite: {fileID: 21300000, guid: d16cbcede99da644fb21761e88bcdbe6, type: 3}
+  - key: marker_quest_x4
+    sprite: {fileID: 21300000, guid: d16cbcede99da644fb21761e88bcdbe6, type: 3}
+  - key: Art/Sprites/Characters/rob_idle
+    sprite: {fileID: 21300000, guid: d381b6146562efc46bcb39fd3e0ab484, type: 3}
+  - key: rob_idle
+    sprite: {fileID: 21300000, guid: d381b6146562efc46bcb39fd3e0ab484, type: 3}
+  - key: Art/Sprites/Items/item_red_tie
+    sprite: {fileID: 21300000, guid: d74d9c0197171bb499de9d598bb251fb, type: 3}
+  - key: item_red_tie
+    sprite: {fileID: 21300000, guid: d74d9c0197171bb499de9d598bb251fb, type: 3}
+  - key: Art/Sprites/Props/prop_sign
+    sprite: {fileID: 21300000, guid: d92014d5cc8c81e40826f309a1f0af1e, type: 3}
+  - key: prop_sign
+    sprite: {fileID: 21300000, guid: d92014d5cc8c81e40826f309a1f0af1e, type: 3}
+  - key: Art/Sprites/Icons/icon_saves_x4
+    sprite: {fileID: 21300000, guid: d99ea30f46e97834e96559692d6bd8b3, type: 3}
+  - key: icon_saves_x4
+    sprite: {fileID: 21300000, guid: d99ea30f46e97834e96559692d6bd8b3, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32
+    sprite: {fileID: 8745971130779251641, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_0
+    sprite: {fileID: 8745971130779251641, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_0
+    sprite: {fileID: 8745971130779251641, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_1
+    sprite: {fileID: -2263513927014924323, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_1
+    sprite: {fileID: -2263513927014924323, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_2
+    sprite: {fileID: -4064809439772236860, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_2
+    sprite: {fileID: -4064809439772236860, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_3
+    sprite: {fileID: -4982228645242250198, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_3
+    sprite: {fileID: -4982228645242250198, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_4
+    sprite: {fileID: -3807122495194447197, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_4
+    sprite: {fileID: -3807122495194447197, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_5
+    sprite: {fileID: -8139360485457222391, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_5
+    sprite: {fileID: -8139360485457222391, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_6
+    sprite: {fileID: 3422007755386747661, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_6
+    sprite: {fileID: 3422007755386747661, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_7
+    sprite: {fileID: -4248240825630066947, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_7
+    sprite: {fileID: -4248240825630066947, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_8
+    sprite: {fileID: 869358027010176008, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_8
+    sprite: {fileID: 869358027010176008, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_9
+    sprite: {fileID: -5878871729129814723, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_9
+    sprite: {fileID: -5878871729129814723, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_10
+    sprite: {fileID: -941308258236950002, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_10
+    sprite: {fileID: -941308258236950002, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_11
+    sprite: {fileID: -2150092165057466475, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_11
+    sprite: {fileID: -2150092165057466475, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_12
+    sprite: {fileID: -3154160866349896815, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_12
+    sprite: {fileID: -3154160866349896815, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_13
+    sprite: {fileID: 7870958622279816712, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_13
+    sprite: {fileID: 7870958622279816712, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_14
+    sprite: {fileID: 2787699014556039724, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_14
+    sprite: {fileID: 2787699014556039724, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Characters/rowbanic_suit_walk_s32x32/rowbanic_suit_walk_15
+    sprite: {fileID: -7708607692273599793, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: rowbanic_suit_walk_15
+    sprite: {fileID: -7708607692273599793, guid: db84b09c1fe4a764688eee1d71b6b8f9, type: 3}
+  - key: Art/Sprites/Items/item_coffee_x4
+    sprite: {fileID: 21300000, guid: dd0896314f506284eb77f4926b70b7f2, type: 3}
+  - key: item_coffee_x4
+    sprite: {fileID: 21300000, guid: dd0896314f506284eb77f4926b70b7f2, type: 3}
+  - key: Art/Sprites/UI/ui_about_button
+    sprite: {fileID: 21300000, guid: ddb59ca3d02e2494d89f4af6583c6778, type: 3}
+  - key: ui_about_button
+    sprite: {fileID: 21300000, guid: ddb59ca3d02e2494d89f4af6583c6778, type: 3}
+  - key: Art/Sprites/Icons/icon_moon
+    sprite: {fileID: 21300000, guid: e02457d8053402c46908dc9ea797ebec, type: 3}
+  - key: icon_moon
+    sprite: {fileID: 21300000, guid: e02457d8053402c46908dc9ea797ebec, type: 3}
+  - key: Art/Sprites/Items/item_crown_x4
+    sprite: {fileID: 21300000, guid: e0b22c77bb3076445933c3544a8743d2, type: 3}
+  - key: item_crown_x4
+    sprite: {fileID: 21300000, guid: e0b22c77bb3076445933c3544a8743d2, type: 3}
+  - key: Art/Backgrounds/Thumbnails/thumb_ch03_confrontation
+    sprite: {fileID: 21300000, guid: e20f14dacf52ff7468a52d564d6397f7, type: 3}
+  - key: thumb_ch03_confrontation
+    sprite: {fileID: 21300000, guid: e20f14dacf52ff7468a52d564d6397f7, type: 3}
+  - key: Art/Sprites/UI/ui_slider_bg_nine8
+    sprite: {fileID: 21300000, guid: e556d4d6485c79d458ec42e6598220c2, type: 3}
+  - key: ui_slider_bg_nine8
+    sprite: {fileID: 21300000, guid: e556d4d6485c79d458ec42e6598220c2, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_smug
+    sprite: {fileID: 21300000, guid: e5eba229201889d45bd2a4a0050b6b39, type: 3}
+  - key: rowbanic_smug
+    sprite: {fileID: 21300000, guid: e5eba229201889d45bd2a4a0050b6b39, type: 3}
+  - key: Art/Backgrounds/bg_ch02_sun_field
+    sprite: {fileID: 21300000, guid: e6638f498385d5c4ba22c4310ce323aa, type: 3}
+  - key: bg_ch02_sun_field
+    sprite: {fileID: 21300000, guid: e6638f498385d5c4ba22c4310ce323aa, type: 3}
+  - key: Art/Sprites/UI/ui_choice_hover_nine16
+    sprite: {fileID: 21300000, guid: e74aa99b96196d44484d327d17752e3f, type: 3}
+  - key: ui_choice_hover_nine16
+    sprite: {fileID: 21300000, guid: e74aa99b96196d44484d327d17752e3f, type: 3}
+  - key: Art/Sprites/Portraits/rob_worried
+    sprite: {fileID: 21300000, guid: e909ae0def7443e448ae2c546133a83d, type: 3}
+  - key: rob_worried
+    sprite: {fileID: 21300000, guid: e909ae0def7443e448ae2c546133a83d, type: 3}
+  - key: Art/Sprites/Icons/icon_saves
+    sprite: {fileID: 21300000, guid: ea940cd362b1990438fd6e144dc8ccb2, type: 3}
+  - key: icon_saves
+    sprite: {fileID: 21300000, guid: ea940cd362b1990438fd6e144dc8ccb2, type: 3}
+  - key: Art/Sprites/Effects/fx_vignette_1920x1080
+    sprite: {fileID: 21300000, guid: ec8aa59cb878667449dc8a62aae8945a, type: 3}
+  - key: fx_vignette_1920x1080
+    sprite: {fileID: 21300000, guid: ec8aa59cb878667449dc8a62aae8945a, type: 3}
+  - key: Art/Sprites/Effects/fx_shadow
+    sprite: {fileID: 21300000, guid: eca5f0dc2a4da5445962117e20448921, type: 3}
+  - key: fx_shadow
+    sprite: {fileID: 21300000, guid: eca5f0dc2a4da5445962117e20448921, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32
+    sprite: {fileID: 3111571158381209663, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_0
+    sprite: {fileID: 3111571158381209663, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_0
+    sprite: {fileID: 3111571158381209663, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_1
+    sprite: {fileID: -966527844294412710, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_1
+    sprite: {fileID: -966527844294412710, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_2
+    sprite: {fileID: -3297841187187631435, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_2
+    sprite: {fileID: -3297841187187631435, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_3
+    sprite: {fileID: -5857933446570200596, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_3
+    sprite: {fileID: -5857933446570200596, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_4
+    sprite: {fileID: 2272318401203529421, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_4
+    sprite: {fileID: 2272318401203529421, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_5
+    sprite: {fileID: -385148062205608269, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_5
+    sprite: {fileID: -385148062205608269, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_6
+    sprite: {fileID: 1097606275352456416, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_6
+    sprite: {fileID: 1097606275352456416, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_7
+    sprite: {fileID: -763478625609902913, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_7
+    sprite: {fileID: -763478625609902913, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_8
+    sprite: {fileID: -2258505660760190693, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_8
+    sprite: {fileID: -2258505660760190693, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_9
+    sprite: {fileID: -4104015614213353105, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_9
+    sprite: {fileID: -4104015614213353105, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_10
+    sprite: {fileID: 6585046726493512400, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_10
+    sprite: {fileID: 6585046726493512400, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_11
+    sprite: {fileID: 2349331977189216795, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_11
+    sprite: {fileID: 2349331977189216795, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_12
+    sprite: {fileID: 4188063433668917297, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_12
+    sprite: {fileID: 4188063433668917297, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_13
+    sprite: {fileID: -6499433335961320221, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_13
+    sprite: {fileID: -6499433335961320221, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_14
+    sprite: {fileID: -8700291237729439081, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_14
+    sprite: {fileID: -8700291237729439081, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Sprites/Characters/rob_walk_s32x32/rob_walk_15
+    sprite: {fileID: 7512541525458071835, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: rob_walk_15
+    sprite: {fileID: 7512541525458071835, guid: ed6f9165e7ac64842b5da4eaa26d96f6, type: 3}
+  - key: Art/Backgrounds/Parallax/par_clouds
+    sprite: {fileID: 21300000, guid: ee2e8e31bf1c9314289019958c198c47, type: 3}
+  - key: par_clouds
+    sprite: {fileID: 21300000, guid: ee2e8e31bf1c9314289019958c198c47, type: 3}
+  - key: Art/Sprites/Characters/seek_idle_s64x64
+    sprite: {fileID: 1700254283137389922, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: Art/Sprites/Characters/seek_idle_s64x64/seek_idle_0
+    sprite: {fileID: 1700254283137389922, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: seek_idle_0
+    sprite: {fileID: 1700254283137389922, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: Art/Sprites/Characters/seek_idle_s64x64/seek_idle_1
+    sprite: {fileID: -6044214559181815773, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: seek_idle_1
+    sprite: {fileID: -6044214559181815773, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: Art/Sprites/Characters/seek_idle_s64x64/seek_idle_2
+    sprite: {fileID: -4785120066584545334, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: seek_idle_2
+    sprite: {fileID: -4785120066584545334, guid: ef7607ba834067c46808c1bb000437bf, type: 3}
+  - key: Art/Sprites/Icons/icon_about_x4
+    sprite: {fileID: 21300000, guid: efe60714430c839459d97a1770984edc, type: 3}
+  - key: icon_about_x4
+    sprite: {fileID: 21300000, guid: efe60714430c839459d97a1770984edc, type: 3}
+  - key: Art/Sprites/Characters/chat_pink_idle
+    sprite: {fileID: 21300000, guid: f01c6c2f064f8cf43b4625fdcb228e9b, type: 3}
+  - key: chat_pink_idle
+    sprite: {fileID: 21300000, guid: f01c6c2f064f8cf43b4625fdcb228e9b, type: 3}
+  - key: Art/Sprites/Props/prop_house
+    sprite: {fileID: 21300000, guid: f049fab648cf1a44188e3af3a88a3a49, type: 3}
+  - key: prop_house
+    sprite: {fileID: 21300000, guid: f049fab648cf1a44188e3af3a88a3a49, type: 3}
+  - key: Art/Sprites/MobileControls/mc_stick_base
+    sprite: {fileID: 21300000, guid: f27d35107476f8e4c8b92233d5fbd510, type: 3}
+  - key: mc_stick_base
+    sprite: {fileID: 21300000, guid: f27d35107476f8e4c8b92233d5fbd510, type: 3}
+  - key: Art/Sprites/UI/ui_button_pressed_nine20
+    sprite: {fileID: 21300000, guid: f3ef7fb14ede0674ca186e27b8e42092, type: 3}
+  - key: ui_button_pressed_nine20
+    sprite: {fileID: 21300000, guid: f3ef7fb14ede0674ca186e27b8e42092, type: 3}
+  - key: Art/Sprites/UI/ui_objective_banner_nine14
+    sprite: {fileID: 21300000, guid: f484cccc04fa4ba4caaa04e8459abda8, type: 3}
+  - key: ui_objective_banner_nine14
+    sprite: {fileID: 21300000, guid: f484cccc04fa4ba4caaa04e8459abda8, type: 3}
+  - key: Art/Sprites/UI/ui_bar_hype_nine10
+    sprite: {fileID: 21300000, guid: f701f40714b8dc6459a409116bbc8374, type: 3}
+  - key: ui_bar_hype_nine10
+    sprite: {fileID: 21300000, guid: f701f40714b8dc6459a409116bbc8374, type: 3}
+  - key: Art/Sprites/Items/item_save_crystal_x4
+    sprite: {fileID: 21300000, guid: fb8288ee1bf658b4d94d4eb0e5dd9856, type: 3}
+  - key: item_save_crystal_x4
+    sprite: {fileID: 21300000, guid: fb8288ee1bf658b4d94d4eb0e5dd9856, type: 3}
+  - key: Art/Sprites/Portraits/rowbanic_confused
+    sprite: {fileID: 21300000, guid: fbd1a8409fdea9c4f971f8f2b5f39d5c, type: 3}
+  - key: rowbanic_confused
+    sprite: {fileID: 21300000, guid: fbd1a8409fdea9c4f971f8f2b5f39d5c, type: 3}
+  - key: Art/Sprites/UI/ui_panel_nine16
+    sprite: {fileID: 21300000, guid: ffc87d1b3f92d06489b136bee80cf5c7, type: 3}
+  - key: ui_panel_nine16
+    sprite: {fileID: 21300000, guid: ffc87d1b3f92d06489b136bee80cf5c7, type: 3}

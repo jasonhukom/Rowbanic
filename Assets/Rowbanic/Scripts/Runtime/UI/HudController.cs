@@ -151,9 +151,11 @@ namespace Rowbanic.UI
             if (GameServices.Story != null)
             {
                 GameServices.Story.OnChapterStarted -= HandleChapterChanged;
+                GameServices.Story.OnObjectiveAdded -= HandleObjectiveChanged;
                 GameServices.Story.OnObjectiveCompleted -= HandleObjectiveChanged;
                 GameServices.Story.OnFlagChanged -= HandleFlagChanged;
                 GameServices.Story.OnInventoryChanged -= HandleInventoryChanged;
+                GameServices.Story.OnStatChanged -= HandleStatChanged;
             }
 
             _detector = detector;
@@ -174,9 +176,11 @@ namespace Rowbanic.UI
             if (GameServices.Story != null)
             {
                 GameServices.Story.OnChapterStarted += HandleChapterChanged;
+                GameServices.Story.OnObjectiveAdded += HandleObjectiveChanged;
                 GameServices.Story.OnObjectiveCompleted += HandleObjectiveChanged;
                 GameServices.Story.OnFlagChanged += HandleFlagChanged;
                 GameServices.Story.OnInventoryChanged += HandleInventoryChanged;
+                GameServices.Story.OnStatChanged += HandleStatChanged;
             }
 
             if (GameServices.Platform != null)
@@ -197,9 +201,11 @@ namespace Rowbanic.UI
             if (GameServices.Story != null)
             {
                 GameServices.Story.OnChapterStarted -= HandleChapterChanged;
+                GameServices.Story.OnObjectiveAdded -= HandleObjectiveChanged;
                 GameServices.Story.OnObjectiveCompleted -= HandleObjectiveChanged;
                 GameServices.Story.OnFlagChanged -= HandleFlagChanged;
                 GameServices.Story.OnInventoryChanged -= HandleInventoryChanged;
+                GameServices.Story.OnStatChanged -= HandleStatChanged;
             }
 
             if (GameServices.Platform != null)
@@ -363,20 +369,18 @@ namespace Rowbanic.UI
         private void HandleObjectiveChanged(string _) => RefreshQuestTracker();
         private void HandleFlagChanged(string _, bool __) => RefreshQuestTracker();
         private void HandleInventoryChanged(string _, int __) => RefreshInventoryTracker();
+        private void HandleStatChanged(string _, int __) => RefreshInventoryTracker();
 
         private void RefreshInventoryTracker()
         {
             if (_inventoryText == null || _inventoryPanel == null || GameServices.Story == null)
                 return;
 
-            int total = GameServices.Story.GetTotalInventoryCount();
-            if (total <= 0)
-            {
-                _inventoryText.text = "Satchel: Empty — press [E] near sparkling materials";
-                return;
-            }
-
             var parts = new System.Collections.Generic.List<string>();
+            foreach (System.Collections.Generic.KeyValuePair<string, int> stat in GameServices.Story.Progress.Stats)
+                parts.Add($"{stat.Key.ToUpperInvariant()}: {stat.Value}");
+
+            int total = GameServices.Story.GetTotalInventoryCount();
             foreach (System.Collections.Generic.KeyValuePair<string, int> pair in GameServices.Story.Progress.InventoryCounts)
             {
                 if (pair.Value <= 0)
@@ -386,7 +390,15 @@ namespace Rowbanic.UI
                 parts.Add($"{label}: {pair.Value}");
             }
 
-            _inventoryText.text = $"Satchel ({total}): {string.Join("  •  ", parts)}";
+            if (parts.Count == 0)
+            {
+                _inventoryText.text = "Satchel: Empty — press [E] near interactive objects";
+                return;
+            }
+
+            _inventoryText.text = total > 0
+                ? string.Join("  •  ", parts)
+                : $"{string.Join("  •  ", parts)}  •  Satchel: Empty";
         }
 
         private void RefreshQuestTracker()

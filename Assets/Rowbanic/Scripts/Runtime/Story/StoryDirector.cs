@@ -29,8 +29,10 @@ namespace Rowbanic.Story
         public event Action<StoryChapterData> OnChapterStarted;
         public event Action<StoryChapterData> OnChapterCompleted;
         public event Action<string, bool> OnFlagChanged;
+        public event Action<string> OnObjectiveAdded;
         public event Action<string> OnObjectiveCompleted;
         public event Action<string, int> OnInventoryChanged;
+        public event Action<string, int> OnStatChanged;
 
         public void LoadChaptersFromResources()
         {
@@ -62,6 +64,8 @@ namespace Rowbanic.Story
                 throw new ArgumentException("Chapter must have a non-empty chapterId.", nameof(chapter));
 
             chapter.objectives ??= new List<StoryObjectiveData>();
+            chapter.flagDefaultsList ??= new List<StoryFlagDefaultEntry>();
+            chapter.statDefaultsList ??= new List<StoryStatDefaultEntry>();
             _chaptersById[chapter.chapterId] = chapter;
 
             _orderedChapters.RemoveAll(c => c.chapterId == chapter.chapterId);
@@ -110,6 +114,25 @@ namespace Rowbanic.Story
             }
 
             Progress.ActiveChapterId = chapter.chapterId;
+
+            if (chapter.flagDefaultsList != null)
+            {
+                foreach (StoryFlagDefaultEntry entry in chapter.flagDefaultsList)
+                {
+                    if (!string.IsNullOrWhiteSpace(entry.key) && !Progress.Flags.ContainsKey(entry.key))
+                        Progress.Flags[entry.key] = entry.value;
+                }
+            }
+
+            if (chapter.statDefaultsList != null)
+            {
+                foreach (StoryStatDefaultEntry entry in chapter.statDefaultsList)
+                {
+                    if (!string.IsNullOrWhiteSpace(entry.key) && !Progress.Stats.ContainsKey(entry.key))
+                        Progress.Stats[entry.key] = entry.value;
+                }
+            }
+
             OnChapterStarted?.Invoke(chapter);
             return true;
         }
@@ -148,16 +171,59 @@ namespace Rowbanic.Story
                 SyncObjectivesForFlag(flagKey);
         }
 
+        public bool AddObjective(string objectiveId)
+        {
+            if (string.IsNullOrWhiteSpace(objectiveId))
+                return false;
+
+            if (Progress.CompletedObjectiveIds.Contains(objectiveId))
+                return false;
+
+            if (!Progress.ActiveObjectiveOrder.Contains(objectiveId))
+                Progress.ActiveObjectiveOrder.Add(objectiveId);
+
+            OnObjectiveAdded?.Invoke(objectiveId);
+            return true;
+        }
+
         public bool CompleteObjective(string objectiveId)
         {
             if (string.IsNullOrWhiteSpace(objectiveId))
                 return false;
 
+            Progress.ActiveObjectiveOrder.Remove(objectiveId);
             if (!Progress.CompletedObjectiveIds.Add(objectiveId))
                 return false;
 
             OnObjectiveCompleted?.Invoke(objectiveId);
             return true;
+        }
+
+        public int GetStat(string statKey, int defaultValue = 0)
+        {
+            if (string.IsNullOrWhiteSpace(statKey))
+                return defaultValue;
+
+            return Progress.Stats.TryGetValue(statKey, out int val) ? val : defaultValue;
+        }
+
+        public void SetStat(string statKey, int value)
+        {
+            if (string.IsNullOrWhiteSpace(statKey))
+                return;
+
+            Progress.Stats[statKey] = value;
+            OnStatChanged?.Invoke(statKey, value);
+        }
+
+        public int AddStat(string statKey, int delta)
+        {
+            if (string.IsNullOrWhiteSpace(statKey))
+                return 0;
+
+            int next = GetStat(statKey) + delta;
+            SetStat(statKey, next);
+            return next;
         }
 
         public bool IsObjectiveComplete(string objectiveId) =>
@@ -219,6 +285,18 @@ namespace Rowbanic.Story
             if (active == null || active.objectives == null)
                 return null;
 
+            for (int i = Progress.ActiveObjectiveOrder.Count - 1; i >= 0; i--)
+            {
+                string id = Progress.ActiveObjectiveOrder[i];
+                if (IsObjectiveComplete(id))
+                    continue;
+
+                StoryObjectiveData match = active.objectives.FirstOrDefault(o =>
+                    string.Equals(o.objectiveId, id, StringComparison.Ordinal));
+                if (match != null)
+                    return match;
+            }
+
             return active.objectives.FirstOrDefault(obj => !IsObjectiveComplete(obj.objectiveId));
         }
 
@@ -257,6 +335,15 @@ namespace Rowbanic.Story
             }
 
             data.collectedWorldObjectIds.AddRange(Progress.CollectedWorldObjectIds);
+
+            foreach (KeyValuePair<string, int> pair in Progress.Stats)
+            {
+                data.stats.Add(new StoryStatEntry
+                {
+                    key = pair.Key,
+                    value = pair.Value
+                });
+            }
 
             return data;
         }
@@ -315,6 +402,15 @@ namespace Rowbanic.Story
                 {
                     if (!string.IsNullOrWhiteSpace(worldId))
                         Progress.CollectedWorldObjectIds.Add(worldId);
+                }
+            }
+
+            if (saveData.stats != null)
+            {
+                foreach (StoryStatEntry stat in saveData.stats)
+                {
+                    if (!string.IsNullOrWhiteSpace(stat.key))
+                        Progress.Stats[stat.key] = stat.value;
                 }
             }
         }

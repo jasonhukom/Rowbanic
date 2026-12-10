@@ -1,5 +1,6 @@
 using System;
 using Rowbanic.Core;
+using Rowbanic.PackTools;
 using Rowbanic.Story;
 using UnityEngine;
 
@@ -55,6 +56,23 @@ namespace Rowbanic.Gameplay
 
         public bool IsUnlocked()
         {
+            RowbanicStoryBinding binding = GetComponent<RowbanicStoryBinding>();
+            if (binding != null)
+            {
+                if (binding.requireFlags == null || binding.requireFlags.Length == 0)
+                    return true;
+
+                if (GameServices.Story == null)
+                    return false;
+
+                foreach (string flag in binding.requireFlags)
+                {
+                    if (!string.IsNullOrWhiteSpace(flag) && !GameServices.Story.HasFlag(flag))
+                        return false;
+                }
+                return true;
+            }
+
             if (string.IsNullOrWhiteSpace(requiredStoryFlag))
                 return true;
 

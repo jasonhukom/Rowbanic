@@ -29,6 +29,7 @@ namespace Rowbanic.Gameplay
         private Vector2 _moveInput;
         private bool _isSprinting;
         private bool _hasAnimatorController;
+        private bool _usesPackDirectionalAnimator;
 
         public Vector2 FacingDirection { get; private set; } = Vector2.down;
 
@@ -48,17 +49,22 @@ namespace Rowbanic.Gameplay
 
             _hasAnimatorController = animator != null && animator.runtimeAnimatorController != null;
 
-            if (spriteRenderer != null && GetComponent<YSortRenderer>() == null)
+            if (spriteRenderer != null && GetComponent<YSortRenderer>() == null && GetComponent("YSortSprite") == null)
             {
                 YSortRenderer ySort = gameObject.AddComponent<YSortRenderer>();
                 float footOffset = RowbanicCharacterSelection.UsesAnimatedSheet ? -0.90f : -0.85f;
                 ySort.Configure(spriteRenderer, footOffset, 0, isStatic: false);
             }
 
+            MonoBehaviour packAnim = GetComponent("SimpleDirectionalSpriteAnimator") as MonoBehaviour;
+            _usesPackDirectionalAnimator = packAnim != null && RowbanicCharacterSelection.Current == RowbanicCharacterVariant.Default;
+            if (packAnim != null && !_usesPackDirectionalAnimator)
+                packAnim.enabled = false;
+
             if (spriteAnimator == null)
                 spriteAnimator = GetComponentInChildren<RowbanicSpriteAnimator>();
 
-            if (RowbanicCharacterSelection.UsesAnimatedSheet)
+            if (!_usesPackDirectionalAnimator && RowbanicCharacterSelection.UsesAnimatedSheet)
             {
                 if (spriteAnimator == null && spriteRenderer != null && !_hasAnimatorController)
                     spriteAnimator = gameObject.AddComponent<RowbanicSpriteAnimator>();
@@ -70,7 +76,7 @@ namespace Rowbanic.Gameplay
                     spriteAnimator.Play("idle", 6f, loop: true);
                 }
             }
-            else
+            else if (!_usesPackDirectionalAnimator)
             {
                 if (spriteAnimator != null)
                     spriteAnimator.enabled = false;
@@ -143,10 +149,10 @@ namespace Rowbanic.Gameplay
 
         private void UpdateVisuals(Vector2 move)
         {
-            if (spriteRenderer != null && Mathf.Abs(move.x) > 0.05f)
+            if (!_usesPackDirectionalAnimator && spriteRenderer != null && Mathf.Abs(move.x) > 0.05f)
                 spriteRenderer.flipX = move.x < 0f;
 
-            if (spriteAnimator != null && spriteAnimator.enabled && RowbanicCharacterSelection.UsesAnimatedSheet)
+            if (!_usesPackDirectionalAnimator && spriteAnimator != null && spriteAnimator.enabled && RowbanicCharacterSelection.UsesAnimatedSheet)
             {
                 GameState state = GameServices.Bootstrapper != null
                     ? GameServices.Bootstrapper.CurrentState

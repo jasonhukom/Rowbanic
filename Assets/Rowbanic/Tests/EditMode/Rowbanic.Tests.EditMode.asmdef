@@ -3,6 +3,7 @@
     "rootNamespace": "Rowbanic.Tests",
     "references": [
         "Rowbanic.Runtime",
+        "Rowbanic.PackTools.Runtime",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
         "Unity.InputSystem",
