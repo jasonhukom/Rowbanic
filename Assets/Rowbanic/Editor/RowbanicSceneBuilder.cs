@@ -11,6 +11,8 @@ using UnityEngine.InputSystem.OnScreen;
 using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 using UnityEngine.UI;
+using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
 
 namespace Rowbanic.PackTools.Editor
 {
@@ -37,8 +39,8 @@ namespace Rowbanic.PackTools.Editor
 
         // ---- on-screen control bindings: keep in sync with InputSystem_Actions.inputactions ----
         const string StickPath = "<Gamepad>/leftStick";
-        const string InteractPath = "<Gamepad>/buttonSouth";
-        const string SkipPath = "<Gamepad>/buttonEast";
+        const string InteractPath = "<Gamepad>/buttonNorth";
+        const string SkipPath = "<Gamepad>/buttonWest";
         const string PausePath = "<Gamepad>/start";
 
         const float CameraOrthoSize = 8.4375f;   // 1080 / (2 * 32 PPU) * 2x zoom
@@ -80,7 +82,9 @@ namespace Rowbanic.PackTools.Editor
                 }
             }
             finally { EditorUtility.ClearProgressBar(); }
+            ConfigureTransparencySort();
             AddToBuildSettings(built);
+            AssetDatabase.SaveAssets();
             PrintReport(built.Count);
         }
 
@@ -93,7 +97,7 @@ namespace Rowbanic.PackTools.Editor
             if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
             report.Clear(); spriteCache.Clear();
             var p = BuildFromFile(path);
-            if (p != null) AddToBuildSettings(new List<string> { p });
+            if (p != null) { AddToBuildSettings(new List<string> { p }); AssetDatabase.SaveAssets(); }
             PrintReport(p != null ? 1 : 0);
         }
 
@@ -249,18 +253,24 @@ namespace Rowbanic.PackTools.Editor
             var anim = go.AddComponent<SimpleDirectionalSpriteAnimator>(); anim.sheet = sheet; anim.body = rb;
 
             var ctl = Reflect.AddByName(go, "TopDownPlayerController2D", report);
-            Reflect.Set(ctl, PlayerSpeed, "moveSpeed", "speed", "walkSpeed", "maxSpeed");
+            if (!Reflect.Set(ctl, PlayerSpeed, "moveSpeed", "speed", "walkSpeed", "maxSpeed"))
+                report.Add("Player: could not assign moveSpeed on TopDownPlayerController2D");
             var det = Reflect.AddByName(go, "InteractionDetector2D", report);
-            Reflect.Set(det, 1.1f, "radius", "interactRadius", "detectionRadius", "range", "interactionRadius");
+            if (!Reflect.Set(det, 1.6f, "detectionRadius", "radius", "interactRadius", "range", "interactionRadius"))
+                report.Add("Player: could not assign detectionRadius on InteractionDetector2D");
 
-            // optional: wire a project IGameInputSource implementation into the controller
-            var input = Reflect.FindInputSource();
-            if (input != null)
+            // IGameInputSource is provided via GameServices.Input by GameBootstrapper in this project;
+            // only warn if neither a MonoBehaviour input source nor any IGameInputSource implementation exists.
+            var inputComp = Reflect.FindInputSource();
+            if (inputComp != null)
             {
-                var comp = go.GetComponent(input) ?? go.AddComponent(input);
+                var comp = go.GetComponent(inputComp) ?? go.AddComponent(inputComp);
                 Reflect.SetObject(ctl, new UnityEngine.Object[] { comp, comp.gameObject }, "inputSource", "input", "gameInput", "inputProvider");
             }
-            else report.Add("No IGameInputSource implementation found; TopDownPlayerController2D input not wired");
+            else if (!Reflect.HasAnyInputSourceImplementation())
+            {
+                report.Add("No IGameInputSource implementation found; TopDownPlayerController2D input not wired");
+            }
             return go;
         }
 
@@ -270,8 +280,10 @@ namespace Rowbanic.PackTools.Editor
             var cam = go.GetComponent<Camera>(); cam.orthographic = true; cam.orthographicSize = CameraOrthoSize; cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.black;
             go.transform.position = new Vector3(target.position.x, target.position.y, -10);
             var follow = Reflect.AddByName(go, "CameraFollow2D", report);
-            Reflect.SetObject(follow, new UnityEngine.Object[] { target, target.gameObject }, "target", "followTarget", "player");
-            Reflect.Set(follow, true, "useBounds", "clampToBounds", "clamp", "limitToBounds");
+            if (!Reflect.SetObject(follow, new UnityEngine.Object[] { target, target.gameObject }, "target", "followTarget", "player"))
+                report.Add("Camera: could not set target on CameraFollow2D");
+            Reflect.Set(follow, true, "clampToBounds", "useBounds", "clamp", "limitToBounds");
+            Reflect.Set(follow, true, "clampViewportExtents");
             Reflect.Set(follow, new Vector2(0, 0), "minBounds", "boundsMin", "worldMin", "min");
             Reflect.Set(follow, new Vector2(mapW, mapH), "maxBounds", "boundsMax", "worldMax", "max");
             return cam;
@@ -292,15 +304,15 @@ namespace Rowbanic.PackTools.Editor
             }
             else report.Add("NPC sprite sheet missing: " + (ch != null ? ch.spriteSheet : n.characterId));
             go.AddComponent<YSortSprite>().isStatic = true;
-            if (n.solid) { var box = go.AddComponent<BoxCollider2D>(); box.size = new Vector2(0.7f, 0.4f); box.offset = new Vector2(0, 0.2f); }
+            var box = go.AddComponent<BoxCollider2D>();
+            if (n.solid) { box.size = new Vector2(0.7f, 0.4f); box.offset = new Vector2(0, 0.2f); }
+            else { box.isTrigger = true; box.size = new Vector2(0.9f, 0.9f); box.offset = new Vector2(0, 0.45f); }
 
             var npc = Reflect.AddByName(go, "StoryNpcInteractable", report);
-            Reflect.Set(npc, n.id, "npcId", "id", "characterId", "speakerId");
-            Reflect.Set(npc, ch != null ? ch.displayName : n.id, "displayName", "npcName", "speakerName");
-            Reflect.Set(npc, n.startNode, "startNodeId", "dialogueNodeId", "startNode", "nodeId", "dialogueId");
-            Reflect.Set(npc, ch != null ? ch.portraitPrefix : "", "portraitPrefix");
-            Reflect.Set(npc, n.requireFlags ?? new string[0], "requiredFlags", "requireFlags");
-            Reflect.Set(npc, n.hideIfFlags ?? new string[0], "hideIfFlags", "blockedFlags", "hiddenIfFlags");
+            Reflect.Set(npc, ch != null ? ch.displayName : n.id, "npcDisplayName", "displayName", "npcName", "speakerName");
+            Reflect.Set(npc, "pack_" + def.chapterId, "dialogueSequenceId", "sequenceId");
+            Reflect.Set(npc, n.startNode ?? "", "entryLineId", "startNodeId", "dialogueNodeId", "startNode", "nodeId", "dialogueId");
+            Reflect.Set(npc, "Talk to", "interactVerb");
 
             var b = go.AddComponent<RowbanicStoryBinding>();
             b.kind = BindingKind.Npc; b.id = n.id; b.characterId = n.characterId; b.startNode = n.startNode;
@@ -313,13 +325,11 @@ namespace Rowbanic.PackTools.Editor
             var go = new GameObject("Zone_" + z.id); go.transform.SetParent(parent); go.transform.position = new Vector3(z.x, z.y, 0);
             var box = go.AddComponent<BoxCollider2D>(); box.isTrigger = true; box.size = new Vector2(z.w, z.h);
             var zone = Reflect.AddByName(go, "StoryTriggerZone2D", report);
-            Reflect.Set(zone, z.id, "zoneId", "id");
-            Reflect.Set(zone, z.startNode, "startNodeId", "dialogueNodeId", "startNode", "nodeId");
-            Reflect.Set(zone, z.once, "once", "triggerOnce", "oneShot", "fireOnce");
-            Reflect.Set(zone, z.autoStart, "autoStart", "autoTrigger", "triggerOnEnter");
-            Reflect.Set(zone, z.requireFlags ?? new string[0], "requiredFlags", "requireFlags");
-            Reflect.Set(zone, z.hideIfFlags ?? new string[0], "hideIfFlags", "blockedFlags");
-            Reflect.Set(zone, z.onEnterSetFlags ?? new string[0], "setFlagsOnEnter", "onEnterSetFlags", "flagsToSet");
+            Reflect.Set(zone, z.startNode ?? "", "dialogueSequenceId", "startNodeId", "dialogueNodeId", "startNode", "nodeId");
+            Reflect.Set(zone, z.once, "triggerOnlyOnce", "once", "triggerOnce", "oneShot", "fireOnce");
+            Reflect.Set(zone, z.once ? ("zone_fired_" + z.id) : "", "triggerOnceFlag");
+            Reflect.Set(zone, (z.onEnterSetFlags != null && z.onEnterSetFlags.Length > 0) ? z.onEnterSetFlags[0] : "", "setFlagOnEnter");
+            Reflect.Set(zone, (z.requireFlags != null && z.requireFlags.Length > 0) ? z.requireFlags[0] : "", "requiredStoryFlag");
             var b = go.AddComponent<RowbanicStoryBinding>();
             b.kind = BindingKind.TriggerZone; b.id = z.id; b.startNode = z.startNode; b.once = z.once; b.autoStart = z.autoStart;
             b.requireFlags = z.requireFlags ?? new string[0]; b.hideIfFlags = z.hideIfFlags ?? new string[0]; b.onEnterSetFlags = z.onEnterSetFlags ?? new string[0];
@@ -334,31 +344,26 @@ namespace Rowbanic.PackTools.Editor
             go.AddComponent<YSortSprite>().isStatic = true;
             var box = go.AddComponent<BoxCollider2D>(); box.isTrigger = true; box.size = new Vector2(1.6f, 1.6f);
             var portal = Reflect.AddByName(go, "ChapterExitPortal", report);
-            Reflect.Set(portal, e.nextChapterId ?? "", "nextChapterId", "targetChapterId", "destinationChapterId", "chapterId");
-            Reflect.Set(portal, e.requireFlags ?? new string[0], "requiredFlags", "requireFlags");
+            Reflect.Set(portal, string.IsNullOrEmpty(e.nextChapterId) ? "Finish Chapter" : "Continue", "portalName");
+            Reflect.Set(portal, (e.requireFlags != null && e.requireFlags.Length > 0) ? e.requireFlags[0] : "", "requiredStoryFlag");
             var b = go.AddComponent<RowbanicStoryBinding>();
             b.kind = BindingKind.ChapterExit; b.id = e.id; b.nextChapterId = e.nextChapterId; b.requireFlags = e.requireFlags ?? new string[0];
         }
 
-        // ------------------------------------------------------- systems (StoryDirector, DialogueRunner)
+        // ------------------------------------------------------- systems (GameBootstrapper + PackChapterSceneController)
         static void BuildSystems(ChapterDef def, GameObject player)
         {
             var go = new GameObject("Systems");
-            foreach (var typeName in new[] { "StoryDirector", "DialogueRunner" })
+            var boot = Reflect.AddByName(go, "GameBootstrapper", report);
+            var inputAsset = AssetDatabase.LoadAssetAtPath<InputActionAsset>("Assets/InputSystem_Actions.inputactions");
+            if (boot != null && inputAsset != null)
+                Reflect.SetObject(boot, new UnityEngine.Object[] { inputAsset }, "inputActionsOverride");
+
+            var controller = Reflect.AddByName(go, "PackChapterSceneController", report);
+            if (controller != null)
             {
-                var prefab = FindPrefab(typeName);
-                Component comp = null;
-                if (prefab != null)
-                {
-                    var inst = (GameObject)PrefabUtility.InstantiatePrefab(prefab); inst.transform.SetParent(go.transform);
-                    var t = Reflect.FindType(typeName); comp = t != null ? inst.GetComponentInChildren(t) : null;
-                }
-                else comp = Reflect.AddByName(go, typeName, report);
-                if (typeName == "StoryDirector")
-                {
-                    Reflect.Set(comp, def.chapterId, "chapterId", "startChapterId", "currentChapterId", "initialChapterId");
-                    Reflect.Set(comp, def.startNode ?? "", "startNodeId", "startNode");
-                }
+                Reflect.Set(controller, def.chapterId ?? "", "chapterId");
+                Reflect.Set(controller, def.background ?? "", "fallbackBackgroundKey");
             }
         }
 
@@ -397,23 +402,31 @@ namespace Rowbanic.PackTools.Editor
         static void BuildMobileControls(Transform parent)
         {
             var root = new GameObject("MobileControls", typeof(RectTransform)); root.transform.SetParent(parent, false); Stretch((RectTransform)root.transform);
-            var overlay = Reflect.AddByName(root, "MobileControlsOverlay", null);
-            Reflect.Set(overlay, true, "alwaysShow", "AlwaysShow", "forceShow");
+            var overlay = Reflect.AddByName(root, "MobileControlsOverlay", report);
 
             string mc = ArtDir + "/Sprites/MobileControls/";
             var baseImg = MakeImage("StickBase", root.transform, mc + "mc_stick_base.png", new Vector2(0, 0), new Vector2(260, 260), new Vector2(256, 256));
             var knob = MakeImage("StickKnob", baseImg.transform, mc + "mc_stick_knob.png", new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(112, 112), true);
             var stick = knob.gameObject.AddComponent<OnScreenStick>(); stick.controlPath = StickPath; stick.movementRange = 80f;
 
-            MakeButton("InteractButton", root.transform, mc + "mc_btn_interact.png", new Vector2(1, 0), new Vector2(-220, 240), InteractPath);
-            MakeButton("SkipButton", root.transform, mc + "mc_btn_skip.png", new Vector2(1, 0), new Vector2(-420, 150), SkipPath);
+            var interactBtn = MakeButton("InteractButton", root.transform, mc + "mc_btn_interact.png", new Vector2(1, 0), new Vector2(-220, 240), InteractPath);
+            var skipBtn = MakeButton("SkipButton", root.transform, mc + "mc_btn_skip.png", new Vector2(1, 0), new Vector2(-420, 150), SkipPath);
             MakeButton("PauseButton", root.transform, mc + "mc_btn_menu.png", new Vector2(1, 1), new Vector2(-110, -110), PausePath, 120);
+
+            if (overlay != null)
+            {
+                Reflect.SetObject(overlay, new UnityEngine.Object[] { root }, "controlsContainer");
+                Reflect.SetObject(overlay, new UnityEngine.Object[] { stick }, "virtualStick");
+                Reflect.SetObject(overlay, new UnityEngine.Object[] { interactBtn }, "interactButton");
+                Reflect.SetObject(overlay, new UnityEngine.Object[] { skipBtn }, "attackButton");
+            }
         }
 
-        static void MakeButton(string name, Transform parent, string sprite, Vector2 anchor, Vector2 pos, string controlPath, float size = 160)
+        static OnScreenButton MakeButton(string name, Transform parent, string sprite, Vector2 anchor, Vector2 pos, string controlPath, float size = 160)
         {
             var img = MakeImage(name, parent, sprite, anchor, pos, new Vector2(size, size));
             var b = img.gameObject.AddComponent<OnScreenButton>(); b.controlPath = controlPath;
+            return b;
         }
 
         static Image MakeImage(string name, Transform parent, string spritePath, Vector2 anchor, Vector2 pos, Vector2 size, bool centerPivot = true)
@@ -454,9 +467,33 @@ namespace Rowbanic.PackTools.Editor
 
         static void AddToBuildSettings(List<string> scenePaths)
         {
-            var list = EditorBuildSettings.scenes.ToList();
-            foreach (var p in scenePaths) if (list.All(s => s.path != p)) list.Add(new EditorBuildSettingsScene(p, true));
-            EditorBuildSettings.scenes = list.ToArray();
+            var pathSet = new HashSet<string>(scenePaths, StringComparer.OrdinalIgnoreCase);
+            var preserved = EditorBuildSettings.scenes
+                .Where(s => !pathSet.Contains(s.path))
+                .ToList();
+
+            foreach (var p in scenePaths)
+                preserved.Add(new EditorBuildSettingsScene(p, true));
+
+            EditorBuildSettings.scenes = preserved.ToArray();
+        }
+
+        public static void ConfigureTransparencySort()
+        {
+            GraphicsSettings.transparencySortMode = TransparencySortMode.CustomAxis;
+            GraphicsSettings.transparencySortAxis = new Vector3(0f, 1f, 0f);
+
+            var r2d = AssetDatabase.LoadAssetAtPath<ScriptableObject>("Assets/Settings/Renderer2D.asset");
+            if (r2d != null)
+            {
+                var so = new SerializedObject(r2d);
+                var modeProp = so.FindProperty("m_TransparencySortMode");
+                var axisProp = so.FindProperty("m_TransparencySortAxis");
+                if (modeProp != null) modeProp.intValue = (int)TransparencySortMode.CustomAxis;
+                if (axisProp != null) axisProp.vector3Value = new Vector3(0f, 1f, 0f);
+                so.ApplyModifiedPropertiesWithoutUndo();
+                EditorUtility.SetDirty(r2d);
+            }
         }
     }
 
@@ -477,6 +514,13 @@ namespace Rowbanic.PackTools.Editor
         }
 
         public static Type FindType(string name) => Types().FirstOrDefault(t => t.Name == name && typeof(Component).IsAssignableFrom(t) && !t.IsAbstract);
+
+        public static bool HasAnyInputSourceImplementation()
+        {
+            var iface = Types().FirstOrDefault(t => t.IsInterface && t.Name == "IGameInputSource");
+            if (iface == null) return false;
+            return Types().Any(t => !t.IsAbstract && !t.IsInterface && iface.IsAssignableFrom(t));
+        }
 
         public static Type FindInputSource()
         {
