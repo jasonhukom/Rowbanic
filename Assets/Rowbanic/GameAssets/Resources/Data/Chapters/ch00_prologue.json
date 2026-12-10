@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "chapterId": "ch00_prologue",
+  "title": "Prologue: Week Replacement?!",
+  "subtitle": "A new series starts now",
+  "order": 0,
+  "sceneName": "Ch00_Prologue",
+  "map": "Data/Maps/ch00_prologue_map",
+  "background": "Art/Backgrounds/bg_ch00_home",
+  "thumbnail": "Art/Backgrounds/Thumbnails/thumb_ch00_prologue",
+  "music": "",
+  "nextChapterId": "ch01_girlfriend_quest",
+  "startNode": "",
+  "stats": {
+    "aura": 30,
+    "cringe": 0
+  },
+  "flagsDefault": {},
+  "objectives": [],
+  "characters": [
+    {
+      "id": "rowbanic",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_",
+      "spriteSheet": "rowbanic_walk",
+      "voice": "hyper, self-roasting, narrates to 'chat', confidence that collapses mid-sentence"
+    },
+    {
+      "id": "rowbanic_suit",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_suit",
+      "spriteSheet": "rowbanic_suit_walk",
+      "voice": "same as Rowbanic but trying very hard to sound formal"
+    },
+    {
+      "id": "rob",
+      "displayName": "Rob",
+      "portraitPrefix": "rob_",
+      "spriteSheet": "rob_walk",
+      "voice": "deadpan wingman, short sentences, secretly the heart of the squad"
+    },
+    {
+      "id": "mina",
+      "displayName": "Mina",
+      "portraitPrefix": "mina_",
+      "spriteSheet": "mina_walk",
+      "voice": "warm, polite, a little glitchy; honest when it counts"
+    },
+    {
+      "id": "slap_noob",
+      "displayName": "Slap Noob",
+      "portraitPrefix": "slap_noob_",
+      "spriteSheet": "slap_noob_walk",
+      "voice": "loud shopkeeper energy, sells violence as a feature"
+    },
+    {
+      "id": "barista",
+      "displayName": "Barista",
+      "portraitPrefix": "",
+      "spriteSheet": "barista_walk",
+      "voice": "bone-dry one-liners"
+    },
+    {
+      "id": "the_sun",
+      "displayName": "Sol the Sun",
+      "portraitPrefix": "sun_",
+      "spriteSheet": "the_sun_idle",
+      "voice": "royal 'we', tyrant on the outside, lonely on the inside"
+    },
+    {
+      "id": "seek",
+      "displayName": "Seek",
+      "portraitPrefix": "seek_",
+      "spriteSheet": "seek_idle",
+      "voice": "whispers; mostly eye noises"
+    },
+    {
+      "id": "chat_blue",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_blue_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_pink",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_pink_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_green",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_green_walk",
+      "voice": "hype crowd, one-line reactions"
+    }
+  ],
+  "scene": {
+    "playerSpawn": {
+      "x": 16.5,
+      "y": 3.5
+    },
+    "npcs": [],
+    "triggerZones": [],
+    "exit": {
+      "id": "exit_ch00",
+      "x": 16.5,
+      "y": 1.5,
+      "requireFlags": [],
+      "nextChapterId": "ch01_girlfriend_quest"
+    }
+  },
+  "nodes": [],
+  "_note": "EMPTY TEMPLATE. Suggested beats: bedroom, facecam intro (rowbanic_irl), replacement-week announcement, tutorial for interact/move. Fields: nodes[] (see README 'Chapter JSON schema'), scene.npcs[], scene.triggerZones[]. Add nodes then set startNode.",
+  "_example": {
+    "node": {
+      "id": "nX_example",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Your line here.",
+      "next": "nX_next_or_omit",
+      "choices": [
+        {
+          "text": "Choice A",
+          "next": "nX_a",
+          "setFlags": [
+            "flag_a"
+          ],
+          "requireFlags": [],
+          "hideIfFlags": [],
+          "stats": {
+            "aura": 5
+          }
+        }
+      ],
+      "branches": [
+        {
+          "requireFlags": [
+            "flag_a"
+          ],
+          "hideIfFlags": [],
+          "minStats": {
+            "aura": 50
+          },
+          "next": "nX_b"
+        }
+      ],
+      "onEnter": {
+        "setFlags": [],
+        "clearFlags": [],
+        "stats": {},
+        "objectiveAdd": "",
+        "objectiveComplete": "",
+        "giveItem": "",
+        "fx": "",
+        "music": "",
+        "background": ""
+      },
+      "end": false
+    },
+    "npc": {
+      "id": "rob",
+      "characterId": "rob",
+      "startNode": "nX_example",
+      "x": 10.5,
+      "y": 10.5,
+      "facing": "down",
+      "solid": true,
+      "requireFlags": [],
+      "hideIfFlags": [],
+      "altStarts": [
+        {
+          "requireFlags": [
+            "met_rob"
+          ],
+          "startNode": "nX_repeat"
+        }
+      ]
+    },
+    "triggerZone": {
+      "id": "zone_example",
+      "startNode": "nX_example",
+      "x": 5.5,
+      "y": 5.5,
+      "w": 3,
+      "h": 3,
+      "once": true,
+      "autoStart": true,
+      "requireFlags": [],
+      "hideIfFlags": []
+    }
+  }
+}

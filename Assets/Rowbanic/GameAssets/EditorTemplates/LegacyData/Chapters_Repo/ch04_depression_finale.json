@@ -1,0 +1,51 @@
+{
+  "chapterId": "ch04_depression_finale",
+  "chapterNumber": 4,
+  "title": "The Depression Arc Finale",
+  "subtitle": "One small step. Then one more.",
+  "description": "A difficult stretch turns into a final rescue. Rowbanic accepts support, faces Seek with the Energy Cube, and welcomes everyone home.",
+  "sceneName": "Chapter04_DepressionFinale",
+  "openingDialogueId": "dlg_ch04_intro",
+  "completionDialogueId": "dlg_ch04_outro",
+  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
+  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch04_depression_finale",
+  "requiredFlagToUnlock": "ch03_complete",
+  "completionFlag": "ch04_complete",
+  "objectives": [
+    {
+      "objectiveId": "ch04_accept_support",
+      "title": "Accept some support",
+      "description": "Choose how to let your friends help.",
+      "completionFlag": "ch04_support_accepted",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_reveal_cube",
+      "title": "Find the Energy Cube",
+      "description": "Learn what the Red Villain has brought back.",
+      "completionFlag": "ch04_seek_revived",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_absorb_cube",
+      "title": "Take the Energy Cube",
+      "description": "Use its energy to face Seek.",
+      "completionFlag": "ch04_energy_cube_absorbed",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_defeat_seek",
+      "title": "Break free of Seek",
+      "description": "Press Action three times during the encounter.",
+      "completionFlag": "ch04_seek_defeated",
+      "isOptional": false
+    },
+    {
+      "objectiveId": "ch04_reunion",
+      "title": "Return home together",
+      "description": "Choose a small next step and finish the reunion.",
+      "completionFlag": "ch04_reunion_complete",
+      "isOptional": false
+    }
+  ]
+}

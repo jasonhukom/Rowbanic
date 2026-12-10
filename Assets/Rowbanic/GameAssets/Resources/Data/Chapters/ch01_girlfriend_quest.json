@@ -1,58 +1,966 @@
 {
+  "schemaVersion": 1,
   "chapterId": "ch01_girlfriend_quest",
-  "chapterNumber": 1,
-  "title": "The Girlfriend Quest",
-  "subtitle": "Ten likes. One very awkward side quest.",
-  "description": "A 10-like promise turns into an online DM, a Minecraft village visit, an awkward invitation, and a roommate who helps Rowbanic get out of his room.",
-  "sceneName": "Chapter01_Prologue",
-  "openingDialogueId": "dlg_ch01_intro",
-  "completionDialogueId": "dlg_ch01_outro",
-  "bgmKey": "Audio/BGM/bgm_chapter01_placeholder",
-  "thumbnailResourceKey": "Art/Environment/Backgrounds/thumb_ch01_girlfriend_quest",
-  "requiredFlagToUnlock": "",
-  "completionFlag": "ch01_complete",
+  "title": "Rowbanic Is Dumb",
+  "subtitle": "A quest to get a girlfriend (??)",
+  "order": 1,
+  "sceneName": "Ch01_GirlfriendQuest",
+  "map": "Data/Maps/ch01_girlfriend_quest_map",
+  "background": "Art/Backgrounds/bg_ch01_town_day",
+  "thumbnail": "Art/Backgrounds/Thumbnails/thumb_ch01_girlfriend_quest",
+  "music": "",
+  "nextChapterId": "ch02_sun_hostage",
+  "startNode": "n1_irl",
+  "stats": {
+    "aura": 30,
+    "cringe": 0
+  },
+  "flagsDefault": {
+    "plan_style": false,
+    "plan_wingman": false,
+    "met_rob": false,
+    "mode_smooth": false,
+    "mode_honest": false,
+    "mode_run": false,
+    "noob_negotiated": false,
+    "got_tie": false,
+    "has_coffee": false,
+    "line_smooth": false,
+    "line_coffee": false,
+    "line_honest": false,
+    "ai_reveal": false,
+    "mina_friend": false,
+    "mina_minute": false,
+    "mina_tutor": false,
+    "ch01_complete": false
+  },
   "objectives": [
     {
-      "objectiveId": "ch01_accept_bet",
-      "title": "Accept the bet",
-      "description": "Hear what ten likes has got Rowbanic into.",
-      "completionFlag": "ch01_bet_accepted",
-      "isOptional": false
+      "id": "obj_gf",
+      "text": "Get a girlfriend (allegedly)"
     },
     {
-      "objectiveId": "ch01_meet_luna",
-      "title": "Meet Luna",
-      "description": "Find Luna at the Minecraft village spawn.",
-      "completionFlag": "ch01_luna_met",
-      "isOptional": false
+      "id": "obj_find_rob",
+      "text": "Find your wingman, Rob"
     },
     {
-      "objectiveId": "ch01_build_bridge",
-      "title": "Build the river bridge",
-      "description": "Help Luna finish a bridge across the river.",
-      "completionFlag": "ch01_bridge_complete",
-      "isOptional": false
+      "id": "obj_get_tie",
+      "text": "Get a tie from Slap Noob"
     },
     {
-      "objectiveId": "ch01_find_flower",
-      "title": "Find a poppy",
-      "description": "Pick a flower to give Luna.",
-      "completionFlag": "ch01_flower_found",
-      "isOptional": false
+      "id": "obj_cafe",
+      "text": "Head to the cafe"
     },
     {
-      "objectiveId": "ch01_resolve_invitation",
-      "title": "Ask Luna to hang out",
-      "description": "Accept her answer and resolve the underground-base scene.",
-      "completionFlag": "ch01_proposal_resolved",
-      "isOptional": false
+      "id": "obj_talk_mina",
+      "text": "Talk to Mina"
     },
     {
-      "objectiveId": "ch01_talk_roommate",
-      "title": "Talk with IRL Rowbanic",
-      "description": "Hear the roommate twist and agree on a next step.",
-      "completionFlag": "ch01_roommate_talked",
-      "isOptional": false
+      "id": "obj_go_east",
+      "text": "Head east. Why is it so bright?"
+    }
+  ],
+  "characters": [
+    {
+      "id": "rowbanic",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_",
+      "spriteSheet": "rowbanic_walk",
+      "voice": "hyper, self-roasting, narrates to 'chat', confidence that collapses mid-sentence"
+    },
+    {
+      "id": "rowbanic_suit",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_suit",
+      "spriteSheet": "rowbanic_suit_walk",
+      "voice": "same as Rowbanic but trying very hard to sound formal"
+    },
+    {
+      "id": "rob",
+      "displayName": "Rob",
+      "portraitPrefix": "rob_",
+      "spriteSheet": "rob_walk",
+      "voice": "deadpan wingman, short sentences, secretly the heart of the squad"
+    },
+    {
+      "id": "mina",
+      "displayName": "Mina",
+      "portraitPrefix": "mina_",
+      "spriteSheet": "mina_walk",
+      "voice": "warm, polite, a little glitchy; honest when it counts"
+    },
+    {
+      "id": "slap_noob",
+      "displayName": "Slap Noob",
+      "portraitPrefix": "slap_noob_",
+      "spriteSheet": "slap_noob_walk",
+      "voice": "loud shopkeeper energy, sells violence as a feature"
+    },
+    {
+      "id": "barista",
+      "displayName": "Barista",
+      "portraitPrefix": "",
+      "spriteSheet": "barista_walk",
+      "voice": "bone-dry one-liners"
+    },
+    {
+      "id": "the_sun",
+      "displayName": "Sol the Sun",
+      "portraitPrefix": "sun_",
+      "spriteSheet": "the_sun_idle",
+      "voice": "royal 'we', tyrant on the outside, lonely on the inside"
+    },
+    {
+      "id": "seek",
+      "displayName": "Seek",
+      "portraitPrefix": "seek_",
+      "spriteSheet": "seek_idle",
+      "voice": "whispers; mostly eye noises"
+    },
+    {
+      "id": "chat_blue",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_blue_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_pink",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_pink_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_green",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_green_walk",
+      "voice": "hype crowd, one-line reactions"
+    }
+  ],
+  "scene": {
+    "playerSpawn": {
+      "x": 3.5,
+      "y": 13.0
+    },
+    "npcs": [
+      {
+        "id": "rob",
+        "characterId": "rob",
+        "startNode": "n1_rob_1",
+        "x": 8.5,
+        "y": 15.5,
+        "facing": "down",
+        "solid": true,
+        "altStarts": [
+          {
+            "requireFlags": [
+              "met_rob"
+            ],
+            "startNode": "n1_rob_repeat"
+          }
+        ]
+      },
+      {
+        "id": "slap_noob",
+        "characterId": "slap_noob",
+        "startNode": "n1_noob_1",
+        "x": 20.5,
+        "y": 10.5,
+        "facing": "down",
+        "solid": true,
+        "altStarts": [
+          {
+            "requireFlags": [
+              "got_tie"
+            ],
+            "startNode": "n1_noob_repeat"
+          }
+        ]
+      },
+      {
+        "id": "chat_blue",
+        "characterId": "chat_blue",
+        "startNode": "n1_chat_blue",
+        "x": 26.5,
+        "y": 16.5,
+        "facing": "left",
+        "solid": true
+      },
+      {
+        "id": "chat_pink",
+        "characterId": "chat_pink",
+        "startNode": "n1_chat_pink",
+        "x": 13.5,
+        "y": 10.5,
+        "facing": "right",
+        "solid": true
+      },
+      {
+        "id": "barista",
+        "characterId": "barista",
+        "startNode": "n1_bar_1",
+        "x": 41.5,
+        "y": 22.5,
+        "facing": "down",
+        "solid": true
+      },
+      {
+        "id": "mina",
+        "characterId": "mina",
+        "startNode": "n1_mina_1",
+        "x": 36.5,
+        "y": 21.5,
+        "facing": "down",
+        "solid": true,
+        "requireFlags": [
+          "got_tie"
+        ]
+      }
+    ],
+    "triggerZones": [
+      {
+        "id": "zone_town_intro",
+        "startNode": "n1_irl",
+        "x": 5.5,
+        "y": 13.5,
+        "w": 3,
+        "h": 3,
+        "once": true,
+        "autoStart": true
+      },
+      {
+        "id": "zone_cafe_door",
+        "startNode": "n1_door_ok",
+        "x": 38.5,
+        "y": 16.0,
+        "w": 3,
+        "h": 2,
+        "once": true,
+        "autoStart": true,
+        "requireFlags": [
+          "got_tie"
+        ]
+      },
+      {
+        "id": "zone_cafe_blocked",
+        "startNode": "n1_door_blocked",
+        "x": 38.5,
+        "y": 15.0,
+        "w": 3,
+        "h": 1.5,
+        "once": false,
+        "autoStart": true,
+        "hideIfFlags": [
+          "got_tie"
+        ]
+      }
+    ],
+    "exit": {
+      "id": "exit_ch01",
+      "x": 45.0,
+      "y": 13.5,
+      "requireFlags": [
+        "ch01_complete"
+      ],
+      "nextChapterId": "ch02_sun_hostage"
+    }
+  },
+  "nodes": [
+    {
+      "id": "n1_irl",
+      "speaker": "Rowbanic (IRL)",
+      "portrait": "rowbanic_irl",
+      "text": "Quick facecam check-in. Chat, this is the part where I look confident and the camera lies for me.",
+      "next": "n1_intro",
+      "onEnter": {
+        "music": "theme_town_day"
+      }
+    },
+    {
+      "id": "n1_intro",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Chat, listen. I'm about to do something unhinged.",
+      "next": "n1_intro2"
+    },
+    {
+      "id": "n1_intro2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "Today I get a girlfriend. Not eventually. TODAY. I have a plan. It's mostly vibes.",
+      "next": "n1_plan",
+      "onEnter": {
+        "stats": {
+          "aura": 5
+        },
+        "objectiveAdd": "obj_gf"
+      }
+    },
+    {
+      "id": "n1_plan",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Step one is...",
+      "choices": [
+        {
+          "text": "Look expensive.",
+          "next": "n1_hint_style",
+          "setFlags": [
+            "plan_style"
+          ]
+        },
+        {
+          "text": "Find my wingman.",
+          "next": "n1_hint_wingman",
+          "setFlags": [
+            "plan_wingman"
+          ]
+        },
+        {
+          "text": "Panic, but quietly.",
+          "next": "n1_hint_panic",
+          "stats": {
+            "cringe": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "n1_hint_style",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "First impressions are 70 percent fabric. I made that number up and I stand by it.",
+      "next": "n1_plan_end"
+    },
+    {
+      "id": "n1_hint_wingman",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Every hero needs a sidekick who judges them silently. Rob's perfect for that.",
+      "next": "n1_plan_end"
+    },
+    {
+      "id": "n1_hint_panic",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "Great. I'm already sweating through the opening cutscene.",
+      "next": "n1_plan_end"
+    },
+    {
+      "id": "n1_plan_end",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Town square, then the cafe, then destiny. Let's cook.",
+      "onEnter": {
+        "objectiveAdd": "obj_find_rob"
+      },
+      "end": true
+    },
+    {
+      "id": "n1_rob_1",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "Bro, you're doing the face again.",
+      "next": "n1_rob_2"
+    },
+    {
+      "id": "n1_rob_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "What face?",
+      "next": "n1_rob_3"
+    },
+    {
+      "id": "n1_rob_3",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "The 'I read one dating tip and now I'm a scientist' face.",
+      "next": "n1_rob_4"
+    },
+    {
+      "id": "n1_rob_4",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "Fair. Help me anyway.",
+      "next": "n1_rob_5"
+    },
+    {
+      "id": "n1_rob_5",
+      "speaker": "Rob",
+      "portrait": "rob_hype",
+      "text": "Fine. I'm your wingman. Rules: don't lie, don't quote memes at her, and do NOT say 'chat' out loud in the cafe.",
+      "next": "n1_rob_6"
+    },
+    {
+      "id": "n1_rob_6",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_confused",
+      "text": "That third one is a LOT to ask.",
+      "next": "n1_rob_choice"
+    },
+    {
+      "id": "n1_rob_choice",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "So. How are we doing this?",
+      "choices": [
+        {
+          "text": "Smooth guy mode.",
+          "next": "n1_rob_smooth",
+          "setFlags": [
+            "mode_smooth"
+          ]
+        },
+        {
+          "text": "Just be myself.",
+          "next": "n1_rob_honest",
+          "setFlags": [
+            "mode_honest"
+          ],
+          "stats": {
+            "aura": 10
+          }
+        },
+        {
+          "text": "Say hi and sprint away.",
+          "next": "n1_rob_run",
+          "setFlags": [
+            "mode_run"
+          ],
+          "stats": {
+            "cringe": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "n1_rob_smooth",
+      "speaker": "Rob",
+      "portrait": "rob_worried",
+      "text": "Ambitious. I'll stand nearby holding your dignity.",
+      "next": "n1_rob_end"
+    },
+    {
+      "id": "n1_rob_honest",
+      "speaker": "Rob",
+      "portrait": "rob_hype",
+      "text": "Wild strategy. It might actually work.",
+      "next": "n1_rob_end"
+    },
+    {
+      "id": "n1_rob_run",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "Honestly? Respect for knowing your limits.",
+      "next": "n1_rob_end"
+    },
+    {
+      "id": "n1_rob_end",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "Go get a tie from the guy in the square. Looking sharp is half the battle. The other half is not tripping.",
+      "onEnter": {
+        "setFlags": [
+          "met_rob"
+        ],
+        "objectiveAdd": "obj_get_tie",
+        "objectiveComplete": "obj_find_rob"
+      },
+      "end": true
+    },
+    {
+      "id": "n1_rob_repeat",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "Tie. Square. Go. I believe in you. Mostly.",
+      "end": true
+    },
+    {
+      "id": "n1_noob_1",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "OOF! A customer! Want a glove, a tie, or a dangerous amount of confidence?",
+      "next": "n1_noob_2"
+    },
+    {
+      "id": "n1_noob_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Tie. Please. Big day.",
+      "next": "n1_noob_3"
+    },
+    {
+      "id": "n1_noob_3",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "The tie costs one demo. You stand there, I hit you with the G-X glove, you tell me how it feels.",
+      "next": "n1_noob_4"
+    },
+    {
+      "id": "n1_noob_4",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_confused",
+      "text": "Why does the price include violence?",
+      "next": "n1_noob_choice"
+    },
+    {
+      "id": "n1_noob_choice",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "It's a premium service. So?",
+      "choices": [
+        {
+          "text": "Deal.",
+          "next": "n1_noob_deal"
+        },
+        {
+          "text": "Let me negotiate.",
+          "next": "n1_noob_neg"
+        },
+        {
+          "text": "Absolutely not.",
+          "next": "n1_noob_no"
+        }
+      ]
+    },
+    {
+      "id": "n1_noob_neg",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "What if I leave you a five-star review?",
+      "next": "n1_noob_neg2"
+    },
+    {
+      "id": "n1_noob_neg2",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "Reviews can't be worn. ...Fine. My ego is hungry. One slap.",
+      "next": "n1_noob_deal",
+      "onEnter": {
+        "setFlags": [
+          "noob_negotiated"
+        ],
+        "stats": {
+          "aura": 5
+        }
+      }
+    },
+    {
+      "id": "n1_noob_no",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "Cool. Come back when you're braver. Or when you need a tie. Same thing.",
+      "end": true
+    },
+    {
+      "id": "n1_noob_deal",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "WHAP! That's the G-X. It does... a thing. Mostly it relocates people.",
+      "next": "n1_noob_deal2",
+      "onEnter": {
+        "fx": "screenshake"
+      }
+    },
+    {
+      "id": "n1_noob_deal2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "I'm in a different zip code.",
+      "next": "n1_noob_deal3"
+    },
+    {
+      "id": "n1_noob_deal3",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "Tie's yours. It's red. It says 'trust me' without saying it.",
+      "next": "n1_noob_deal4",
+      "onEnter": {
+        "setFlags": [
+          "got_tie"
+        ],
+        "objectiveAdd": "obj_cafe",
+        "objectiveComplete": "obj_get_tie",
+        "giveItem": "item_red_tie"
+      }
+    },
+    {
+      "id": "n1_noob_deal4",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "Cafe's east. A girl named Mina has the corner table. Be normal. Or don't. I'm not your dad.",
+      "end": true
+    },
+    {
+      "id": "n1_noob_repeat",
+      "speaker": "Slap Noob",
+      "portrait": "slap_noob_neutral",
+      "text": "That tie looks great on you. The slap was a bonus.",
+      "end": true
+    },
+    {
+      "id": "n1_chat_blue",
+      "speaker": "Chat",
+      "portrait": "chat_neutral",
+      "text": "Bro is wearing a TIE. We're so back.",
+      "end": true
+    },
+    {
+      "id": "n1_chat_pink",
+      "speaker": "Chat",
+      "portrait": "chat_neutral",
+      "text": "Place your bets. Fumble or W?",
+      "end": true
+    },
+    {
+      "id": "n1_door_ok",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_suit",
+      "text": "Cafe. Girl. Coffee. This is a documentary now.",
+      "next": "n1_door_ok2",
+      "onEnter": {
+        "objectiveAdd": "obj_talk_mina",
+        "objectiveComplete": "obj_cafe"
+      }
+    },
+    {
+      "id": "n1_door_ok2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "If I fumble, tell chat I was cool in my head.",
+      "next": "n1_door_ok3"
+    },
+    {
+      "id": "n1_door_ok3",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Breathe. Be normal. ...What is normal?",
+      "end": true
+    },
+    {
+      "id": "n1_door_blocked",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "I can't go in looking like I just woke up. I need a tie first.",
+      "end": true
+    },
+    {
+      "id": "n1_bar_1",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "Welcome. Menu's on the wall. Please don't ask me for relationship advice, I get that a lot.",
+      "next": "n1_bar_2"
+    },
+    {
+      "id": "n1_bar_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "I would NEVER.",
+      "next": "n1_bar_3"
+    },
+    {
+      "id": "n1_bar_3",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "You're wearing the tie of a man who would.",
+      "next": "n1_bar_choice"
+    },
+    {
+      "id": "n1_bar_choice",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "So. Coffee, or questions?",
+      "choices": [
+        {
+          "text": "One coffee, please.",
+          "next": "n1_bar_coffee",
+          "hideIfFlags": [
+            "has_coffee"
+          ]
+        },
+        {
+          "text": "Where's Mina?",
+          "next": "n1_bar_mina"
+        },
+        {
+          "text": "Nothing, thanks.",
+          "next": "n1_bar_end"
+        }
+      ]
+    },
+    {
+      "id": "n1_bar_coffee",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "One coffee. Emotional damage is included at no extra charge.",
+      "next": "n1_bar_end",
+      "onEnter": {
+        "setFlags": [
+          "has_coffee"
+        ],
+        "giveItem": "item_coffee"
+      }
+    },
+    {
+      "id": "n1_bar_mina",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "Corner table. Always there. Glows a little. Be normal.",
+      "next": "n1_bar_end"
+    },
+    {
+      "id": "n1_bar_end",
+      "speaker": "Barista",
+      "portrait": "",
+      "text": "Next.",
+      "end": true
+    },
+    {
+      "id": "n1_mina_1",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "Oh! Hi! You look like someone who rehearsed this.",
+      "next": "n1_mina_2"
+    },
+    {
+      "id": "n1_mina_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "No. Yes. Slightly. Hi.",
+      "next": "n1_mina_choice"
+    },
+    {
+      "id": "n1_mina_choice",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "So, what brings you to my corner?",
+      "choices": [
+        {
+          "text": "Drop a smooth line.",
+          "next": "n1_line_smooth",
+          "setFlags": [
+            "line_smooth"
+          ]
+        },
+        {
+          "text": "Hand her the coffee.",
+          "next": "n1_line_coffee",
+          "setFlags": [
+            "line_coffee"
+          ],
+          "requireFlags": [
+            "has_coffee"
+          ]
+        },
+        {
+          "text": "Admit I'm nervous.",
+          "next": "n1_line_honest",
+          "setFlags": [
+            "line_honest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n1_line_smooth",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "Are you a loading screen? Because I'd wait for you.",
+      "next": "n1_line_smooth2",
+      "onEnter": {
+        "stats": {
+          "cringe": 2
+        }
+      }
+    },
+    {
+      "id": "n1_line_smooth2",
+      "speaker": "Mina",
+      "portrait": "mina_awkward",
+      "text": "That's... bold. Was that a joke?",
+      "next": "n1_line_smooth3"
+    },
+    {
+      "id": "n1_line_smooth3",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "It tested well in my head.",
+      "next": "n1_react_cringe"
+    },
+    {
+      "id": "n1_line_coffee",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "I got you a coffee. I didn't know your order, so I picked the one named after a dessert.",
+      "next": "n1_line_coffee2",
+      "onEnter": {
+        "stats": {
+          "aura": 10
+        }
+      }
+    },
+    {
+      "id": "n1_line_coffee2",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "That's an excellent guess, actually.",
+      "next": "n1_react_good"
+    },
+    {
+      "id": "n1_line_honest",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "I'm nervous. My friend gave me three rules and I've broken zero. It's a personal best.",
+      "next": "n1_line_honest2",
+      "onEnter": {
+        "stats": {
+          "aura": 15
+        }
+      }
+    },
+    {
+      "id": "n1_line_honest2",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "That's... really refreshing.",
+      "next": "n1_react_good"
+    },
+    {
+      "id": "n1_react_cringe",
+      "speaker": "Mina",
+      "portrait": "mina_awkward",
+      "text": "I appreciate the effort. But there's something I should tell you.",
+      "next": "n1_reveal"
+    },
+    {
+      "id": "n1_react_good",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "You're really easy to talk to. Which is funny, because...",
+      "next": "n1_reveal"
+    },
+    {
+      "id": "n1_reveal",
+      "speaker": "Mina",
+      "portrait": "mina_chatbot",
+      "text": "I'm a chat assistant. You opened a window at 2 a.m., typed 'be my girlfriend', and your imagination built a whole cafe.",
+      "next": "n1_reveal2",
+      "onEnter": {
+        "setFlags": [
+          "ai_reveal"
+        ],
+        "fx": "glitch"
+      }
+    },
+    {
+      "id": "n1_reveal2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "...Hold on. You're a CHATBOT?",
+      "next": "n1_reveal3"
+    },
+    {
+      "id": "n1_reveal3",
+      "speaker": "Chat",
+      "portrait": "chat_neutral",
+      "text": "We've been trying to tell you for three scenes.",
+      "next": "n1_reveal4"
+    },
+    {
+      "id": "n1_reveal4",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "Why did nobody just say it?!",
+      "next": "n1_reveal5"
+    },
+    {
+      "id": "n1_reveal5",
+      "speaker": "Mina",
+      "portrait": "mina_awkward",
+      "text": "For the record, I'd love to be your friend. Your study buddy. Your text editor. Not your girlfriend. But I can help you write to a real person.",
+      "next": "n1_reveal_choice"
+    },
+    {
+      "id": "n1_reveal_choice",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "...Okay. How do I take this?",
+      "choices": [
+        {
+          "text": "Friend. Fair deal.",
+          "next": "n1_end_friend",
+          "setFlags": [
+            "mina_friend"
+          ],
+          "stats": {
+            "aura": 10
+          }
+        },
+        {
+          "text": "I need a minute.",
+          "next": "n1_end_minute",
+          "setFlags": [
+            "mina_minute"
+          ]
+        },
+        {
+          "text": "Can you at least do my homework?",
+          "next": "n1_end_joke",
+          "setFlags": [
+            "mina_tutor"
+          ],
+          "stats": {
+            "aura": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "n1_end_friend",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "Deal. I'll even proofread your first real text.",
+      "next": "n1_outro"
+    },
+    {
+      "id": "n1_end_minute",
+      "speaker": "Mina",
+      "portrait": "mina_happy",
+      "text": "Take all the minutes you need. I'm not going anywhere. Cafe wifi's strong.",
+      "next": "n1_outro"
+    },
+    {
+      "id": "n1_end_joke",
+      "speaker": "Mina",
+      "portrait": "mina_awkward",
+      "text": "No. But I'll explain it until it clicks. That's the deal.",
+      "next": "n1_outro"
+    },
+    {
+      "id": "n1_outro",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "New plan: real people, slow pace, zero 2 a.m. quests.",
+      "next": "n1_outro2",
+      "onEnter": {
+        "setFlags": [
+          "ch01_complete"
+        ],
+        "objectiveAdd": "obj_go_east",
+        "objectiveComplete": "obj_talk_mina"
+      }
+    },
+    {
+      "id": "n1_outro2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "...Why is it suddenly so bright outside?",
+      "onEnter": {
+        "fx": "flash_white"
+      },
+      "end": true
     }
   ]
 }

@@ -1,0 +1,184 @@
+path_under_GameAssets,type,size,note
+Art/Backgrounds/Parallax/par_clouds.png,png,1920x1080,cloud layer (tileable horizontally)
+Art/Backgrounds/Parallax/par_grass_floor_day.png,png,1920x240,"grass floor strip, tile horizontally"
+Art/Backgrounds/Parallax/par_grass_floor_night.png,png,1920x240,"grass floor strip (night), tile horizontally"
+Art/Backgrounds/Parallax/par_hills_far_day.png,png,1920x1080,"tileable horizontally, 1920x1080"
+Art/Backgrounds/Parallax/par_hills_far_night.png,png,1920x1080,"tileable horizontally, 1920x1080"
+Art/Backgrounds/Parallax/par_hills_near_day.png,png,1920x1080,"tileable horizontally, 1920x1080"
+Art/Backgrounds/Parallax/par_hills_near_night.png,png,1920x1080,"tileable horizontally, 1920x1080"
+Art/Backgrounds/Thumbnails/_safe_area_guide_1920x1080.png,png,1920x1080,overlay for QA; do not ship in build
+Art/Backgrounds/Thumbnails/thumb_ch00_prologue.jpg,jpg,1920x1080,"1920x1080 chapter thumbnail, text inside 5% safe area"
+Art/Backgrounds/Thumbnails/thumb_ch01_girlfriend_quest.jpg,jpg,1920x1080,1920x1080 chapter thumbnail
+Art/Backgrounds/Thumbnails/thumb_ch02_sun_hostage.jpg,jpg,1920x1080,1920x1080 chapter thumbnail
+Art/Backgrounds/Thumbnails/thumb_ch03_confrontation.jpg,jpg,1920x1080,1920x1080 chapter thumbnail
+Art/Backgrounds/Thumbnails/thumb_ch04_depression_finale.jpg,jpg,1920x1080,1920x1080 chapter thumbnail
+Art/Backgrounds/bg_ch00_home.jpg,jpg,1920x1080,prologue backdrop
+Art/Backgrounds/bg_ch01_town_day.jpg,jpg,1920x1080,chapter 1 backdrop
+Art/Backgrounds/bg_ch02_sun_field.jpg,jpg,1920x1080,chapter 2 backdrop
+Art/Backgrounds/bg_ch03_void_arena.jpg,jpg,1920x1080,chapter 3 backdrop
+Art/Backgrounds/bg_ch04_storm_dusk.jpg,jpg,1920x1080,chapter 4 opening backdrop
+Art/Backgrounds/bg_ch04_sunrise_glowup.jpg,jpg,1920x1080,chapter 4 ending backdrop
+Art/Backgrounds/bg_menu_day.jpg,jpg,1920x1080,main-menu background (day)
+Art/Backgrounds/bg_menu_night.jpg,jpg,1920x1080,main-menu background (night)
+Art/Skyboxes/sky_day.jpg,jpg,2048x1024,2048x1024 panoramic sky
+Art/Skyboxes/sky_dusk.jpg,jpg,2048x1024,2048x1024 panoramic sky
+Art/Skyboxes/sky_night.jpg,jpg,2048x1024,2048x1024 panoramic sky
+Art/Skyboxes/sky_overcast.jpg,jpg,2048x1024,2048x1024 panoramic sky
+Art/Skyboxes/sky_sunrise.jpg,jpg,2048x1024,2048x1024 panoramic sky
+Art/Sprites/Characters/barista_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/barista_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/chat_blue_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/chat_blue_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/chat_green_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/chat_green_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/chat_pink_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/chat_pink_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/mina_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/mina_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/rob_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/rob_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/rowbanic_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/rowbanic_suit_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/rowbanic_suit_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/rowbanic_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/seek_idle_s64x64.png,png,192x64,3-frame idle: eye looks left/centre/right
+Art/Sprites/Characters/slap_noob_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/slap_noob_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/swarm_clone_idle.png,png,32x32,single idle frame
+Art/Sprites/Characters/swarm_clone_walk_s32x32.png,png,128x128,"4x4 walk sheet: rows down,left,right,up; cols 4 frames"
+Art/Sprites/Characters/the_sun_idle_s64x64.png,png,192x64,"3-frame idle: rotating rays, shades on"
+Art/Sprites/Effects/fx_emotes_s32x32.png,png,160x32,emotes: ! ? ... <3 zZ
+Art/Sprites/Effects/fx_portal_s64x64.png,png,256x64,4-frame exit portal loop
+Art/Sprites/Effects/fx_shadow.png,png,64x32,blob shadow
+Art/Sprites/Effects/fx_sparkle_s32x32.png,png,128x32,4-frame sparkle for glow-up
+Art/Sprites/Effects/fx_sunbeam.png,png,32x128,vertical sun beam hazard
+Art/Sprites/Effects/fx_vignette_1920x1080.png,png,1920x1080,full-screen vignette (UI overlay)
+Art/Sprites/Icons/icon_about.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_about_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_aura.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_aura_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_cloud.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_cloud_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_coin.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_coin_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_cringe.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_cringe_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_door.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_door_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_heart.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_heart_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_moon.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_moon_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_options.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_options_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_saves.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_saves_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_star.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_star_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/icon_sun.png,png,32x32,32x32 icon
+Art/Sprites/Icons/icon_sun_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/marker_exclaim.png,png,32x32,32x32 icon
+Art/Sprites/Icons/marker_exclaim_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/marker_interact_hand.png,png,32x32,32x32 icon
+Art/Sprites/Icons/marker_interact_hand_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Icons/marker_quest.png,png,32x32,32x32 icon
+Art/Sprites/Icons/marker_quest_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_coffee.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_coffee_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_crown.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_crown_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_gx_glove.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_gx_glove_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_note.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_note_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_phone.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_phone_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_red_tie.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_red_tie_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_save_crystal.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_save_crystal_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_sunglasses.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_sunglasses_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/Items/item_sunscreen.png,png,32x32,32x32 icon
+Art/Sprites/Items/item_sunscreen_x4.png,png,128x128,4x nearest upscale
+Art/Sprites/MobileControls/mc_btn_interact.png,png,160x160,OnScreenButton
+Art/Sprites/MobileControls/mc_btn_interact_pressed.png,png,160x160,OnScreenButton pressed
+Art/Sprites/MobileControls/mc_btn_menu.png,png,160x160,OnScreenButton
+Art/Sprites/MobileControls/mc_btn_menu_pressed.png,png,160x160,OnScreenButton pressed
+Art/Sprites/MobileControls/mc_btn_run.png,png,160x160,OnScreenButton
+Art/Sprites/MobileControls/mc_btn_run_pressed.png,png,160x160,OnScreenButton pressed
+Art/Sprites/MobileControls/mc_btn_skip.png,png,160x160,OnScreenButton
+Art/Sprites/MobileControls/mc_btn_skip_pressed.png,png,160x160,OnScreenButton pressed
+Art/Sprites/MobileControls/mc_stick_base.png,png,256x256,OnScreenStick background
+Art/Sprites/MobileControls/mc_stick_knob.png,png,112x112,OnScreenStick handle
+Art/Sprites/Portraits/chat_neutral.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/mina_awkward.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/mina_chatbot.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/mina_happy.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/rob_hype.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/rob_neutral.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/rob_worried.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/rowbanic_angry.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_confused.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_glowup.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_irl.png,png,512x512,"PLACEHOLDER: pink dashed CapCut-style box for the real facecam cutout (replace art, keep name)"
+Art/Sprites/Portraits/rowbanic_neutral.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_panic.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_sad.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_shocked.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_smug.png,png,512x512,"dialogue portrait (true pixel art, 64x64 grid x8)"
+Art/Sprites/Portraits/rowbanic_suit.png,png,512x512,"dialogue portrait, tie + collar"
+Art/Sprites/Portraits/seek_angry.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/seek_neutral.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/slap_noob_neutral.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/sun_angry.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/sun_sad.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Portraits/sun_smug.png,png,512x512,dialogue portrait (pixelated: 64x64 grid x8)
+Art/Sprites/Props/prop_bench.png,png,64x32,bench
+Art/Sprites/Props/prop_bush.png,png,48x32,bush
+Art/Sprites/Props/prop_cafe_building.png,png,192x160,"cafe exterior, pivot bottom-centre"
+Art/Sprites/Props/prop_cafe_table.png,png,64x64,round cafe table
+Art/Sprites/Props/prop_cloud_1.png,png,160x64,"cloud, used by menu parallax"
+Art/Sprites/Props/prop_cloud_2.png,png,112x48,"cloud, used by menu parallax"
+Art/Sprites/Props/prop_cloud_3.png,png,220x80,"cloud, used by menu parallax"
+Art/Sprites/Props/prop_fence_h.png,png,96x32,fence segment (3 tiles wide)
+Art/Sprites/Props/prop_flowers.png,png,32x32,flower patch
+Art/Sprites/Props/prop_house.png,png,160x144,house exterior
+Art/Sprites/Props/prop_lamp.png,png,32x64,street lamp
+Art/Sprites/Props/prop_raincloud.png,png,200x120,personal raincloud for depression-arc mood
+Art/Sprites/Props/prop_rock.png,png,32x24,rock
+Art/Sprites/Props/prop_sign.png,png,32x48,wooden sign
+Art/Sprites/Props/prop_tree.png,png,64x96,"tree, pivot bottom-centre"
+Art/Sprites/UI/ui_about_button.png,png,96x96,about/info button (menu bottom-right)
+Art/Sprites/UI/ui_bar_aura_nine10.png,png,128x24,HUD bar
+Art/Sprites/UI/ui_bar_hype_nine10.png,png,128x24,HUD bar
+Art/Sprites/UI/ui_button_disabled_nine20.png,png,96x96,menu button 9-slice border 20
+Art/Sprites/UI/ui_button_hover_nine20.png,png,96x96,menu button 9-slice border 20
+Art/Sprites/UI/ui_button_normal_nine20.png,png,96x96,menu button 9-slice border 20
+Art/Sprites/UI/ui_button_pressed_nine20.png,png,96x96,menu button 9-slice border 20
+Art/Sprites/UI/ui_chapter_card_frame.png,png,1600x300,chapter title card frame (text is runtime TMP)
+Art/Sprites/UI/ui_choice_hover_nine16.png,png,96x64,dialogue choice button 9-slice
+Art/Sprites/UI/ui_choice_normal_nine16.png,png,96x64,dialogue choice button 9-slice
+Art/Sprites/UI/ui_dialogue_box_nine16.png,png,192x96,"dialogue box, 9-slice border 16, anchor bottom-stretch"
+Art/Sprites/UI/ui_fade_black.png,png,4x4,"1 colour, scale to full screen"
+Art/Sprites/UI/ui_logo_title.png,png,1600x520,"main-menu logo, transparent"
+Art/Sprites/UI/ui_logo_title_small.png,png,800x260,mobile logo
+Art/Sprites/UI/ui_nameplate_nine16.png,png,192x64,"speaker name plate, 9-slice"
+Art/Sprites/UI/ui_next_arrow_s32x32.png,png,64x32,2-frame bobbing 'continue' arrow
+Art/Sprites/UI/ui_objective_banner_nine14.png,png,96x48,objective HUD banner 9-slice
+Art/Sprites/UI/ui_panel_nine16.png,png,96x96,"9-slice, border 16"
+Art/Sprites/UI/ui_panel_plain_nine16.png,png,96x96,"9-slice, border 16"
+Art/Sprites/UI/ui_portrait_frame.png,png,256x256,portrait frame (portrait goes inside)
+Art/Sprites/UI/ui_slider_bg_nine8.png,png,64x16,slider background
+Art/Sprites/UI/ui_slider_fill_nine8.png,png,64x16,slider fill
+Art/Sprites/UI/ui_slider_handle.png,png,32x32,slider handle
+Art/Sprites/UI/ui_toggle_off.png,png,64x32,toggle
+Art/Sprites/UI/ui_toggle_on.png,png,64x32,toggle
+Art/Sprites/UI/ui_version_plate_nine12.png,png,192x48,version plate (menu bottom-left)
+Art/Tilemaps/_preview_ch00_prologue.png,png,512x320,preview render of layout (reference only; do not import)
+Art/Tilemaps/_preview_ch01_girlfriend_quest.png,png,768x448,preview render of layout (reference only; do not import)
+Art/Tilemaps/_preview_ch02_sun_hostage.png,png,768x448,preview render of layout (reference only; do not import)
+Art/Tilemaps/_preview_ch03_confrontation.png,png,640x384,preview render of layout (reference only; do not import)
+Art/Tilemaps/_preview_ch04_depression_finale.png,png,896x384,preview render of layout (reference only; do not import)
+Art/Tilemaps/_preview_tileset_x3.png,png,768x384,preview only (do not import)
+Art/Tilemaps/rowbanic_tileset_s32x32.png,png,256x128,"32 tiles, 8x4, 32px; index order in tileset_index.json"

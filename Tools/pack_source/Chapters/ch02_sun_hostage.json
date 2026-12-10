@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "chapterId": "ch02_sun_hostage",
+  "title": "Held Hostage By The Sun???",
+  "subtitle": "Sol has a few demands",
+  "order": 2,
+  "sceneName": "Ch02_SunHostage",
+  "map": "Data/Maps/ch02_sun_hostage_map",
+  "background": "Art/Backgrounds/bg_ch02_sun_field",
+  "thumbnail": "Art/Backgrounds/Thumbnails/thumb_ch02_sun_hostage",
+  "music": "",
+  "nextChapterId": "ch03_confrontation",
+  "startNode": "n2_intro",
+  "stats": {
+    "aura": 30,
+    "cringe": 0
+  },
+  "flagsDefault": {
+    "sun_arrived": false,
+    "tax_done": false,
+    "poem_done": false,
+    "complain_done": false,
+    "sun_cared": false,
+    "sun_ally": false,
+    "sun_resolved": false,
+    "rob_hint": false,
+    "ch02_complete": false,
+    "got_tie": false,
+    "has_coffee": false
+  },
+  "objectives": [
+    {
+      "id": "obj_find_heat",
+      "text": "Find out why it's so bright"
+    },
+    {
+      "id": "obj_sun_demands",
+      "text": "Survive the Sun's demands"
+    },
+    {
+      "id": "obj_into_dark",
+      "text": "Head east into the dark"
+    }
+  ],
+  "characters": [
+    {
+      "id": "rowbanic",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_",
+      "spriteSheet": "rowbanic_walk",
+      "voice": "hyper, self-roasting, narrates to 'chat', confidence that collapses mid-sentence"
+    },
+    {
+      "id": "rowbanic_suit",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_suit",
+      "spriteSheet": "rowbanic_suit_walk",
+      "voice": "same as Rowbanic but trying very hard to sound formal"
+    },
+    {
+      "id": "rob",
+      "displayName": "Rob",
+      "portraitPrefix": "rob_",
+      "spriteSheet": "rob_walk",
+      "voice": "deadpan wingman, short sentences, secretly the heart of the squad"
+    },
+    {
+      "id": "mina",
+      "displayName": "Mina",
+      "portraitPrefix": "mina_",
+      "spriteSheet": "mina_walk",
+      "voice": "warm, polite, a little glitchy; honest when it counts"
+    },
+    {
+      "id": "slap_noob",
+      "displayName": "Slap Noob",
+      "portraitPrefix": "slap_noob_",
+      "spriteSheet": "slap_noob_walk",
+      "voice": "loud shopkeeper energy, sells violence as a feature"
+    },
+    {
+      "id": "barista",
+      "displayName": "Barista",
+      "portraitPrefix": "",
+      "spriteSheet": "barista_walk",
+      "voice": "bone-dry one-liners"
+    },
+    {
+      "id": "the_sun",
+      "displayName": "Sol the Sun",
+      "portraitPrefix": "sun_",
+      "spriteSheet": "the_sun_idle",
+      "voice": "royal 'we', tyrant on the outside, lonely on the inside"
+    },
+    {
+      "id": "seek",
+      "displayName": "Seek",
+      "portraitPrefix": "seek_",
+      "spriteSheet": "seek_idle",
+      "voice": "whispers; mostly eye noises"
+    },
+    {
+      "id": "chat_blue",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_blue_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_pink",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_pink_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_green",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_green_walk",
+      "voice": "hype crowd, one-line reactions"
+    }
+  ],
+  "scene": {
+    "playerSpawn": {
+      "x": 3.5,
+      "y": 14.0
+    },
+    "npcs": [
+      {
+        "id": "the_sun",
+        "characterId": "the_sun",
+        "startNode": "n2_hub",
+        "x": 24.0,
+        "y": 14.0,
+        "facing": "down",
+        "solid": true,
+        "requireFlags": [
+          "sun_arrived"
+        ],
+        "hideIfFlags": [
+          "sun_resolved"
+        ]
+      },
+      {
+        "id": "rob",
+        "characterId": "rob",
+        "startNode": "n2_rob_1",
+        "x": 10.5,
+        "y": 20.5,
+        "facing": "down",
+        "solid": true
+      },
+      {
+        "id": "chat_green",
+        "characterId": "chat_green",
+        "startNode": "n2_chat_green",
+        "x": 14.5,
+        "y": 7.5,
+        "facing": "up",
+        "solid": true
+      }
+    ],
+    "triggerZones": [
+      {
+        "id": "zone_field_edge",
+        "startNode": "n2_intro",
+        "x": 6.5,
+        "y": 14.0,
+        "w": 3,
+        "h": 3,
+        "once": true,
+        "autoStart": true
+      },
+      {
+        "id": "zone_sun_arena",
+        "startNode": "n2_arrive",
+        "x": 18.0,
+        "y": 14.0,
+        "w": 3,
+        "h": 5,
+        "once": true,
+        "autoStart": true,
+        "onEnterSetFlags": [
+          "sun_arrived"
+        ]
+      }
+    ],
+    "exit": {
+      "id": "exit_ch02",
+      "x": 45.0,
+      "y": 14.5,
+      "requireFlags": [
+        "sun_resolved",
+        "ch02_complete"
+      ],
+      "nextChapterId": "ch03_confrontation"
+    }
+  },
+  "nodes": [
+    {
+      "id": "n2_intro",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Okay. Real people, real plan. I feel clear-headed. Aura check: stable.",
+      "next": "n2_intro2",
+      "onEnter": {
+        "music": "theme_field_hot"
+      }
+    },
+    {
+      "id": "n2_intro2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "Why is the grass already crispy? Who turned the heat up?",
+      "next": "n2_intro3"
+    },
+    {
+      "id": "n2_intro3",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Something's up ahead. Let's investigate. Carefully. Like a clown in a minefield.",
+      "onEnter": {
+        "objectiveAdd": "obj_find_heat"
+      },
+      "end": true
+    },
+    {
+      "id": "n2_arrive",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Greetings, little castle-head.",
+      "next": "n2_arrive2",
+      "onEnter": {
+        "objectiveComplete": "obj_find_heat",
+        "fx": "screenshake"
+      }
+    },
+    {
+      "id": "n2_arrive2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "WHO SAID THAT?!",
+      "next": "n2_arrive3"
+    },
+    {
+      "id": "n2_arrive3",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "We did. Yes, THE Sun. You may call us Sol. We have a few demands.",
+      "next": "n2_arrive4"
+    },
+    {
+      "id": "n2_arrive4",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_shocked",
+      "text": "Demands?! Why am I involved?!",
+      "next": "n2_arrive5"
+    },
+    {
+      "id": "n2_arrive5",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "You were the only one who looked up this week. Everyone else stares at their phones. Congratulations. You are our hostage.",
+      "next": "n2_irl"
+    },
+    {
+      "id": "n2_irl",
+      "speaker": "Rowbanic (IRL)",
+      "portrait": "rowbanic_irl",
+      "text": "Chat, clip this. I'm being held hostage by a weather element. This is the best day of my career and the worst day of my life.",
+      "next": "n2_rules"
+    },
+    {
+      "id": "n2_rules",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Rules of captivity. One: you pay the sun tax. Two: you listen to our poetry. Three: you do not complain about the heat. Complain, and we warm up.",
+      "next": "n2_hub",
+      "onEnter": {
+        "objectiveAdd": "obj_sun_demands"
+      }
+    },
+    {
+      "id": "n2_hub",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Choose, hostage. Which demand first?",
+      "choices": [
+        {
+          "text": "Pay the sun tax.",
+          "next": "n2_tax_1",
+          "hideIfFlags": [
+            "tax_done"
+          ]
+        },
+        {
+          "text": "Listen to the poetry.",
+          "next": "n2_poem_1",
+          "hideIfFlags": [
+            "poem_done"
+          ]
+        },
+        {
+          "text": "Complain about the heat.",
+          "next": "n2_complain_1",
+          "hideIfFlags": [
+            "complain_done"
+          ]
+        },
+        {
+          "text": "Ask to leave.",
+          "next": "n2_leave",
+          "requireFlags": [
+            "tax_done",
+            "poem_done"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n2_tax_1",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "The tax is simple. Hand over something cool.",
+      "next": "n2_tax_choice"
+    },
+    {
+      "id": "n2_tax_choice",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Let me check my pockets...",
+      "choices": [
+        {
+          "text": "Give the red tie.",
+          "next": "n2_tax_tie",
+          "requireFlags": [
+            "got_tie"
+          ]
+        },
+        {
+          "text": "Give the coffee.",
+          "next": "n2_tax_coffee",
+          "requireFlags": [
+            "has_coffee"
+          ]
+        },
+        {
+          "text": "Offer a compliment.",
+          "next": "n2_tax_comp"
+        }
+      ]
+    },
+    {
+      "id": "n2_tax_tie",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Red. Bold. A tiny flag of fashion. We accept.",
+      "next": "n2_tax_done",
+      "onEnter": {
+        "setFlags": [
+          "tax_done"
+        ],
+        "stats": {
+          "aura": 5
+        }
+      }
+    },
+    {
+      "id": "n2_tax_coffee",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "A hot drink? Insulting. But also thoughtful. Accepted.",
+      "next": "n2_tax_done",
+      "onEnter": {
+        "setFlags": [
+          "tax_done"
+        ],
+        "stats": {
+          "aura": 5
+        }
+      }
+    },
+    {
+      "id": "n2_tax_comp",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "Your rays are, like, structurally gorgeous.",
+      "next": "n2_tax_comp2"
+    },
+    {
+      "id": "n2_tax_comp2",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "...Continue.",
+      "next": "n2_tax_done",
+      "onEnter": {
+        "setFlags": [
+          "tax_done"
+        ],
+        "stats": {
+          "aura": 5
+        }
+      }
+    },
+    {
+      "id": "n2_tax_done",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Tax paid. Our treasury of tiny joys grows.",
+      "next": "n2_hub"
+    },
+    {
+      "id": "n2_poem_1",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Ode to Us. Verse one: hot. Verse two: also hot. Verse three: we have been alone for four billion years.",
+      "next": "n2_poem_2"
+    },
+    {
+      "id": "n2_poem_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Wait. Four billion years alone?",
+      "next": "n2_poem_3"
+    },
+    {
+      "id": "n2_poem_3",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_sad",
+      "text": "Everyone loves us for the light. Nobody asks how we are.",
+      "next": "n2_poem_choice"
+    },
+    {
+      "id": "n2_poem_choice",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "...",
+      "choices": [
+        {
+          "text": "How are you, though?",
+          "next": "n2_poem_care",
+          "setFlags": [
+            "sun_cared"
+          ],
+          "stats": {
+            "aura": 10
+          }
+        },
+        {
+          "text": "That's a lot of years.",
+          "next": "n2_poem_meh"
+        },
+        {
+          "text": "Cool poem. Can I go?",
+          "next": "n2_poem_rude",
+          "stats": {
+            "cringe": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "n2_poem_care",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_sad",
+      "text": "...Nobody has ever asked us that. We are... tired. And bright. Mostly tired.",
+      "next": "n2_poem_done"
+    },
+    {
+      "id": "n2_poem_meh",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_sad",
+      "text": "It is. Thank you for noticing the math.",
+      "next": "n2_poem_done"
+    },
+    {
+      "id": "n2_poem_rude",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_angry",
+      "text": "RUDE. The temperature rises.",
+      "next": "n2_poem_done",
+      "onEnter": {
+        "fx": "screenshake"
+      }
+    },
+    {
+      "id": "n2_poem_done",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Poetry hour concluded. Applause is optional but encouraged.",
+      "next": "n2_hub",
+      "onEnter": {
+        "setFlags": [
+          "poem_done"
+        ]
+      }
+    },
+    {
+      "id": "n2_complain_1",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_angry",
+      "text": "It's SO hot. I'm melting. My castle head is literally cooking.",
+      "next": "n2_complain_2"
+    },
+    {
+      "id": "n2_complain_2",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_angry",
+      "text": "THAT IS A VIOLATION OF RULE THREE.",
+      "next": "n2_complain_3",
+      "onEnter": {
+        "stats": {
+          "cringe": 1
+        },
+        "fx": "screenshake"
+      }
+    },
+    {
+      "id": "n2_complain_3",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "I regret everything.",
+      "next": "n2_hub",
+      "onEnter": {
+        "setFlags": [
+          "complain_done"
+        ]
+      }
+    },
+    {
+      "id": "n2_leave",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "I paid the tax. I heard the poem. Can I go?",
+      "branches": [
+        {
+          "next": "n2_leave_kind",
+          "requireFlags": [
+            "sun_cared"
+          ]
+        },
+        {
+          "next": "n2_leave_cold"
+        }
+      ]
+    },
+    {
+      "id": "n2_leave_kind",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_sad",
+      "text": "You asked how we are. Nobody does that. You may go. ...Or you may stay. Not as a hostage.",
+      "next": "n2_kind_2"
+    },
+    {
+      "id": "n2_kind_2",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_smug",
+      "text": "We can hang out. Not hostage-style. Hang-out style.",
+      "next": "n2_kind_3"
+    },
+    {
+      "id": "n2_kind_3",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "...We would like that. Take these. For when you look at us too long.",
+      "next": "n2_kind_4",
+      "onEnter": {
+        "setFlags": [
+          "sun_ally"
+        ],
+        "stats": {
+          "aura": 10
+        },
+        "giveItem": "item_sunglasses"
+      }
+    },
+    {
+      "id": "n2_kind_4",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_glowup",
+      "text": "Tiny shades. Instant aura. Chat, we have a new friend.",
+      "next": "n2_sets",
+      "onEnter": {
+        "setFlags": [
+          "sun_resolved"
+        ]
+      }
+    },
+    {
+      "id": "n2_leave_cold",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "Fine. Go. We'll be watching. It's literally our job.",
+      "next": "n2_sets_cold",
+      "onEnter": {
+        "setFlags": [
+          "sun_resolved"
+        ]
+      }
+    },
+    {
+      "id": "n2_sets",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "We must go now. The other side of the world needs us. We will return. Probably.",
+      "next": "n2_dark",
+      "onEnter": {
+        "fx": "fade_dusk",
+        "background": "Art/Backgrounds/bg_ch03_void_arena"
+      }
+    },
+    {
+      "id": "n2_sets_cold",
+      "speaker": "Sol the Sun",
+      "portrait": "sun_smug",
+      "text": "We depart. The sky may feel... dim without us. Not our problem.",
+      "next": "n2_dark",
+      "onEnter": {
+        "fx": "fade_dusk",
+        "background": "Art/Backgrounds/bg_ch03_void_arena"
+      }
+    },
+    {
+      "id": "n2_dark",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Okay. Cool. It's getting dark. That's fine. Nighttime is natural.",
+      "next": "n2_dark2"
+    },
+    {
+      "id": "n2_dark2",
+      "speaker": "Chat",
+      "portrait": "chat_neutral",
+      "text": "Bro the vibes just shifted.",
+      "next": "n2_dark3"
+    },
+    {
+      "id": "n2_dark3",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_sad",
+      "text": "Yeah. I feel it too. And something in the dark is... looking at me.",
+      "next": "n2_dark_end"
+    },
+    {
+      "id": "n2_dark_end",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_panic",
+      "text": "Head east. Quietly. Please, nobody blink.",
+      "onEnter": {
+        "setFlags": [
+          "ch02_complete"
+        ],
+        "objectiveAdd": "obj_into_dark",
+        "objectiveComplete": "obj_sun_demands",
+        "fx": "tint_dark"
+      },
+      "end": true
+    },
+    {
+      "id": "n2_rob_1",
+      "speaker": "Rob",
+      "portrait": "rob_hype",
+      "text": "I brought snacks and a rescue plan. Plan A: yell at the Sun. Plan B: also yell.",
+      "next": "n2_rob_2"
+    },
+    {
+      "id": "n2_rob_2",
+      "speaker": "Rob",
+      "portrait": "rob_neutral",
+      "text": "Real tip, though. He's loud because he's lonely. Don't complain. Ask him something real.",
+      "onEnter": {
+        "setFlags": [
+          "rob_hint"
+        ]
+      },
+      "end": true
+    },
+    {
+      "id": "n2_chat_green",
+      "speaker": "Chat",
+      "portrait": "chat_neutral",
+      "text": "We'd help, but we're lowkey scared of the Sun. Good luck!",
+      "end": true
+    }
+  ]
+}

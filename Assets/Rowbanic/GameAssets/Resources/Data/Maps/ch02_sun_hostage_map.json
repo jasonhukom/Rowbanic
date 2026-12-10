@@ -1,0 +1,212 @@
+{
+ "id": "ch02_sun_hostage",
+ "width": 48,
+ "height": 28,
+ "tileSize": 32,
+ "pixelsPerUnit": 32,
+ "legend": [
+  {
+   "c": ".",
+   "tile": "grass_a"
+  },
+  {
+   "c": ",",
+   "tile": "grass_b"
+  },
+  {
+   "c": "f",
+   "tile": "grass_flowers"
+  },
+  {
+   "c": "p",
+   "tile": "dirt_path"
+  },
+  {
+   "c": "S",
+   "tile": "stone_floor"
+  },
+  {
+   "c": "W",
+   "tile": "wood_floor"
+  },
+  {
+   "c": "~",
+   "tile": "water_a"
+  },
+  {
+   "c": "#",
+   "tile": "wall_top"
+  },
+  {
+   "c": "B",
+   "tile": "wall_brick"
+  },
+  {
+   "c": "H",
+   "tile": "hedge"
+  },
+  {
+   "c": "s",
+   "tile": "sand"
+  },
+  {
+   "c": "c",
+   "tile": "cafe_checker_a"
+  },
+  {
+   "c": "d",
+   "tile": "cafe_checker_b"
+  },
+  {
+   "c": "R",
+   "tile": "carpet_red"
+  },
+  {
+   "c": "V",
+   "tile": "void_dark"
+  },
+  {
+   "c": "g",
+   "tile": "grass_dark_a"
+  },
+  {
+   "c": "G",
+   "tile": "grass_dark_b"
+  },
+  {
+   "c": "q",
+   "tile": "path_dark"
+  },
+  {
+   "c": "k",
+   "tile": "stone_cracked"
+  },
+  {
+   "c": "o",
+   "tile": "scorched_ground"
+  },
+  {
+   "c": "u",
+   "tile": "sun_tile"
+  },
+  {
+   "c": "m",
+   "tile": "door_mat"
+  },
+  {
+   "c": "r",
+   "tile": "rug_blue"
+  },
+  {
+   "c": "L",
+   "tile": "glow_floor"
+  },
+  {
+   "c": "C",
+   "tile": "cliff_edge"
+  },
+  {
+   "c": "T",
+   "tile": "bush_wall"
+  }
+ ],
+ "solidChars": [
+  "#",
+  "B",
+  "H",
+  "~",
+  "V",
+  "T",
+  "C"
+ ],
+ "rowsTopToBottom": [
+  "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+  "H..f,..fff...f..f.f..f,.fffff.,.,f.f..ff.f.....H",
+  "H,f.f..ffffff..ffff.ff.ffff.,fff.ffff..f,f.f,..H",
+  "H..f.f.f.fffff.f.f...f.f,ffffff,f,.ff..,ff..,f,H",
+  "Hff.,f.f..ffff,,fff.fffff,f...,.f,,.f.f,....ff.H",
+  "Hffffff.fff,.,...f..,f.f.f..ff.f.ff...f.ffff.ffH",
+  "H.f.,.ff..f.,,.f..,ffoooooof,fff.ff.f.ff,,.ff,.H",
+  "Hf.f..,ff.,ffff.,.foooooooooof.f...,f...f...f,fH",
+  "H,ff,ff,ffff.fff.foooooooooooof.f,.f..f.f.ff.f.H",
+  "H.f,...ffff.f...fooooossssoooooff.ff..,.fff.f.fH",
+  "H..,.fffffffff,ffooossssssssoooff.fff.,..ff.f.fH",
+  "H.......fff.ff,foooossssssssooooff.,.f,,.f.f.ffH",
+  "HpppppppppppppppooossssuussspppppppppppppppppppH",
+  "HpppppppppppppppooosssuuuusspppppppppppppppppppH",
+  "HpppppppppppppppooosssuuuusspppppppppppppppppppH",
+  "H.....,.ff...ff.ooossssuussssooof..ffff..ff,f..H",
+  "H.f..ffff.ffff..oooossssssssoooo.ff.,f...fff..,H",
+  "H.ff,f.f...f.f.f.ooossssssssooof.fff,f,f.f.,...H",
+  "H..f,ff,.,fff,fffooooossssooooo,f..fff.fff,..ffH",
+  "H..f.f..ff.f.f,fffoooooooooooof.f.ff.ff,fffffffH",
+  "H..fff...f.ffff.f..ooooooooooffffffff.~~~~~~~ffH",
+  "Hff.f.ffff.fffff.f.ffoooooof..f..,.fff~~~~~~~ffH",
+  "Hf.f...f.fffff.f.f.fff.,f.f...f.f.f,f.~~~~~~~.fH",
+  "Hf,.f.ff..ff.ff.f.f.,.f,.fff.ff,f..f.f~~~~~~~ffH",
+  "H.,fff.fffffff.ff.fff.f.ff..ffff.,f,f,~~~~~~~.fH",
+  "H.f...f.,.,.f.,..f.ff,f,,.,..ff.....,f..fff.fffH",
+  "Hf.f,,f...f..f.ff...ff.....fffff..ff,fff,,..,f.H",
+  "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH"
+ ],
+ "decor": [
+  {
+   "sprite": "prop_tree",
+   "x": 4.0,
+   "y": 24.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 12.0,
+   "y": 25.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 36.0,
+   "y": 25.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 44.0,
+   "y": 23.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_rock",
+   "x": 14.0,
+   "y": 8.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_bush",
+   "x": 16.0,
+   "y": 20.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_flowers",
+   "x": 8.0,
+   "y": 9.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_sign",
+   "x": 4.0,
+   "y": 12.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_bench",
+   "x": 31.0,
+   "y": 10.0,
+   "solid": false
+  }
+ ],
+ "playerSpawn": {
+  "x": 3.5,
+  "y": 14.0
+ }
+}

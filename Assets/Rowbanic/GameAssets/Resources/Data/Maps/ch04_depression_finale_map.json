@@ -1,0 +1,202 @@
+{
+ "id": "ch04_depression_finale",
+ "width": 56,
+ "height": 24,
+ "tileSize": 32,
+ "pixelsPerUnit": 32,
+ "legend": [
+  {
+   "c": ".",
+   "tile": "grass_a"
+  },
+  {
+   "c": ",",
+   "tile": "grass_b"
+  },
+  {
+   "c": "f",
+   "tile": "grass_flowers"
+  },
+  {
+   "c": "p",
+   "tile": "dirt_path"
+  },
+  {
+   "c": "S",
+   "tile": "stone_floor"
+  },
+  {
+   "c": "W",
+   "tile": "wood_floor"
+  },
+  {
+   "c": "~",
+   "tile": "water_a"
+  },
+  {
+   "c": "#",
+   "tile": "wall_top"
+  },
+  {
+   "c": "B",
+   "tile": "wall_brick"
+  },
+  {
+   "c": "H",
+   "tile": "hedge"
+  },
+  {
+   "c": "s",
+   "tile": "sand"
+  },
+  {
+   "c": "c",
+   "tile": "cafe_checker_a"
+  },
+  {
+   "c": "d",
+   "tile": "cafe_checker_b"
+  },
+  {
+   "c": "R",
+   "tile": "carpet_red"
+  },
+  {
+   "c": "V",
+   "tile": "void_dark"
+  },
+  {
+   "c": "g",
+   "tile": "grass_dark_a"
+  },
+  {
+   "c": "G",
+   "tile": "grass_dark_b"
+  },
+  {
+   "c": "q",
+   "tile": "path_dark"
+  },
+  {
+   "c": "k",
+   "tile": "stone_cracked"
+  },
+  {
+   "c": "o",
+   "tile": "scorched_ground"
+  },
+  {
+   "c": "u",
+   "tile": "sun_tile"
+  },
+  {
+   "c": "m",
+   "tile": "door_mat"
+  },
+  {
+   "c": "r",
+   "tile": "rug_blue"
+  },
+  {
+   "c": "L",
+   "tile": "glow_floor"
+  },
+  {
+   "c": "C",
+   "tile": "cliff_edge"
+  },
+  {
+   "c": "T",
+   "tile": "bush_wall"
+  }
+ ],
+ "solidChars": [
+  "#",
+  "B",
+  "H",
+  "~",
+  "V",
+  "T",
+  "C"
+ ],
+ "rowsTopToBottom": [
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV",
+  "VgGgggGggGgGgGggGggGgggGGgGGggggggggGGgGgggggggGGGgGGGGV",
+  "VggGgggggggGGgGggGgggGggGggGgGgGGggGgggggGGGggGggGgggggV",
+  "VggggGgggggGGgGgggggggggGGgGGggGggGgGggggGgGggggggGgGggV",
+  "VGgggggGgGGGgGggggGggggggggGgGGgggGgggGggGgGGgggGgGggggV",
+  "VggggBBBBBBBBBBBBBgGgggGGgGgGGggGgGgggGGgGgggggggGGggggV",
+  "VgggGBdcdcdcdcdcdBGGGGgGgGggooooGgGGgggGgGggGGGGGGggGggV",
+  "VggggBcdcdcdcdcdcBggGgGGgGoooooooogGGGggGggGGgGGgGGGggGV",
+  "VGgGgBdcdcdcdcdcdBgGGggggooooooooooGggGGCCCCCCCCCCCCCggV",
+  "VgGggBcdcdcdcdcdcBGggGGgGooossssooogggGGLLLLLLLLLLLLLggV",
+  "VqqqqmdcdcdcdcdcdmqqqqqqooossssssoooqqqqLLLLLLLLLLLLLqqV",
+  "VqqqqmcdcdcdcdcdcmqqqqqqooossssssoooqqqqLLLLLLLLLLLLLqqV",
+  "VqqqqmdcdcdcdcdcdmqqqqqqooossssssoooqqqqLLLLLLLLLLLLLqqV",
+  "VgggGBcdcdcdcdcdcBggggggooossssssoooGgggLLLLLLLLLLLLLggV",
+  "VGGggBdcdcdcdcdcdBgGGGggGooossssoooGGGGGCCCCCCCCCCCCCGGV",
+  "VggGgBcdcdcdcdcdcBggGggGGoooooooooogGgggggGGgGgggggGGgGV",
+  "VgGggBdcdcdcdcdcdBGgggGgggoooooooogGggggGGgggggGgGgggggV",
+  "VGgggBcdcdcdcdcdcBgGggggggggooooggGGGggGgGggGggGgGggGGgV",
+  "VGgggBBBBBmmmBBBBBgGGGGGgGgGGgGggggggGGgGggggggGgggggggV",
+  "VgggGGggggggggggggGggGGgGgGgGggGggGgggGgGGgGgggggGgGgggV",
+  "VgggggGgGggGgGgGgggGGgggGGgGggggGGgGgggGGgGgGGGggGGgggGV",
+  "VGgggggGggggGGgGGgGggggGGgggggggGgGggGgGGgggggGgGggggggV",
+  "VGGggGgGGggGggGgGggggGgggggggggggGgGggGGGggGggGgggGggGgV",
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV"
+ ],
+ "decor": [
+  {
+   "sprite": "prop_tree",
+   "x": 22.0,
+   "y": 20.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 24.0,
+   "y": 5.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_raincloud",
+   "x": 8.0,
+   "y": 21.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_cafe_table",
+   "x": 9.0,
+   "y": 9.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_cafe_table",
+   "x": 14.0,
+   "y": 15.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_rock",
+   "x": 36.0,
+   "y": 17.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_flowers",
+   "x": 34.0,
+   "y": 8.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_lamp",
+   "x": 39.0,
+   "y": 14.5,
+   "solid": false
+  }
+ ],
+ "playerSpawn": {
+  "x": 2.5,
+  "y": 12.0
+ }
+}

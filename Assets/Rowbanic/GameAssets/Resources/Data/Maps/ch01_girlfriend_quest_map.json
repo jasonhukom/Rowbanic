@@ -1,0 +1,254 @@
+{
+ "id": "ch01_girlfriend_quest",
+ "width": 48,
+ "height": 28,
+ "tileSize": 32,
+ "pixelsPerUnit": 32,
+ "legend": [
+  {
+   "c": ".",
+   "tile": "grass_a"
+  },
+  {
+   "c": ",",
+   "tile": "grass_b"
+  },
+  {
+   "c": "f",
+   "tile": "grass_flowers"
+  },
+  {
+   "c": "p",
+   "tile": "dirt_path"
+  },
+  {
+   "c": "S",
+   "tile": "stone_floor"
+  },
+  {
+   "c": "W",
+   "tile": "wood_floor"
+  },
+  {
+   "c": "~",
+   "tile": "water_a"
+  },
+  {
+   "c": "#",
+   "tile": "wall_top"
+  },
+  {
+   "c": "B",
+   "tile": "wall_brick"
+  },
+  {
+   "c": "H",
+   "tile": "hedge"
+  },
+  {
+   "c": "s",
+   "tile": "sand"
+  },
+  {
+   "c": "c",
+   "tile": "cafe_checker_a"
+  },
+  {
+   "c": "d",
+   "tile": "cafe_checker_b"
+  },
+  {
+   "c": "R",
+   "tile": "carpet_red"
+  },
+  {
+   "c": "V",
+   "tile": "void_dark"
+  },
+  {
+   "c": "g",
+   "tile": "grass_dark_a"
+  },
+  {
+   "c": "G",
+   "tile": "grass_dark_b"
+  },
+  {
+   "c": "q",
+   "tile": "path_dark"
+  },
+  {
+   "c": "k",
+   "tile": "stone_cracked"
+  },
+  {
+   "c": "o",
+   "tile": "scorched_ground"
+  },
+  {
+   "c": "u",
+   "tile": "sun_tile"
+  },
+  {
+   "c": "m",
+   "tile": "door_mat"
+  },
+  {
+   "c": "r",
+   "tile": "rug_blue"
+  },
+  {
+   "c": "L",
+   "tile": "glow_floor"
+  },
+  {
+   "c": "C",
+   "tile": "cliff_edge"
+  },
+  {
+   "c": "T",
+   "tile": "bush_wall"
+  }
+ ],
+ "solidChars": [
+  "#",
+  "B",
+  "H",
+  "~",
+  "V",
+  "T",
+  "C"
+ ],
+ "rowsTopToBottom": [
+  "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+  "H..,..........,f,......,,.f......BBBBBBBBBBBBB.H",
+  "H.,.,.........,.....,.,,,,....,f.BdcdcdcdcdcdB.H",
+  "H.,,,,.......f,f,..,........,....BRRRRRRRRRRRB,H",
+  "H.,.......,..,.,.,....,...,.....,BdcdcdcdcdcdB,H",
+  "Hf...,,.,..,,,...,....f..........BcdcdcdcdcdcB.H",
+  "H....,...f,...,........f,.,....,,BdcdcdcdcdcdBfH",
+  "H..,.....,.,..,..f..f..,...,.....BcdcdcdcdcdcB.H",
+  "H.,,................,,.,,.f....,.BdcdcdcdcdcdB.H",
+  "H.,..,,.....f....SSSSSSSSSSSSS...BcdcdcdcdcdcB.H",
+  "H..,..,,..,...,,.SSSSSSSSSSSSS...BBBBBmmBBBBBB.H",
+  "H.,f.,..,......f.SSSSSSSSSSSSS..,.....pp......,H",
+  "H...,,....,..,...SSSSSSSSSSSSS..,.....pp.......H",
+  "HppppppppppppppppSSSSSSSSSSSSSpppppppppppppppppH",
+  "HppppppppppppppppSSSSSSSSSSSSSpppppppppppppppppH",
+  "HppppppppppppppppSSSSSSSSSSSSSpppppppppppppppppH",
+  "H..,.............SSSSSSSSSSSSS.,...,.....,.....H",
+  "H.......,.f.....,SSSSSSSSSSSSS...,,............H",
+  "H.,sssssssss.....SSSSSSSSSSSSS,.,,.,.f.,.......H",
+  "H.,s~~~~~~~s.,..fSSSSSSSSSSSSS........,.,..,.f.H",
+  "H,.s~~~~~~~s.,.......,.,...,.........,...,.,,..H",
+  "H.fs~~~~~~~s.,,................f,,,f.,,.....,..H",
+  "H..s~~~~~~~s.....,.,,.,,..,,,.,.......,.,,.f...H",
+  "H..s~~~~~~~s,...f,........,.,,.,.......ff.,.,,,H",
+  "H.fs~~~~~~~s..,..f,..f..,...f......,.,...,.....H",
+  "H..sssssssss....,,,........,,,.,,..,,.,..f..,..H",
+  "H.......,,..,..........,,....,.....,.......,...H",
+  "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH"
+ ],
+ "decor": [
+  {
+   "sprite": "prop_tree",
+   "x": 3.0,
+   "y": 24.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 8.0,
+   "y": 25.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 14.0,
+   "y": 24.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_tree",
+   "x": 28.0,
+   "y": 25.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_house",
+   "x": 10.0,
+   "y": 22.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_house",
+   "x": 20.0,
+   "y": 24.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_bench",
+   "x": 20.0,
+   "y": 10.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_bench",
+   "x": 26.0,
+   "y": 16.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_lamp",
+   "x": 17.0,
+   "y": 18.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_lamp",
+   "x": 29.0,
+   "y": 8.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_sign",
+   "x": 6.0,
+   "y": 15.5,
+   "solid": false
+  },
+  {
+   "sprite": "prop_bush",
+   "x": 14.0,
+   "y": 5.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_cafe_table",
+   "x": 36.0,
+   "y": 22.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_cafe_table",
+   "x": 41.0,
+   "y": 21.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_flowers",
+   "x": 24.0,
+   "y": 5.0,
+   "solid": false
+  },
+  {
+   "sprite": "prop_rock",
+   "x": 30.0,
+   "y": 3.0,
+   "solid": true
+  }
+ ],
+ "playerSpawn": {
+  "x": 3.5,
+  "y": 13.0
+ }
+}

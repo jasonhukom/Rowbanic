@@ -1,0 +1,166 @@
+{
+ "id": "ch03_confrontation",
+ "width": 40,
+ "height": 24,
+ "tileSize": 32,
+ "pixelsPerUnit": 32,
+ "legend": [
+  {
+   "c": ".",
+   "tile": "grass_a"
+  },
+  {
+   "c": ",",
+   "tile": "grass_b"
+  },
+  {
+   "c": "f",
+   "tile": "grass_flowers"
+  },
+  {
+   "c": "p",
+   "tile": "dirt_path"
+  },
+  {
+   "c": "S",
+   "tile": "stone_floor"
+  },
+  {
+   "c": "W",
+   "tile": "wood_floor"
+  },
+  {
+   "c": "~",
+   "tile": "water_a"
+  },
+  {
+   "c": "#",
+   "tile": "wall_top"
+  },
+  {
+   "c": "B",
+   "tile": "wall_brick"
+  },
+  {
+   "c": "H",
+   "tile": "hedge"
+  },
+  {
+   "c": "s",
+   "tile": "sand"
+  },
+  {
+   "c": "c",
+   "tile": "cafe_checker_a"
+  },
+  {
+   "c": "d",
+   "tile": "cafe_checker_b"
+  },
+  {
+   "c": "R",
+   "tile": "carpet_red"
+  },
+  {
+   "c": "V",
+   "tile": "void_dark"
+  },
+  {
+   "c": "g",
+   "tile": "grass_dark_a"
+  },
+  {
+   "c": "G",
+   "tile": "grass_dark_b"
+  },
+  {
+   "c": "q",
+   "tile": "path_dark"
+  },
+  {
+   "c": "k",
+   "tile": "stone_cracked"
+  },
+  {
+   "c": "o",
+   "tile": "scorched_ground"
+  },
+  {
+   "c": "u",
+   "tile": "sun_tile"
+  },
+  {
+   "c": "m",
+   "tile": "door_mat"
+  },
+  {
+   "c": "r",
+   "tile": "rug_blue"
+  },
+  {
+   "c": "L",
+   "tile": "glow_floor"
+  },
+  {
+   "c": "C",
+   "tile": "cliff_edge"
+  },
+  {
+   "c": "T",
+   "tile": "bush_wall"
+  }
+ ],
+ "solidChars": [
+  "#",
+  "B",
+  "H",
+  "~",
+  "V",
+  "T",
+  "C"
+ ],
+ "rowsTopToBottom": [
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVkkkkkkVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVkkkkkkkkkkVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVkkkkkkkkkkkkkkVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVkkkkkSSSSSSkkkkkVVVVVVVVVVVV",
+  "VVVVVVVVVVVVkkkkSSSSSSSSkkkkVVVVVVVVVVVV",
+  "VVVVVVVVVVVkkkkSSSSSSSSSSkkkkVVVVVVVVVVV",
+  "VVVVVVVVVVVkkkSSSSSSSSSSSSkkkVVVVVVVVVVV",
+  "VVVVVVVVVVkkkSSSSSSSSSSSSSSkkkVVVVVVVVVV",
+  "VVqqqqqqqqqqqSSSSSqqqqSSSSSkqqqqqqqqqqqV",
+  "VVqqqqqqqqqqqSSSSSqqqqSSSSSkqqqqqqqqqqqV",
+  "VVqqqqqqqqqqqSSSSSqqqqSSSSSkqqqqqqqqqqqV",
+  "VVVVVVVVVVkkkSSSSSqqqqSSSSSkkkVVVVVVVVVV",
+  "VVVVVVVVVVkkkSSSSSSSSSSSSSSkkkVVVVVVVVVV",
+  "VVVVVVVVVVVkkkSSSSSSSSSSSSkkkVVVVVVVVVVV",
+  "VVVVVVVVVVVkkkkSSSSSSSSSSkkkkVVVVVVVVVVV",
+  "VVVVVVVVVVVVkkkkSSSSSSSSkkkkVVVVVVVVVVVV",
+  "VVVVVVVVVVVVkkkkkSSSSSSkkkkkVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVkkkkkkkkkkkkkkVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVkkkkkkkkkkVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVkkkkkkVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV",
+  "VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV"
+ ],
+ "decor": [
+  {
+   "sprite": "prop_rock",
+   "x": 12.0,
+   "y": 6.0,
+   "solid": true
+  },
+  {
+   "sprite": "prop_rock",
+   "x": 28.0,
+   "y": 18.0,
+   "solid": true
+  }
+ ],
+ "playerSpawn": {
+  "x": 3.5,
+  "y": 12.0
+ }
+}

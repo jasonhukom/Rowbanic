@@ -1,0 +1,204 @@
+{
+  "tileSize": 32,
+  "columns": 8,
+  "rows": 4,
+  "pixelsPerUnit": 32,
+  "tiles": {
+    "grass_a": 0,
+    "grass_b": 1,
+    "grass_flowers": 2,
+    "dirt_path": 3,
+    "stone_floor": 4,
+    "wood_floor": 5,
+    "water_a": 6,
+    "water_b": 7,
+    "wall_top": 8,
+    "wall_brick": 9,
+    "hedge": 10,
+    "sand": 11,
+    "cafe_checker_a": 12,
+    "cafe_checker_b": 13,
+    "carpet_red": 14,
+    "void_dark": 15,
+    "grass_dark_a": 16,
+    "grass_dark_b": 17,
+    "path_dark": 18,
+    "stone_cracked": 19,
+    "bush_wall": 20,
+    "cliff_edge": 21,
+    "scorched_ground": 22,
+    "sun_tile": 23,
+    "grass_edge_n": 24,
+    "grass_edge_s": 25,
+    "grass_edge_e": 26,
+    "grass_edge_w": 27,
+    "stairs": 28,
+    "door_mat": 29,
+    "rug_blue": 30,
+    "glow_floor": 31
+  },
+  "tileList": [
+    {
+      "name": "grass_a",
+      "index": 0
+    },
+    {
+      "name": "grass_b",
+      "index": 1
+    },
+    {
+      "name": "grass_flowers",
+      "index": 2
+    },
+    {
+      "name": "dirt_path",
+      "index": 3
+    },
+    {
+      "name": "stone_floor",
+      "index": 4
+    },
+    {
+      "name": "wood_floor",
+      "index": 5
+    },
+    {
+      "name": "water_a",
+      "index": 6
+    },
+    {
+      "name": "water_b",
+      "index": 7
+    },
+    {
+      "name": "wall_top",
+      "index": 8
+    },
+    {
+      "name": "wall_brick",
+      "index": 9
+    },
+    {
+      "name": "hedge",
+      "index": 10
+    },
+    {
+      "name": "sand",
+      "index": 11
+    },
+    {
+      "name": "cafe_checker_a",
+      "index": 12
+    },
+    {
+      "name": "cafe_checker_b",
+      "index": 13
+    },
+    {
+      "name": "carpet_red",
+      "index": 14
+    },
+    {
+      "name": "void_dark",
+      "index": 15
+    },
+    {
+      "name": "grass_dark_a",
+      "index": 16
+    },
+    {
+      "name": "grass_dark_b",
+      "index": 17
+    },
+    {
+      "name": "path_dark",
+      "index": 18
+    },
+    {
+      "name": "stone_cracked",
+      "index": 19
+    },
+    {
+      "name": "bush_wall",
+      "index": 20
+    },
+    {
+      "name": "cliff_edge",
+      "index": 21
+    },
+    {
+      "name": "scorched_ground",
+      "index": 22
+    },
+    {
+      "name": "sun_tile",
+      "index": 23
+    },
+    {
+      "name": "grass_edge_n",
+      "index": 24
+    },
+    {
+      "name": "grass_edge_s",
+      "index": 25
+    },
+    {
+      "name": "grass_edge_e",
+      "index": 26
+    },
+    {
+      "name": "grass_edge_w",
+      "index": 27
+    },
+    {
+      "name": "stairs",
+      "index": 28
+    },
+    {
+      "name": "door_mat",
+      "index": 29
+    },
+    {
+      "name": "rug_blue",
+      "index": 30
+    },
+    {
+      "name": "glow_floor",
+      "index": 31
+    }
+  ],
+  "unitySpriteNames": {
+    "grass_a": "rowbanic_tileset_0",
+    "grass_b": "rowbanic_tileset_1",
+    "grass_flowers": "rowbanic_tileset_2",
+    "dirt_path": "rowbanic_tileset_3",
+    "stone_floor": "rowbanic_tileset_4",
+    "wood_floor": "rowbanic_tileset_5",
+    "water_a": "rowbanic_tileset_6",
+    "water_b": "rowbanic_tileset_7",
+    "wall_top": "rowbanic_tileset_8",
+    "wall_brick": "rowbanic_tileset_9",
+    "hedge": "rowbanic_tileset_10",
+    "sand": "rowbanic_tileset_11",
+    "cafe_checker_a": "rowbanic_tileset_12",
+    "cafe_checker_b": "rowbanic_tileset_13",
+    "carpet_red": "rowbanic_tileset_14",
+    "void_dark": "rowbanic_tileset_15",
+    "grass_dark_a": "rowbanic_tileset_16",
+    "grass_dark_b": "rowbanic_tileset_17",
+    "path_dark": "rowbanic_tileset_18",
+    "stone_cracked": "rowbanic_tileset_19",
+    "bush_wall": "rowbanic_tileset_20",
+    "cliff_edge": "rowbanic_tileset_21",
+    "scorched_ground": "rowbanic_tileset_22",
+    "sun_tile": "rowbanic_tileset_23",
+    "grass_edge_n": "rowbanic_tileset_24",
+    "grass_edge_s": "rowbanic_tileset_25",
+    "grass_edge_e": "rowbanic_tileset_26",
+    "grass_edge_w": "rowbanic_tileset_27",
+    "stairs": "rowbanic_tileset_28",
+    "door_mat": "rowbanic_tileset_29",
+    "rug_blue": "rowbanic_tileset_30",
+    "glow_floor": "rowbanic_tileset_31"
+  }
+}

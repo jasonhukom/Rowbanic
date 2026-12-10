@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "chapterId": "ch03_confrontation",
+  "title": "Rob vs Seek: The Confrontation",
+  "subtitle": "Something in the dark is looking back",
+  "order": 3,
+  "sceneName": "Ch03_Confrontation",
+  "map": "Data/Maps/ch03_confrontation_map",
+  "background": "Art/Backgrounds/bg_ch03_void_arena",
+  "thumbnail": "Art/Backgrounds/Thumbnails/thumb_ch03_confrontation",
+  "music": "",
+  "nextChapterId": "ch04_depression_finale",
+  "startNode": "",
+  "stats": {
+    "aura": 30,
+    "cringe": 0
+  },
+  "flagsDefault": {},
+  "objectives": [],
+  "characters": [
+    {
+      "id": "rowbanic",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_",
+      "spriteSheet": "rowbanic_walk",
+      "voice": "hyper, self-roasting, narrates to 'chat', confidence that collapses mid-sentence"
+    },
+    {
+      "id": "rowbanic_suit",
+      "displayName": "Rowbanic",
+      "portraitPrefix": "rowbanic_suit",
+      "spriteSheet": "rowbanic_suit_walk",
+      "voice": "same as Rowbanic but trying very hard to sound formal"
+    },
+    {
+      "id": "rob",
+      "displayName": "Rob",
+      "portraitPrefix": "rob_",
+      "spriteSheet": "rob_walk",
+      "voice": "deadpan wingman, short sentences, secretly the heart of the squad"
+    },
+    {
+      "id": "mina",
+      "displayName": "Mina",
+      "portraitPrefix": "mina_",
+      "spriteSheet": "mina_walk",
+      "voice": "warm, polite, a little glitchy; honest when it counts"
+    },
+    {
+      "id": "slap_noob",
+      "displayName": "Slap Noob",
+      "portraitPrefix": "slap_noob_",
+      "spriteSheet": "slap_noob_walk",
+      "voice": "loud shopkeeper energy, sells violence as a feature"
+    },
+    {
+      "id": "barista",
+      "displayName": "Barista",
+      "portraitPrefix": "",
+      "spriteSheet": "barista_walk",
+      "voice": "bone-dry one-liners"
+    },
+    {
+      "id": "the_sun",
+      "displayName": "Sol the Sun",
+      "portraitPrefix": "sun_",
+      "spriteSheet": "the_sun_idle",
+      "voice": "royal 'we', tyrant on the outside, lonely on the inside"
+    },
+    {
+      "id": "seek",
+      "displayName": "Seek",
+      "portraitPrefix": "seek_",
+      "spriteSheet": "seek_idle",
+      "voice": "whispers; mostly eye noises"
+    },
+    {
+      "id": "chat_blue",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_blue_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_pink",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_pink_walk",
+      "voice": "hype crowd, one-line reactions"
+    },
+    {
+      "id": "chat_green",
+      "displayName": "Chat",
+      "portraitPrefix": "chat_",
+      "spriteSheet": "chat_green_walk",
+      "voice": "hype crowd, one-line reactions"
+    }
+  ],
+  "scene": {
+    "playerSpawn": {
+      "x": 3.5,
+      "y": 12.0
+    },
+    "npcs": [],
+    "triggerZones": [],
+    "exit": {
+      "id": "exit_ch03",
+      "x": 38.0,
+      "y": 12.0,
+      "requireFlags": [],
+      "nextChapterId": "ch04_depression_finale"
+    }
+  },
+  "nodes": [],
+  "_note": "EMPTY TEMPLATE. Suggested beats: Seek stalks the player, Rob steps in, puzzle: eye-contact rule, Seek retreats, sets up ch04 low mood. Fields: nodes[] (see README 'Chapter JSON schema'), scene.npcs[], scene.triggerZones[]. Add nodes then set startNode.",
+  "_example": {
+    "node": {
+      "id": "nX_example",
+      "speaker": "Rowbanic",
+      "portrait": "rowbanic_neutral",
+      "text": "Your line here.",
+      "next": "nX_next_or_omit",
+      "choices": [
+        {
+          "text": "Choice A",
+          "next": "nX_a",
+          "setFlags": [
+            "flag_a"
+          ],
+          "requireFlags": [],
+          "hideIfFlags": [],
+          "stats": {
+            "aura": 5
+          }
+        }
+      ],
+      "branches": [
+        {
+          "requireFlags": [
+            "flag_a"
+          ],
+          "hideIfFlags": [],
+          "minStats": {
+            "aura": 50
+          },
+          "next": "nX_b"
+        }
+      ],
+      "onEnter": {
+        "setFlags": [],
+        "clearFlags": [],
+        "stats": {},
+        "objectiveAdd": "",
+        "objectiveComplete": "",
+        "giveItem": "",
+        "fx": "",
+        "music": "",
+        "background": ""
+      },
+      "end": false
+    },
+    "npc": {
+      "id": "rob",
+      "characterId": "rob",
+      "startNode": "nX_example",
+      "x": 10.5,
+      "y": 10.5,
+      "facing": "down",
+      "solid": true,
+      "requireFlags": [],
+      "hideIfFlags": [],
+      "altStarts": [
+        {
+          "requireFlags": [
+            "met_rob"
+          ],
+          "startNode": "nX_repeat"
+        }
+      ]
+    },
+    "triggerZone": {
+      "id": "zone_example",
+      "startNode": "nX_example",
+      "x": 5.5,
+      "y": 5.5,
+      "w": 3,
+      "h": 3,
+      "once": true,
+      "autoStart": true,
+      "requireFlags": [],
+      "hideIfFlags": []
+    }
+  }
+}

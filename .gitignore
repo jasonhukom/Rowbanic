@@ -77,3 +77,6 @@ crashlytics-build.properties
 # OS files
 .DS_Store
 Thumbs.db
+
+# Pack docs reference images (not for commit/build)
+Docs/Reference/
