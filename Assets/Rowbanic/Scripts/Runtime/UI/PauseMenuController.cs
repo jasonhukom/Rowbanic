@@ -67,7 +67,15 @@ namespace Rowbanic.UI
         private void OnEnable()
         {
             if (GameServices.Input != null)
+            {
+                GameServices.Input.OnPausePressed -= TogglePause;
                 GameServices.Input.OnPausePressed += TogglePause;
+            }
+        }
+
+        private void Start()
+        {
+            OnEnable();
         }
 
         private void OnDisable()

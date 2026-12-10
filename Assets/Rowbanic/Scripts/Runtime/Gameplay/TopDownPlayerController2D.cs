@@ -89,14 +89,27 @@ namespace Rowbanic.Gameplay
 
         private void OnEnable()
         {
-            if (GameServices.Input != null)
-                GameServices.Input.OnAttackPressed += HandleActionPressed;
+            EnsureInputSubscribed();
+        }
+
+        private void Start()
+        {
+            EnsureInputSubscribed();
         }
 
         private void OnDisable()
         {
             if (GameServices.Input != null)
                 GameServices.Input.OnAttackPressed -= HandleActionPressed;
+        }
+
+        private void EnsureInputSubscribed()
+        {
+            if (GameServices.Input != null)
+            {
+                GameServices.Input.OnAttackPressed -= HandleActionPressed;
+                GameServices.Input.OnAttackPressed += HandleActionPressed;
+            }
         }
 
         private void Update()

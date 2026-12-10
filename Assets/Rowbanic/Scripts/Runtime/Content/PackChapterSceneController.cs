@@ -169,16 +169,19 @@ namespace Rowbanic.Content
                 _pauseMenu.BuildDefaultUi(safeArea, _player != null ? _player.transform : null, _hud);
             }
 
-            // Wire Pack SceneBuilder's MobileControls into the real MobileControlsOverlay controller
+            // Wire Pack SceneBuilder's MobileControls into an always-active MobileControlsOverlay on the Canvas.
             Transform mcRoot = safeArea.Find("MobileControls");
             if (mcRoot != null)
             {
-                MobileControlsOverlay overlay = mcRoot.GetComponent<MobileControlsOverlay>() ??
-                                               mcRoot.gameObject.AddComponent<MobileControlsOverlay>();
+                MobileControlsOverlay strayOnContainer = mcRoot.GetComponent<MobileControlsOverlay>();
+                if (strayOnContainer != null)
+                    Destroy(strayOnContainer);
+
+                MobileControlsOverlay overlay = canvas.GetComponent<MobileControlsOverlay>() ??
+                                               canvas.gameObject.AddComponent<MobileControlsOverlay>();
                 OnScreenStick stick = mcRoot.GetComponentInChildren<OnScreenStick>(true);
                 Transform interactTf = mcRoot.Find("InteractButton");
                 Transform skipTf = mcRoot.Find("SkipButton");
-                Transform pauseTf = mcRoot.Find("PauseButton");
 
                 OnScreenButton interactBtn = interactTf != null ? interactTf.GetComponent<OnScreenButton>() : null;
                 OnScreenButton skipBtn = skipTf != null ? skipTf.GetComponent<OnScreenButton>() : null;

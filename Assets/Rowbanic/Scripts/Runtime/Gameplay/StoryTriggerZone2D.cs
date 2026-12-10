@@ -46,7 +46,7 @@ namespace Rowbanic.Gameplay
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.GetComponent<TopDownPlayerController2D>() == null)
+            if (other.isTrigger || other.GetComponent<TopDownPlayerController2D>() == null)
                 return;
 
             RowbanicStoryBinding binding = GetComponent<RowbanicStoryBinding>();

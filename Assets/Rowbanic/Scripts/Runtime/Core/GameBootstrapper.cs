@@ -14,10 +14,13 @@ namespace Rowbanic.Core
     /// Root persistent bootstrapper initializing all Rowbanic: Story Mode subsystems.
     /// Safe to call from any scene (Boot, MainMenu, or directly inside a Chapter scene).
     /// </summary>
+    [DefaultExecutionOrder(-500)]
     public sealed class GameBootstrapper : MonoBehaviour
     {
         [Header("Optional Inspector Overrides")]
         [SerializeField] private InputActionAsset inputActionsOverride = null;
+
+        private UnityGameInputSource _ownedInputSource;
 
         public GameState CurrentState { get; private set; } = GameState.Boot;
 
@@ -59,13 +62,14 @@ namespace Rowbanic.Core
 
         private void OnDestroy()
         {
-            if (GameServices.Bootstrapper == this)
+            if (_ownedInputSource != null)
             {
-                if (GameServices.Input is IDisposable disposableInput)
-                    disposableInput.Dispose();
-
-                GameServices.ResetForTesting();
+                _ownedInputSource.Dispose();
+                _ownedInputSource = null;
             }
+
+            if (GameServices.Bootstrapper == this)
+                GameServices.ResetForTesting();
         }
 
         public void InitializeIfNeeded()
@@ -89,6 +93,7 @@ namespace Rowbanic.Core
             dialogue.LoadSequencesFromResources();
 
             var inputSource = new UnityGameInputSource(inputActionsOverride);
+            _ownedInputSource = inputSource;
             inputSource.Enable();
 
             AudioManager audio = GetComponent<AudioManager>();

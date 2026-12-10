@@ -39,16 +39,19 @@ namespace Rowbanic.Input
                 pauseTouchButton.onClick.AddListener(HandlePauseClicked);
             }
 
+            EnsureSubscribed();
+            RefreshVisibility();
+        }
+
+        private void Start()
+        {
+            EnsureSubscribed();
             RefreshVisibility();
         }
 
         private void OnEnable()
         {
-            if (GameServices.Platform != null)
-                GameServices.Platform.OnTouchVisibilityChanged += RefreshVisibility;
-
-            if (GameServices.Bootstrapper != null)
-                GameServices.Bootstrapper.OnGameStateChanged += HandleGameStateChanged;
+            EnsureSubscribed();
 
             if (pauseTouchButton != null)
             {
@@ -60,6 +63,26 @@ namespace Rowbanic.Input
         }
 
         private void OnDisable()
+        {
+            Unsubscribe();
+        }
+
+        private void EnsureSubscribed()
+        {
+            if (GameServices.Platform != null)
+            {
+                GameServices.Platform.OnTouchVisibilityChanged -= RefreshVisibility;
+                GameServices.Platform.OnTouchVisibilityChanged += RefreshVisibility;
+            }
+
+            if (GameServices.Bootstrapper != null)
+            {
+                GameServices.Bootstrapper.OnGameStateChanged -= HandleGameStateChanged;
+                GameServices.Bootstrapper.OnGameStateChanged += HandleGameStateChanged;
+            }
+        }
+
+        private void Unsubscribe()
         {
             if (GameServices.Platform != null)
                 GameServices.Platform.OnTouchVisibilityChanged -= RefreshVisibility;

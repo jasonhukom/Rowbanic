@@ -31,14 +31,27 @@ namespace Rowbanic.Gameplay
 
         private void OnEnable()
         {
-            if (GameServices.Input != null)
-                GameServices.Input.OnInteractPressed += TriggerCurrentInteraction;
+            EnsureInputSubscribed();
+        }
+
+        private void Start()
+        {
+            EnsureInputSubscribed();
         }
 
         private void OnDisable()
         {
             if (GameServices.Input != null)
                 GameServices.Input.OnInteractPressed -= TriggerCurrentInteraction;
+        }
+
+        private void EnsureInputSubscribed()
+        {
+            if (GameServices.Input != null)
+            {
+                GameServices.Input.OnInteractPressed -= TriggerCurrentInteraction;
+                GameServices.Input.OnInteractPressed += TriggerCurrentInteraction;
+            }
         }
 
         private void Update()
@@ -62,6 +75,9 @@ namespace Rowbanic.Gameplay
 
         public void TriggerCurrentInteraction()
         {
+            if (this == null || !isActiveAndEnabled)
+                return;
+
             if (GameServices.Bootstrapper != null &&
                 GameServices.Bootstrapper.CurrentState != GameState.Playing)
             {

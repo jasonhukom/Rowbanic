@@ -393,16 +393,17 @@ namespace Rowbanic.PackTools.Editor
             var dlgPrefab = FindPrefab("DialogueUI");
             if (dlgPrefab != null) ((GameObject)PrefabUtility.InstantiatePrefab(dlgPrefab, safe.transform)).name = "DialogueUI";
 
-            BuildMobileControls(safe.transform);
+            BuildMobileControls(safe.transform, cgo);
 
             if (UnityEngine.Object.FindFirstObjectByType<EventSystem>() == null)
                 new GameObject("EventSystem", typeof(EventSystem), typeof(UnityEngine.InputSystem.UI.InputSystemUIInputModule));
         }
 
-        static void BuildMobileControls(Transform parent)
+        static void BuildMobileControls(Transform parent, GameObject canvasGo)
         {
             var root = new GameObject("MobileControls", typeof(RectTransform)); root.transform.SetParent(parent, false); Stretch((RectTransform)root.transform);
-            var overlay = Reflect.AddByName(root, "MobileControlsOverlay", report);
+            // Host MobileControlsOverlay on the always-active UI Canvas so toggling AlwaysShow re-activates MobileControls.
+            var overlay = Reflect.AddByName(canvasGo, "MobileControlsOverlay", report);
 
             string mc = ArtDir + "/Sprites/MobileControls/";
             var baseImg = MakeImage("StickBase", root.transform, mc + "mc_stick_base.png", new Vector2(0, 0), new Vector2(260, 260), new Vector2(256, 256));
